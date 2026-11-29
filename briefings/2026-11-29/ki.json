@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "sub": "Regulierung und Politik",
+      "h": "Japan will Bußgelder bis 100 Millionen Yen für KI-Anbieter einführen",
+      "s": "Eine Arbeitsgruppe der japanischen KI-Strategiekommission hat am Freitag einen Gesetzentwurf vorgelegt, der Anbietern leistungsstarker KI-Dienste Pflichten auferlegt und bei Nichtbefolgung Strafen vorsieht. Demnach sind Bußgelder von bis zu 100 Millionen Yen möglich, umgerechnet rund 627.000 Dollar. Der Entwurf richtet sich auch an ausländische Anbieter wie OpenAI, Anthropic, Google, Alibaba und DeepSeek.",
+      "l": "Vorgesehen sind dem Berichten zufolge Pflichten, KI-unterstützte Cyberangriffe zu verhindern, Anfragen nach Angriffsmethoden und Bauanleitungen für Waffen zu verweigern, Nutzer leistungsfähiger Modelle zu verifizieren und ausnutzbare Schwachstellen zu melden. Die Durchsetzung soll über eine Eskalationsleiter laufen, von der Empfehlung über die Korrekturanweisung bis zur Strafe bei Nichtbefolgung.\n\nDas geltende AI Promotion Act von 2025 sieht bislang keine Sanktionen vor und setzt auf Kooperation. Die japanische Regierung reagierte damit auf eine Serie von Cyberangriffen, bei denen KI eingesetzt worden war. Die Zeitung Yomiuri berichtet, das Gesetzespaket solle in der ordentlichen Parlamentssession im kommenden Jahr eingebracht werden.\n\nDie Vorstöße sind Teil eines internationalen Trends: Auch Großbritannien, Australien und mehrere US-Bundesstaaten arbeiten an Pflichten für Frontier-KI-Anbieter.",
+      "src": "Jiji Press"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "Verbraucherzentrale verklagt OpenAI wegen Hürden bei ChatGPT-Kündigung",
+      "s": "Die Verbraucherzentrale Brandenburg hat gegen OpenAI Ireland geklagt, weil sich bezahlte ChatGPT-Abonnements nach Ansicht der Organisation nicht einfach genug kündigen lassen. Die angebotene Kündigungsoption habe den gesetzlichen Anforderungen nicht entsprochen, heißt es in der Mitteilung. In einem Test ließ sich eine Kündigung aus der Smartphone-App nicht starten.",
+      "l": "Der Klage zufolge zeigte der Kündigungsdialog unter anderem die Aufschrift Abbrechen und wurde von einer Werbeanzeige gefolgt; ein klarer Kündigungsknopf fehlte. Das deutsche Recht verlangt bei online abgeschlossenen Verträgen eine leicht zugängliche Beendigungsfunktion. Bereits im Juli hatte die Verbraucherzentrale OpenAI formal abgemahnt.\n\nZudem kritisiert die Organisation Preisänderungsklauseln der europäischen Nutzungsbedingungen, die nicht erklären, nach welchen Kriterien OpenAI Preise anhebt. Die Klage wurde bei einem Gericht in Brandenburg eingereicht; über einen ähnlichen Fall gegen die App komoot hatte dasselbe Gericht im August entschieden.\n\nDer Fall passiert, während die EU-Kommission mit dem Digital Fairness Act deutlich einfachere Kündigungswege für Online-Abos vorschlagen will. OpenAI äußerte sich zu den Vorwürfen zunächst nicht.",
+      "src": "ComputerBase"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "Moonshot AI stellt Forschern bis zu 20.000 Dollar an Kimi-Guthaben bereit",
+      "s": "Der chinesische KI-Anbieter Moonshot AI vergibt im Programm Kimi for Science Forschern weltweit bis zu 20.000 Dollar an API-Guthaben für seine Kimi-Modelle, rund sieben Milliarden Tokens. Bewerbungen für die erste Runde sind bis zum 8. Dezember möglich. Dazu gibt es technischen Support, frühzeitigen Zugang zu neuen Modellen und Aussicht auf längere Zusammenarbeit.",
+      "l": "Das Programm richtet sich an Doktoranden, Postdocs und Laborleitungen in Naturwissenschaften und Technik, auch theoretische und experimentelle Projekte sind zugelassen. Bewerbende müssen darlegen, wie sie Kimi einsetzen und seine Ergebnisse prüfen wollen. Es handelt sich um Nutzungsguthaben, nicht um Forschungsgelder.\n\nMit der Initiative dringt Moonshot in das Segment KI für die Wissenschaft vor, in dem auch OpenAI und Google um Forschende werben. Der Anbieter, bekannt für Modelle mit offenen Gewichten, sichert sich so Rückmeldungen von Fachexperten und Zugang zu datenintensiven Anwendungsfällen.\n\nFür Forschende ohne große Rechenbudgets senkt das Programm die Einstiegshürde deutlich; Kritiker verweisen auf Abhängigkeiten von einem einzelnen Anbieter und auf Fragen zum Datenschutz sensibler Forschungsdaten.",
+      "src": "Fathom News",
+      "url": "https://dev.to/fathomnews/chatbot-maker-moonshot-hands-scientists-up-to-20000-in-free-credits-5d5b"
+    },
+    {
+      "sub": "Regulierung und Politik",
+      "h": "Kenias Datenschutzbehörde verlangt menschliche Freigabe für KI-Agenten-Zahlungen",
+      "s": "Die kenianische Datenschutzbehörde hat ihre Leitlinie zu KI fortgeschrieben: KI-Agenten, die zahlen, Geld überweisen, Konten sperren oder personenbezogene Daten weitergeben, dürfen das danach nicht ohne dokumentierte menschliche Freigabe tun. Die im November veröffentlichte Fassung umfasst 56 nummerierte Seiten und behandelt erstmals Agenten, Empfehlungs-Feeds und staatliche KI-Nutzung.",
+      "l": "Gegenüber dem Entwurf vom Juli verdoppelt sich der Umfang der Leitlinie fast; neu sind Abschnitte zu autonomen Agenten, zu Empfehlungsalgorithmen und zur KI-Nutzung durch den Staat. Die Behörde listet zudem zwölf Arten von Beschwerden auf, die Bürger einreichen können, wenn KI-Systeme ihre Daten fehlerhaft verarbeiten.\n\nDie Anforderung einer dokumentierten menschlichen Freigabe für Zahlungen und Kontensperrungen greift eine Diskussion auf, die weltweit geführt wird: Wie viel Eigenständigkeit dürfen Handels- und Zahlungsagenten haben, bevor Konsumenten Risiken tragen? Im Vereinigten Königreich prüfen Aufsichten ähnliche Fragen.\n\nDa der Bericht auf einer einzigen Darstellung beruht, gilt die Angabe als unbestätigt. Für afrikanische Entwicklerländer wäre Kenia einer der ersten Staaten mit expliziten Agenten-Regeln.",
+      "src": "PPC Land",
+      "unc": true
+    },
+    {
+      "sub": "Neue Modelle und Releases",
+      "h": "Tencent veröffentlicht Open-Source-Decoder DFly2 für sparsame Sprachmodelle",
+      "s": "Tencents Hunyuan-Infrastrukturteam hat DFly2 als Open-Source-Projekt freigegeben, einen beschleunigenden Speculative-Decoding-Drafter für nativ sparsame Sprachmodelle wie DeepSeek-V4.1-Flash und GLM-5.3-Flash. Laut Herstellerangaben steigt der Durchsatz auf DeepSeek-V4.1-Flash bei 64K Kontext um bis zu 81 Prozent. Die Gewichte, der Trainingscode und ein technischer Bericht sind öffentlich.",
+      "l": "Speculative Decoding lässt ein kleines Hilfsmodell mehrere Tokens vorausschätzen, die das große Modell in einem Durchgang bestätigt. DFly2 verzichtet darauf, einen eigenen Zwischenspeicher zu führen, und liest stattdessen den sparsamen Cache des Zielmodells; das spart bei langen Kontexten viel Speicher.\n\nTencent nennt End-to-End-Beschleunigungen von bis zu 2,97fach auf DeepSeek-V4.1-Flash und 2,36fach auf GLM-5.3-Flash; Spitzenwerte bei langen Agenten-Aufgaben liegen höher. Alle Zahlen sind eigene Tests des Konzerns und nicht unabhängig nachgeprüft.\n\nDas System ist in den verbreiteten Serving-Frameworks vLLM und SGLang einsetzbar. Für Betreiber offener Modelle ist der Wegfall des separaten Drafter-Caches der praktisch wichtigste Fortschritt.",
+      "src": "MarkTechPost"
+    }
+  ]
+}

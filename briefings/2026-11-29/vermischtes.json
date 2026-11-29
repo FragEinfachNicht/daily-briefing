@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "sub": "Wirtschaft",
+      "h": "Ski-Saison startet in Deutschland, Wintersport wird teurer",
+      "s": "In Deutschland hat die Ski-Saison begonnen: In Bayern, im Sauerland und im Schwarzwald ist ausreichend Schnee gefallen, und auch die Temperaturen spielen mit. Das meldete der Tagesschau am Samstag. Wintersportler müssen für den Spaß allerdings wieder tiefer in die Tasche greifen, Liftpreise und Übernachtungen sind im Vergleich zum Vorjahr gestiegen.",
+      "src": "Tagesschau",
+      "t": "13:48"
+    },
+    {
+      "sub": "Kurioses",
+      "h": "100. Macy's Thanksgiving Parade findet nach Wetterabsage statt",
+      "s": "New York hat am Samstag die 100. Ausgabe der Macy's Thanksgiving Day Parade gefeiert, nachdem die traditionelle Parade wegen eines außergewöhnlichen Wetterereignisses hatte verschoben werden müssen. Schwere Stürme hatten zuvor den Ferienverkehr und die Stromversorgung in Teilen der USA gestört. Die Parade bot eine Verschnaufpause nach den turbulenten Tagen.",
+      "src": "Open Chronicle"
+    },
+    {
+      "sub": "Weltgeschehen",
+      "h": "Bewaffnete kapern Frachter im Golf von Aden, geben ihn aber wieder auf",
+      "s": "Bewaffnete haben am Samstag im Golf von Aden einen Frachter gekapert, das Schiff aber kurze Zeit später wieder verlassen und freigegeben. Das teilte die britische Schifffahrtsorganisation UKMTO mit; gekapert wurde die Fracht demnach rund 63 Seemeilen südwestlich des jemenitischen Hafens Balhaf. Keine Gruppe bekannte sich zu dem Vorfall.",
+      "src": "AP",
+      "t": "09:30"
+    },
+    {
+      "sub": "Weltgeschehen",
+      "h": "Schweiz stimmt am Sonntag über AHV-Finanzierung und Feuerwerksinitiative ab",
+      "s": "In der Schweiz entscheiden die Stimmberechtigten am Sonntag über vier eidgenössische Vorlagen, darunter die Finanzierung der 13. AHV-Rente sowie eine Initiative zu Beschränkungen von Feuerwerken. Auch die sogenannte Heiratsstrafe steht zur Abstimmung. Die acht größten Parteien haben sich in einem Parolenspiegel unterschiedlich positioniert.",
+      "src": "SRF"
+    },
+    {
+      "sub": "Sport",
+      "h": "Lille patzt in Le Mans, vier Tage nach dem Coup gegen Bayern",
+      "s": "Der französische Meister Lille hat am Samstag in der Ligue 1 einen Ausrutscher erlebt und beim Aufsteiger Le Mans mit 1:2 verloren. Das matchup folgt nur vier Tage auf den aufsehenerregenden 2:1-Sieg gegen den FC Bayern München in der Champions League. In Le Mans reichte der Schwung nicht, die Mannschaft fiel nach vorne zurück.",
+      "src": "AFP",
+      "t": "23:51"
+    }
+  ]
+}

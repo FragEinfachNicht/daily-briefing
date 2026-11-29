@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Die hundert Schränke in der Umkleide",
+      "s": "In einer Umkleide hängen hundert geschlossene Schränke, nummeriert von 1 bis 100. Vor dem Training geht Person 1 alle Schränke entlang und öffnet jeden einzelnen. Person 2 kippt dann jeden zweiten Schrank, das heißt, geschlossene macht sie auf und offene schließt sie. Person 3 berührt jeden dritten Schrank, Person 4 jeden vierten, und so weiter, bis Person 100 nur noch den Schrank Nummer 100 kippt. Welche Schränke sind am Ende offen?",
+      "sol": "Offen sind genau die Schränke mit den Nummern 1, 4, 9, 16, 25, 36, 49, 64, 81 und 100, also die Quadratzahlen. Begründung: Schrank n wird von genau den Personen kippt, deren Ordnungszahl n teilt, also so oft, wie n Teiler hat. Meiste Zahlen haben Teiler in Paaren, zum Beispiel 12 = 1 x 12 = 2 x 6 = 3 x 4, sodass die Zahl der Kippvorgänge gerade ist und der Schrank am Ende zu ist. Nur bei Quadratzahlen ist einer der Teiler doppelt, zum Beispiel bei 36 = 6 x 6, daher ist ihre Teilerzahl ungerade, es wurde ein ungerades Mal gekippt und der Schrank bleibt offen."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Die Schnur um die Erde",
+      "s": "Um den Äquator der Erde ist eng eine Schnur gespannt, rund 40.000 Kilometer lang. Jetzt wird die Schnur an einer Stelle aufgeschnitten und um genau einen Meter verlängert. Dann wird sie wieder um die Erde gelegt und überall gleich weit von der Erdoberfläche abgehoben, sodass ein gleichmäßiger Spalt entsteht. Wie groß ist dieser Spalt?",
+      "sol": "Der Spalt ist überall rund 16 Zentimeter hoch, und zwar egal wie groß die Kugel ist. Rechnerisch: Der Umfang eines Kreises mit Radius r ist 2 mal Pi mal r. Verlängert man den Umfang um 1 Meter, wächst der Radius um 1 geteilt durch 2 mal Pi, also um etwa 0,159 Meter. Probe: 1 / (2 x 3,14159) = 0,159. Der Spalt beträgt damit rund 15,9 Zentimeter, man könnte eine Katze hindurchschlüpfen lassen. Verblüffend ist, dass dasselbe Ergebnis für eine Kugel vom Tischtennisball bis zur Sonne herauskommt, weil die Formel nur von der Verlängerung abhängt."
+    }
+  ]
+}

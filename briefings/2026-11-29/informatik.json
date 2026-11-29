@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Cyberangriff auf britisches Sozialministerium: Leistungsportale offline",
+      "s": "Das britische Ministerium für Arbeit und Renten (DWP) hat bestätigt, dass ein Cyberangriff dahintersteckt, wenn seit Donnerstagabend Online-Dienste für Renten und Sozialleistungen offline sind. Arbeits- und Rentenminister Pat McFadden sprach von einem unautorisierten Zugriffsversuch auf DWP-Systeme. Zahlungen liefen weiter, Hinweise auf kompromittierte personenbezogene Daten gebe es nicht.",
+      "l": "Betroffen sind unter anderem die Portale für die Staatsrente, Universal Credit und den Behindertenzuschuss Pip sowie der Dienst zur Meldung von Sterbefällen. Das Ministerium macht täglich rund 2,5 Millionen Zahlungen; nach eigenen Angaben laufen Zahlungen normal, obwohl mehrere Dienste bis Samstagmorgen nicht erreichbar blieben. Die nationale Cyberbehörde NCSC und das Government Cyber Coordination Centre unterstützen die Untersuchung.\n\nDer Sicherheitsforscher John Curry von der Bath Spa University vermutete, das Ministerium habe verdächtige Aktivitäten bemerkt und die Systeme vorsorglich abgeschaltet, um Datenabfluss zu verhindern. Die Gewerkschaft PCS kritisierte chronische Unterinvestitionen in die IT; wenige Tage vor dem Vorfall hatte das Ministerium ein Freiwilligkeitsprogramm in seiner Technologieabteilung aufgelegt.\n\nDer Vorfall reiht sich in eine Serie britischer Cyberincidents ein, zuletzt an Flughäfen und in der Lebensmittelbranche. Der Chef der NCSC warnte kürzlich, bis 2028 drohten KI-gestützte Angriffe auf kritische Infrastruktur.",
+      "src": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "Google stoppt Bau eines Rechenzentrums in Belgien auf Behördenanordnung",
+      "s": "Google hat den Bau eines großen Rechenzentrums im wallonischen Charleroi gestoppt, nachdem die regionalen Behörden fehlende Baugenehmigungen bemängelt hatten. Wir haben die Arbeiten eingestellt, im Einklang mit den Anweisungen der lokalen Behörden, sagte ein Konzernsprecher der Agentur AFP. Zuvor hatte Greenpeace auf den Verstoß aufmerksam gemacht.",
+      "l": "Der französischsprachige Streit um das rund 50 Hektar große Gelände, eine frühere Bergbaufläche, schwelt seit Monaten. Die wallonischen Behörden sprachen von einer schweren Ordnungswidrigkeit: dem illegalen Bau eines drei Hektar großen Gebäudes. Die Erlaubnis von 2024 hatte Google später ändern wollen, unter anderem um eine Wasserkühlung aus der nahen Sambre zu betreiben.\n\nDiese Änderung stieß angesichts schwerer Dürren seit dem Frühjahr auf Widerstand; die Regionalregierung lehnte den Antrag im Sommer ab. Google legte dagegen Beschwerde ein, eine Anhörung ist für Januar angesetzt. Bis dahin ruht die Baustelle.\n\nDer Fall ist der jüngste in einer Reihe europäischer Konflikte um KI-Rechenzentren, die viel Wasser und Strom brauchen. Erst im vergangenen Monat hatte die finnische Polizei ein Ermittlungsverfahren zu vorbereitenden Arbeiten an einem Google-Standort in Muhos eingeleitet.",
+      "src": "AFP",
+      "url": "https://www.afp.com/en/google-halts-construction-belgian-data-centre-authorities-order",
+      "t": "15:51"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "NixOS 26.11 Zokor erschienen, basiert auf Linux-Kernel 7.3",
+      "s": "Das NixOS-Team hat am Samstag die halbjährliche Ausgabe 26.11 mit dem Codenamen Zokor veröffentlicht. Das Release basiert auf dem Linux-Kernel 7.3 und bringt die üblichen Aktualisierungen der Pakete und des deklarativen Konfigurationssystems mit. Nutzer wechseln für das Update wie üblich den Systemkanal.",
+      "l": "NixOS setzt auf eine deklarative Konfiguration: Das gesamte System, von installierten Paketen bis zu Diensten, wird in einer Konfigurationsdatei beschrieben und ist damit reproduzierbar und zurückrollbar. Das unterscheidet die Distribution von klassischen Paketverwaltungen und macht sie in Entwicklungsumgebungen und Serverfarmen beliebt.\n\nDas Release erscheint im gewohnten Halbjahrestakt und nummeriert sich aus Jahr und Monat; 26.11 steht damit für November 2026. Umgeben ist der Release von einer Reihe weiterer Linux-Neuerscheinungen der vergangenen Tage, darunter die Beta von Linux Mint 27 und Pop!_OS 26.04 LTS von System76.\n\nFür den Umstieg gelten die üblichen Hinweise: Nutzer sollten vor dem Kanalwechsel Backup und Proprietary-Treiber-Konfiguration prüfen. Details zu einzelnen Paketversionen listet das Changelog des Projekts.",
+      "src": "Wisevoter"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "Wine 11.23 erschienen: bessere ARM64-Unterstützung für macOS",
+      "s": "Die Open-Source-Kompatibilitätsschicht Wine ist in der Version 11.23 erschienen. Das Update verbessert nach Entwicklerangaben die Unterstützung für ARM64-Macs und erlaubt die Emulation von AVX-Befehlen in 32-Bit-Umgebungen auf ARM64-Hardware. Wine ermöglicht das Ausführen von Windows-Programmen unter Linux und anderen Systemen.",
+      "l": "Wine übersetzt Windows-Programmaufrufe in die Schnittstellen des Wirtsbetriebssystems, ohne dass Windows selbst installiert werden muss. Die ARM64-Fähigkeiten gewinnen an Bedeutung, weil Apple seit Jahren nur noch eigene ARM-Chips baut und klassische x86-Windows-Software dort sonst nur über Umwege läuft.\n\nNeu ist in 11.23 nach Angaben des Projektarchivs auch die Emulation von AVX-Instruktionen innerhalb der 32-Bit-Emulation auf ARM64, was ältere Windows-Anwendungen, die auf diese Befehlssatzerweiterungen setzen, weiter öffnet. Das Projekt veröffentlicht etwa alle zwei Wochen eine neue Version in der 11er-Reihe.\n\nFür Anwender lohnt der Blick ins Changelog, bevor produktive Umgebungen aktualisiert werden; einzelne Anwendungen verhalten sich je nach Übersetzungspfad unterschiedlich.",
+      "src": "Linux Doctor"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Hongkong will Cyberabwehr nach Hackerwelle mit KI stärken",
+      "s": "Nach einer Welle von Hacking-Vorfällen will Hongkong seine Cyberabwehr mit Hilfe von Künstlicher Intelligenz ausbauen. Das meldet der Nachrichtendienst Monitor the Situation unter Verweis auf die zuständigen Behörden. Details zur geplanten Technik und zum Zeitplan nannte der Bericht nicht.",
+      "l": "Hongkong gehört als Finanzplatz zu den am stärksten umkämpften Cyberräumen Asiens und hatte in den vergangenen Monaten wiederholt Angriffe auf Behörden und Unternehmen zu verzeichnen. Der Einsatz von KI in der Verteidigung soll laut dem Bericht helfen, Anomalien im Netzverkehr schneller zu erkennen und Vorfälle zu triagieren.\n\nSicherheitsexperten weisen darauf hin, dass solche Systeme nur so gut sind wie die Daten und Prozesse um sie herum und dass Angreifer dieselben Werkzeuge nutzen. Wie die Behörden die Ankündigung konkret umsetzen wollen, bleibt abzuwarten.",
+      "src": "Monitor the Situation",
+      "unc": true
+    }
+  ]
+}

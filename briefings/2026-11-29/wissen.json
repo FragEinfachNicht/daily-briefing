@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "sub": "Astronomie",
+      "h": "Auf dem Neptun wehen die schnellsten Winde des Sonnensystems",
+      "s": "In der Atmosphäre des äußersten Planeten Neptun werden Windgeschwindigkeiten von bis zu rund 2.000 Kilometern pro Stunde gemessen, schneller als auf jedem anderen Planeten. Das ist erstaunlich, weil Neptun wegen seiner großen Entfernung von der Sonne nur wenig Sonnenenergie erhält. Wissenschaftler vermuten, dass Wärme aus dem Planeteninneren die Stürme antreibt."
+    },
+    {
+      "sub": "Körper",
+      "h": "Im Körper steckt genug Eisen für einen kleinen Nagel",
+      "s": "Der Körper eines Erwachsenen enthält nur etwa drei bis vier Gramm Eisen, eine Menge, die etwa in einem kleinen Nagel Platz fände. Trotzdem leistet das Spurenelement Großes: Es ist der Kern des roten Blutfarbstoffs Hämoglobin, der Sauerstoff transportiert. Nur ein kleiner Teil des Eisens geht dem Körper täglich verloren, deshalb reicht die normale Ernährung meist aus."
+    },
+    {
+      "sub": "Natur",
+      "h": "Koalas haben Fingerabdrücke fast wie Menschen",
+      "s": "Die Fingerkuppen von Koalas tragen Papillarlinien, die unter dem Mikroskop kaum von menschlichen Fingerabdrücken zu unterscheiden sind. Forscher fanden das im Jahr 2004 heraus, als ein Zoo eine tatorttypische Abdruckentnahme durchführte. Der Grund ist vermutlich die ähnliche Funktion: Auch Koalas greifen mit nackten, feuchten Fingerkuppen nach rauen Ästen, weshalb sich dieselbe Oberflächenstruktur entwickelte."
+    },
+    {
+      "sub": "Geschichte",
+      "h": "Der kürzeste Krieg der Geschichte dauerte 38 Minuten",
+      "s": "Der Anglo-Sansibar-Krieg vom 27. August 1896 gilt als kürzester Krieg der Geschichte. Nach dem Tod des pro-britischen Sultanen bestieg sein Cousin ohne britische Zustimmung den Thron, woraufhin britische Kriegsschiffe den Palast beschossen. Nach etwa 38 Minuten war es vorbei, der Palast brannte, der neue Sultan floh in die deutsche Botschaft."
+    },
+    {
+      "sub": "Alltag",
+      "h": "Werbung zeigt Uhren fast immer auf zehn nach zehn",
+      "s": "Auf Plakaten und in Shops zeigen Uhren fast immer eine Zeit um 10:10 Uhr. Der Grund ist optisch: Die Zeiger bilden ein aufrechtes V, rahmen das Markenlogo am oberen Zifferblatt ein und verdecken weder Datum noch andere Anzeigen. Früher kursierten auch Deutungen wie ein lächelndes Gesicht oder der Todeszeitpunkt von Abraham Lincoln, die halten der Überprüfung nicht stand."
+    }
+  ]
+}

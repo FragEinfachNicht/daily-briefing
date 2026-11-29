@@ -27,3 +27,8 @@
 2026-11-28 | Wombats hinterlassen würfelförmigen Kot
 2026-11-28 | Haie sind älter als Bäume
 2026-11-28 | Die Antarktis ist die größte Wüste der Erde
+2026-11-29 | Auf dem Neptun wehen die schnellsten Winde des Sonnensystems
+2026-11-29 | Im menschlichen Körper steckt genug Eisen für einen kleinen Nagel
+2026-11-29 | Koalas haben Fingerabdrücke, die menschlichen täuschend ähnlich sind
+2026-11-29 | Der kürzeste Krieg der Geschichte dauerte 38 Minuten
+2026-11-29 | Werbeuhren zeigen fast immer zehn nach zehn

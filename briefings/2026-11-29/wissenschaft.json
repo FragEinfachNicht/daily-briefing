@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "sub": "Raumfahrt und Natur",
+      "h": "Hera-Mission: DART-Einschlag hinterließ stadiongroßen Krater auf Dimorphos",
+      "s": "Vier Jahre nach dem gezielten Einschlag der NASA-Sonde DART hat die europäische Raumsonde Hera die Folgen am Asteroiden Dimorphos vermessen: Eine Seite des nur rund 151 Meter großen Mondes ist zu einem stadiongroßen Krater abgeflacht, und der Asteroid taumelt chaotisch. Zudem umkreisen hunderte zuvor unbekannte Felsbrocken das Doppelasteroidensystem.",
+      "l": "DART war am 26. September 2022 mit rund 22.500 km/h auf Dimorphos getroffen und hatte dessen Umlaufzeit um den größeren Asteroiden Didymos um 33 Minuten verkürzt. Die europäische Mission Hera, im Oktober 2024 gestartet, erreichte das System in diesem November und umkreist es nun in 25 bis 30 Kilometern Abstand. Ihre Kameras zeigen die Einschlagsseite als breit abgeflachte Fläche statt der früheren Rundung.\n\nDer Einschlag schleuderte laut früheren Messungen über eine Million Kilogramm Gestein ins All; hunderte dieser Brocken bewegen sich inzwischen im System. Wichtig für künftige Planetenverteidigungspläne: Der ausgetretene Gesteinsschleier gab dem Asteroiden einen zusätzlichen Schubs nach dem Prinzip des Rückstoßes, dessen Stärke von der Beschaffenheit des Zielkörpers abhängt.\n\nESA-Generaldirektor Josef Aschbacher nannte die Mission ein Musterbeispiel internationaler Zusammenarbeit, Missionsleiter Patrick Michel verglich Hera mit einem Ermittler, der zum Unfallort zurückkehrt. Die Auswertung läuft, die beiden CubeSats Milani und Juventas sollen noch detailliertere Daten liefern.",
+      "src": "Phys.org",
+      "url": "https://phys.org/news/2026-11-hera-reveals-stadium-sized-asteroid.html"
+    },
+    {
+      "sub": "Umwelt und Klima",
+      "h": "Bilanz der Klimakonferenz: Wissenschaftler kritisieren COP31 als zu zögerlich",
+      "s": "Nach dem Ende der UN-Klimakonferenz COP31 in der Türkei ziehen Wissenschaftler eine ernüchterte Bilanz: Am Schlusstag lag die globale Durchschnittstemperatur zeitweise 2,2 Grad über dem vorindustriellen Niveau, während die Verhandlungen stockten. Forscher wie James Kirkham von der International Cryosphere Climate Initiative nannten das Ergebnis ein gemischtes Resultat und eine Realitätsprüfung für den Prozess.",
+      "l": "Kirkham erklärte, das Resultat sei vielleicht nicht das, was die Welt gewollt, aber das, was sie gebraucht habe: ein Hinweis, dass der Verhandlungsprozess den eskalierenden Klimafolgen nicht im nötigen Tempo und Umfang Herr wird. In der Schlussphase waren die Gespräche zwischen den Blöcken weitgehend festgefahren.\n\nDie Konferenz endete in einer Phase extremer Wetterereignisse: In Indien zogen in einer einzigen Nachmonsunzeit drei Wirbelstürme über Land, in Nepal schmelzen Himalajagletscher in besorgniserregendem Tempo, weltweit gehen Korallenriffe zurück. Parallel meldete der europäische Klimawandeldienst in dieser Woche erstmals eine ganze Woche mit Werten mehr als zwei Grad über vorindustriellem Niveau.\n\nNeuere Forschung lässt vermuten, dass die globalen Emissionen 2026 ihren Höhepunkt erreicht haben könnten. Forscher warnen jedoch, ein Höchststand sei nicht gleichbedeutend mit den nötigen tiefen Kürzungen, und das kommende Jahr könnte noch wärmer werden.",
+      "src": "The Print (PTI)"
+    },
+    {
+      "sub": "Medizin und Gesundheit",
+      "h": "Studie: Zwei wenig bekannte Ewigkeitschemikalien erhöhen Leberkrebsrisiko",
+      "s": "Zwei bislang weniger beachtete Ewigkeitschemikalien aus der PFAS-Familie sind laut einer neuen Studie mit bis zu 2,5fach erhöhten Chancen verbunden, an Leberkrebs zu erkranken. Die Forscher sehen darin Hinweise auf eine gefährliche Wechselwirkung der Stoffe untereinander. Die Ergebnisse zeigen, wie weit die Gesundheitsrisiken der Industriechemikalien über die bekannten Vorreiterstoffe hinausreichen.",
+      "l": "PFAS, umgangssprachlich Ewigkeitschemikalien, zerfallen in der Umwelt kaum und reichern sich in Wasser, Boden und Nahrungsketten an. Bisher standen vor allem einige prominenten Vertreter im Fokus der Forschung; die neue Arbeit richtet den Blick auf Stoffe, die bislang wenig reguliert und untersucht sind.\n\nDie Autoren berichten von bis zu 2,5fach erhöhten Chancen für Leberkrebs bei Exposition gegenüber beiden Stoffen und vermuten, dass sie sich in ihrer Wirkung gegenseitig verstärken. Solche Beobachtungsdaten zeigen Zusammenhänge, beweisen aber für sich allein keine Kausalität; die genaue biologische Wirkweise ist Gegenstand weiterer Forschung.\n\nDie Ergebnisse könnten die laufende Debatte über Grenzwerte und Verbote befeuern. In der EU und den USA werden PFAS-Restriktionen bereits diskutiert, die Industrie wehrt sich gegen weitreichende Ausstiegsszenarien.",
+      "src": "ScienceDaily"
+    },
+    {
+      "sub": "Forschung und Entdeckungen",
+      "h": "Studie: Mäßige Kalorienreduktion senkt Entzündungsmarker unabhängig vom Gewicht",
+      "s": "Forscher der Yale University haben festgestellt, dass mäßige Kalorienrestriktion ein Immunprotein senkt, das mit Alterung und chronischen Entzündungen in Verbindung gebracht wird, und zwar offenbar unabhängig vom Gewichtsverlust. Das legt nahe, dass die Kalorienaufnahme selbst den Immunstatus im Alter beeinflusst. Die Studie erschien am Samstag.",
+      "l": "Chronische Entzündungen im Alter gelten als Treiber vieler Zivilisationskrankheiten, von Herz-Kreislauf-Leiden bis zu Demenz. Das von den Yale-Forschern untersuchte Immunprotein gehört zu den Molekülen, deren Spiegel mit dem Altern steigt. Dass mäßige Reduktion der Nahrungszufuhr ihn senkt, ohne dass Probanden abnehmen mussten, ist der zentrale Befund.\n\nDas Team untersucht seit Jahren, wie begrenzte Kalorienaufnahme den Stoffwechsel von Menschen verändert. Die neue Arbeit stützt die These, dass zelluläre Umschaltprozesse, etwa die Autophagie, unabhängig vom Körpergewicht wirken. Einschränkend gilt: Es handelte sich um eine kontrollierte Studie mit begrenzter Teilnehmerzahl und beobachteter Dauer.\n\nDie Autoren raten ausdrücklich nicht zu radikalem Hungern. Die Ergebnisse fließen in die Forschung zu Ernährungsinterventionen ein, die das gesunde Altern verlangsamen sollen.",
+      "src": "ScienceDaily"
+    },
+    {
+      "sub": "Medizin und Gesundheit",
+      "h": "Große finnische Studie: Schlaf nach 50 prägt Länge des Erwerbslebens",
+      "s": "Wie gut und wie lange Menschen nach dem 50. Lebensjahr schlafen, könnte einer großen finnischen Studie zufolge beeinflussen, wie lange sie im Erwerbsleben bleiben. Die Untersuchung verbindet Schlafmuster mit der Dauer der späteren Berufstätigkeit. Sie reiht sich in die Forschung ein, die Schlaf als zentralen Gesundheitsfaktor im Alter behandelt.",
+      "l": "Die Forscher werteten für die Arbeit langjährige Befragungs- und Registerdaten aus Finnland aus, in denen Schlafqualität und -dauer über viele Jahre dokumentiert sind. Dem Ergebnis zufolge hängt der Zeitpunkt des Ausscheidens aus dem Arbeitsleben erkennbar mit den Schlafgewohnheiten im mittleren und höheren Alter zusammen.\n\nSchlafforscher sehen darin ein weiteres Indiz, dass Schlafstörungen nicht nur Beschwerden sind, sondern messbare wirtschaftliche und gesundheitliche Folgen haben. In vielen Ländern steigt das Renteneintrittsalter, gleichzeitig nehmen Schlafprobleme im Alter zu, was den Druck auf betroffene Beschäftigte erhöht.\n\nDie Autoren betonen, dass Korrelationen keine Kausalbelege sind und Faktoren wie Krankheiten oder Arbeitsbelastung eine Rolle spielen. Praktisch weisen sie auf frühzeitige Behandlung von Schlafstörungen hin, etwa bei Schichtarbeitenden.",
+      "src": "ScienceDaily"
+    },
+    {
+      "sub": "Natur",
+      "h": "Erdbeben der Stärke 5,0 in Südkalifornien gemeldet",
+      "s": "In Südkalifornien hat es am Samstag nach vorläufigen Angaben des US-Erdbebeninstituts USGS ein Erdbeben der Stärke 5,0 gegeben. Über Schäden oder Verletzte lagen zunächst keine gesicherten Angaben vor. Das Beben wurde von mehreren Messstationen registriert, die Daten sind noch vorläufig.",
+      "l": "Das Epizentrum lag laut den vorläufigen Angaben in der Region südlich von Los Angeles, wo die Pazifische und die Nordamerikanische Platte an der San-Andreas-Verwerfung aneinander abgleiten. Erdbeben dieser Stärke sind dort nicht ungewöhnlich, können aber Schäden an älteren Bauwerken verursachen.\n\nIn den Stunden nach dem Beben waren zunächst keine Angaben zu Schäden oder Verletzten bekannt; die Angaben zu Stärke und Tiefe können sich nach Auswertung der Messdaten noch verschieben. Behörden riefen die Bevölkerung zur Vorsicht bei Nachbeben auf.",
+      "src": "Open Chronicle (USGS vorläufig)",
+      "unc": true
+    }
+  ]
+}
