@@ -32,3 +32,7 @@
 2026-11-29 | Koalas haben Fingerabdrücke, die menschlichen täuschend ähnlich sind
 2026-11-29 | Der kürzeste Krieg der Geschichte dauerte 38 Minuten
 2026-11-29 | Werbeuhren zeigen fast immer zehn nach zehn
+2026-11-30 | Kühe dösen im Stehen, tief schlafen nur liegend
+2026-11-30 | Der Mond entfernt sich jährlich rund 3,8 cm von der Erde
+2026-11-30 | Kaiserpinguine tauchen über 500 Meter tief
+2026-11-30 | Pedro Lascuráin: kürzeste Präsidentschaft, Mexiko 1913, etwa 45 Minuten

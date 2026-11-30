@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Drei Türen, ein Auto, zwei Ziegen",
+      "s": "Sie nehmen an einer Gameshow teil. Vor Ihnen stehen drei Türen. Hinter einer steht ein Auto, hinter den anderen beiden jeweils eine Ziege. Sie zeigen auf Tür 1. Der Moderator, der weiß, wo das Auto steht, öffnet Tür 3 mit einer Ziege und fragt: Möchten Sie zu Tür 2 wechseln? Was bringt Ihnen der Wechsel?",
+      "sol": "Der Wechsel verdoppelt Ihre Gewinnchance von einem Drittel auf zwei Drittel. Begründung: Ihr erster Tipp trifft mit Wahrscheinlichkeit 1/3 das Auto. Dann verlieren Sie durch den Wechsel. In den übrigen 2/3 der Fälle steht das Auto hinter einer der beiden anderen Türen, und der Moderator hat die Ziegentür bereits geöffnet, dann gewinnt man durch den Wechsel. Da der Moderator immer eine Ziegentür öffnet, verändert er an diesen Wahrscheinlichkeiten nichts. Bleiben gewinnt also in 1/3 der Fälle, Wechseln in 2/3."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Die Fliege zwischen zwei Zügen",
+      "s": "Zwei Züge stehen 200 Kilometer voneinander entfernt und fahren mit je 100 km/h aufeinander zu. Im selben Moment startet zwischen ihnen eine Fliege, die mit 150 km/h zwischen den Zügen hin und herfliegt, bis sie zusammenstoßen. Welche Strecke legt die Fliege insgesamt zurück?",
+      "sol": "Die Fliege schafft 150 Kilometer. Der Trick ist, nicht die unendlich vielen Hin- und Herflüge zu berechnen, sondern die Flugzeit. Die Züge nähern sich mit zusammen 200 km/h, also treffen sie nach 200 km geteilt durch 200 km/h nach genau einer Stunde aufeinander. Die Fliege fliegt diese eine Stunde lang mit 150 km/h und legt damit 150 Kilometer zurück. Probe: 150 km/h mal 1 Stunde ergibt 150 km."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "sub": "Hardware und Chips",
+      "h": "Samsung will bald seinen ersten humanoiden Roboter vorstellen",
+      "s": "Samsung will nach Informationen von heise online in Kürze seinen ersten eigenen humanoiden Roboter vorstellen. Der Konzern tritt damit in einen Markt, in dem derzeit vor allem US-Unternehmen aktiv sind. Details zum Gerät sind noch nicht bekannt.",
+      "l": "Der Elektronikkonzern arbeitet nach Angaben des Fachportals heise online an einem zweibeinigen Roboter und will diesen noch vor Jahresende offiziell zeigen. Samsung hatte sich in den vergangenen Jahren mehrfach mit Robotik-Startups und Chip-Tochtern positioniert, um die Technik für eigene Geräte zu bündeln.\n\nDer Markt für humanoide Roboter wächst schnell. In den USA arbeiten Firmen wie Tesla und mehrere Startups an Maschinen, die in Fabriken und Lagerhallen körperliche Arbeit übernehmen sollen. Kritiker verweisen darauf, dass kaum ein Gerät heute das leistet, was die Videos der Hersteller zeigen.\n\nOb Samsungs Roboter zunächst für Industriekunden oder Privathaushalte gedacht ist, war zum Zeitpunkt der Berichterstattung nicht bekannt. Beobachter erwarten eine Vorstellung auf einer der kommenden Samsung-Veranstaltungen.",
+      "src": "heise online",
+      "t": "19:12"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Österreich verbietet smarte Brillen mit Kamera an Schulen",
+      "s": "In Österreich dürfen smarte Brillen mit Kamerafunktion an Schulen künftig nicht mehr getragen werden. Das Verbot soll Schüler und Lehrpersonal vor heimlichen Aufnahmen schützen. Auch in Deutschland schränken Kliniken den Einsatz solcher Geräte inzwischen ein.",
+      "l": "Die Regelung trifft Geräte wie die smarten Brillen großer Hersteller, die unauffällig Fotos und Videos aufnehmen können. An Schulen sollen sie künftig tabu sein. Hintergrund sind Datenschutzbedenken und der Schutz der persönlichen Sphäre von Kindern und Jugendlichen, die oft nicht bemerken, dass sie gefilmt werden.\n\nDer Schritt reiht sich in eine europäische Diskussion ein. In Deutschland berichten zuletzt mehrere Kliniken, dass sie smarte Kamerabrillen für Besucher und Personal einschränken. Die Geräte sind technisch kaum von normalen Brillen zu unterscheiden.\n\nWie das Verbot kontrolliert werden soll, ist offen. Datenschützer fordern zudem klare Kennzeichnungspflichten für Geräte, die unauffällig aufnehmen können.",
+      "src": "heise online",
+      "t": "17:59"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "handyticket.de ausgefallen: Fahrkarten-Apps vieler Verbünde gestört",
+      "s": "Der Tickethändler handyticket.de war am Sonntag über Stunden nicht erreichbar. Von der Störung waren die Fahrkarten-Apps zahlreicher deutscher Verkehrsverbünde betroffen. Kunden konnten zeitweise keine Tickets kaufen.",
+      "l": "handyticket.de bietet im Auftrag vieler regionaler Verkehrsverbünde die technische Infrastruktur für den mobilen Ticketkauf. Als der Dienst am Sonntag ausfiel, waren deshalb nicht nur die eigene Seite, sondern gleich mehrere Fahrkarten-Apps im ganzen Land betroffen. Reisende berichteten, sie konnten weder Tickets kaufen noch bestehende Tickets abrufen.\n\nDas Unternehmen meldete die Störung im Laufe des Sonntags und arbeitete nach eigenen Angaben an einer Behebung. Ein genauer Zeitpunkt für die vollständige Wiederherstellung stand zunächst nicht fest.\n\nDer Vorfall zeigt, wie zentralisiert die Ticket-Infrastruktur des öffentlichen Verkehrs geworden ist: Ein einziger Anbieter kann mit einem Ausfall den digitalen Ticketkauf vieler Verbünde gleichzeitig lahmlegen.",
+      "src": "heise online",
+      "t": "15:49"
+    },
+    {
+      "sub": "Plattformen",
+      "h": "X führt neue Jugendschutzfunktionen für minderjährige Nutzer ein",
+      "s": "Der Kurznachrichtendienst X hat neue Schutzfunktionen für minderjährige Nutzer eingeführt. Damit will das Unternehmen den Umgang junger Nutzer mit problematischen Inhalten besser kontrollieren. Beobachter verweisen auf die bisherige, teils kritisierte Moderationspraxis der Plattform.",
+      "l": "Der unter anderem von Elon Musk geführte Dienst will mit den neuen Funktionen verhindern, dass Minderjährige problematische Inhalte sehen oder von anderen Nutzern bedrängt werden. Details zu den Filtern und Kontrollmöglichkeiten veröffentlichte das Unternehmen mit dem Rollout.\n\nDer Schritt fällt in eine Phase verschärfter Regulierung: In der EU gilt der Digital Services Act, in Großbritannien der Online Safety Act. Beide verpflichten Plattformen, Kinder wirksam vor schädlichen Inhalten zu schützen, und drohen bei Verstößen mit hohen Bußgeldern.\n\nKritiker bezweifeln, dass technische Filter allein ausreichen, und verweisen auf die personalisierten Empfehlungssysteme von X, die auch kontroverse Inhalte stark verbreiten. Die Wirksamkeit der neuen Funktionen muss sich erst zeigen.",
+      "src": "heise online",
+      "t": "16:58"
+    },
+    {
+      "sub": "E-Mobilität",
+      "h": "VW-Tochter startet Angebot: E-Auto als Stromspeicher zu Hause",
+      "s": "Eine Tochter des VW-Konzerns startet ein Angebot für bidirektionales Laden: Das E-Auto kann Strom zurück ins Hausnetz beziehungsweise ins Stromnetz einspeisen. Kunden sollen damit Stromkosten sparen können. Voraussetzung sind ein passendes Fahrzeug und eine geeignete Wallbox.",
+      "l": "Beim bidirektionalen Laden fließt der Strom nicht nur in eine Richtung: Das E-Auto dient als großer Speicher, der günstigen Solar- oder Nachtstrom zwischenspeichert und bei Bedarf wieder abgibt. Eine VW-Tochter bietet das nun als Dienst an, inklusive passender Hardware und Tarifen.\n\nFür Haushalte mit Photovoltaikanlage kann das lohnen: Der selbst erzeugte Solarstrom aus dem geparkten Auto lässt sich abends und nachts nutzen. Auch die Stromnetze profitieren, weil tausende Autos zusammen wie ein virtuelles Kraftwerk Ausgleichsleistung liefern können.\n\nNoch ist die Zahl kompatibler Fahrzeuge begrenzt, nicht jedes Modell erlaubt das Zurückspeisen. Branchenbeobachter erwarten, dass bidirektionales Laden in den nächsten Jahren bei Neuwagen zum Standard wird.",
+      "src": "heise online",
+      "t": "17:56"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Pop!_OS 26.04 LTS und Linux Mint 27 Beta erschienen",
+      "s": "In der Open-Source-Welt sind diese Woche mehrere wichtige Versionen erschienen. System76 hat Pop!_OS 26.04 LTS mit dem eigenen COSMIC-Desktop veröffentlicht, Linux Mint 27 ist als Beta mit Ubuntu-26.04-Basis verfügbar. Außerdem schließt Flatpak 1.18.6 zwei Sicherheitslücken.",
+      "l": "System76 hat Pop!_OS 26.04 LTS als Version mit Langzeitunterstützung veröffentlicht. Das Besondere: Die Distribution setzt auf den hauseigenen COSMIC-Desktop, den der Hersteller in Rust entwickelt hat. Linux Mint 27 ist derweil als Beta auf Basis von Ubuntu 26.04 LTS verfügbar.\n\nDazu kamen weitere Aktualisierungen: Firefox 161 bringt unter anderem Einstellungen für VPNs pro Website, Qt Creator 21 erhält eine Integration für KI-Agenten. Die Datenschutz-Distribution Tails erschien in Version 7.18 mit aktualisiertem Tor-Browser.\n\nSicherheitsrelevant: Flatpak 1.18.6 schließt zwei Sicherheitslücken. Nutzer von Flatpak-basierten Systemen sollten die Aktualisierung zeitnah einspielen.",
+      "src": "Linuxiac",
+      "url": "https://linuxiac.com/linuxiac-weekly-wrap-up-week-48-2026-november-23-29/"
+    },
+    {
+      "sub": "Autonomes Fahren",
+      "h": "Tesla zeigt sich zuversichtlich bei EU-Freigabe für autonomes Fahren",
+      "s": "Nach Angaben von heise online zeigt sich Teslas Werksleiter zuversichtlich, dass die EU eine Freigabe für das vollautonome Fahren erteilt. Das System FSD ist in Europa bislang nicht zugelassen. Ein Zeitplan nannte das Unternehmen nicht.",
+      "l": "Teslas Fahrassistent FSD erlaubt in den USA unter Aufsicht des Fahrers weite Strecken ohne Eingriffe. In Europa ist das System wegen strengerer Zulassungsregeln bislang nicht verfügbar. Der Tesla-Werksleiter äußerte nun nach Informationen von heise online Zuversicht, dass die Europäische Union eine Freigabe erteilen wird.\n\nDie Hürden in Europa sind hoch: Zulassungsbehörden verlangen detaillierte Nachweise zur Sicherheit des Systems, etwa wie zuverlässig es auf ungewöhnliche Verkehrssituationen reagiert. Verkehrsrechtliche Fragen, etwa wer bei einem Unfall haftet, sind bislang nicht abschließend geregelt.\n\nFür Tesla wäre eine europäische Zulassung wichtig, um im umkämpften E-Auto-Markt gegen chinesische und europäische Konkurrenz bestehen zu können. Ein konkreter Termin für die Freigabe nannte das Unternehmen nicht.",
+      "src": "heise online",
+      "t": "14:09"
+    }
+  ]
+}

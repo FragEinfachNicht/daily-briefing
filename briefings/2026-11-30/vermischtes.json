@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "sub": "Sport",
+      "h": "Antonelli gewinnt Formel-1-Rennen in Katar",
+      "s": "Kimi Antonelli hat den Großen Preis von Katar gewonnen und seinen zehnten Saisonsieg geholt. Für Mercedes gab es einen Doppelsieg, Teamkollege George Russell wurde Zweiter, hatte zuvor aber Pech durch ein Wrackteil und einen schlechten Boxenstopp. Oscar Piastri kam auf Platz drei, Audi holte Punkte. Das vorletzte Rennen der Saison steigt am kommenden Sonntag in Abu Dhabi.",
+      "src": "motorsport-total"
+    },
+    {
+      "sub": "Sport",
+      "h": "Italien gewinnt vierten Davis Cup in Folge",
+      "s": "Italien hat den Davis Cup zum fünften Mal gewonnen und den vierten Titel in Folge geholt, diesmal ohne seinen Star Jannik Sinner. Im Finale setzten sich Lorenzo Musetti und Andrea Vavassori im entscheidenden Doppel gegen Spaniens Duo Carlos Alcaraz und Marcel Granollers mit 6:2 und 7:5 durch.",
+      "src": "watson"
+    },
+    {
+      "sub": "Sport",
+      "h": "Frankreich schlägt Südafrika im Rugby-Finale",
+      "s": "Frankreich hat das Finale der Rugby Nations Championship im Londoner Twickenham-Stadion gegen Südafrika mit 40:34 gewonnen. Den entscheidenden Versuch legte Théo Attissogbe in der 84. Minute. Es ist der erste Titel des Turniers für Frankreich, das an diesem Montag die Spitze der Weltrangliste übernehmen wird.",
+      "src": "AFP"
+    },
+    {
+      "sub": "Sport",
+      "h": "Schock für Gukesh: Herausforderer gewinnt WM-Partie fünf",
+      "s": "Bei der Schach-Weltmeisterschaft in Genf hat Herausforderer Javokhir Sindarov die fünfte Partie gegen Weltmeister Gukesh Dommaraju gewonnen. Dem Titelträger unterlief in der Endphase ein grober Fehler. Nach vier Remis führt Sindarov mit 3:2, an diesem Montag beginnt Partie sechs.",
+      "src": "sportschau"
+    },
+    {
+      "sub": "Kurioses",
+      "h": "Französische Läufer in Chile wegen heiliger Geoglyphe festgenommen",
+      "s": "Bei einem Wüstenlauf in Chile sind 14 französische Sportler festgenommen worden, weil sie das Gelände der heiligen Geoglyphe Géant de Tarapacá betreten hatten. Die rund 86 Meter hohe Bodenzeichnung in der Atacama-Wüste ist mehr als 600 Jahre alt und für die indigene Bevölkerung heilig. Der gesperrte Bereich darf nicht betreten werden.",
+      "src": "AFP"
+    }
+  ]
+}
