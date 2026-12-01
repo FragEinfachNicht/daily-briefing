@@ -36,3 +36,7 @@
 2026-11-30 | Der Mond entfernt sich jährlich rund 3,8 cm von der Erde
 2026-11-30 | Kaiserpinguine tauchen über 500 Meter tief
 2026-11-30 | Pedro Lascuráin: kürzeste Präsidentschaft, Mexiko 1913, etwa 45 Minuten
+2026-12-01 | Delfine schlafen mit nur einer Hirnhälfte
+2026-12-01 | Auf Neptun und Uranus wird Diamantenregen vermutet
+2026-12-01 | Der Amazonas wird von keiner einzigen Brücke überquert
+2026-12-01 | Eulen können ihre Augen nicht bewegen, drehen aber den Kopf bis zu 270 Grad

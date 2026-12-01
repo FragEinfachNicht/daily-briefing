@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Die Brücke bei Nacht",
+      "s": "Vier Wanderer stehen nachts vor einer engen Brücke, über die höchstens zwei gleichzeitig gehen können. Sie haben nur eine einzige Taschenlampe, die bei jedem Gang mit dabei sein muss. Die Wanderer brauchen für die Überquerung 1, 2, 5 und 10 Minuten; eine Gruppe geht so schnell wie ihr langsamstes Mitglied. Wie schaffen es alle vier in höchstens 17 Minuten auf die andere Seite?",
+      "sol": "Mit der Reihenfolge 2 und 1 überqueren (2 Minuten), 1 kehrt mit der Lampe zurück (1), 5 und 10 überqueren (10), 2 kehrt zurück (2), 2 und 1 überqueren (2). Summe: 2 + 1 + 10 + 2 + 2 = 17 Minuten. Der Trick: Die zwei Langsamen müssen gemeinsam gehen, damit ihre Zeiten sich nicht addieren. Wer stattdessen immer den Schnellsten als Boten schickt, braucht 1 + 2 + 1 + 5 + 1 + 10 + 1 = 19 Minuten und scheitert."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Die Quadrate auf dem Schachbrett",
+      "s": "Wie viele Quadrate enthält ein gewöhnliches Schachbrett mit 8 mal 8 Feldern, wenn man außer den einzelnen Feldern auch alle größeren Quadrate mitzählt, die aus mehreren Feldern bestehen?",
+      "sol": "Es sind 204 Quadrate. Es gibt 8 mal 8 = 64 Quadrate der Kante 1, 7 mal 7 = 49 der Kante 2, 6 mal 6 = 36 der Kante 3 und so weiter bis zu einem Quadrat der Kante 8, dem Brett selbst. Insgesamt also 64 + 49 + 36 + 25 + 16 + 9 + 4 + 1 = 204. Probe: Die Summe der Quadrate von 1 bis 8 ergibt 8 x 9 x 17 geteilt durch 6 = 204."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Verdacht auf Cyberangriff: Deutschlandticket-App weiter gestört",
+      "s": "Die Deutschlandticket-App und Apps mehrerer Verkehrsverbünde zeigen seit dem vergangenen Donnerstag gebuchte und bezahlte Fahrkarten nicht richtig an. Nach heise-Informationen hat der IT-Dienstleister Init Cloud Solutions einen behördlich gemeldeten Sicherheitsvorfall bestätigt. Der Verdacht auf einen Cyberangriff mit betroffenen Kundendaten erhärtet sich.",
+      "l": "Init Cloud Solutions hatte die Unregelmäßigkeiten laut heise am 25. November festgestellt und betroffene Systeme daraufhin vom Netz genommen. Das Unternehmen selbst spricht nur vage von Unregelmäßigkeiten auf einem Teilsystem in Deutschland, die durch Monitoring frühzeitig erkannt worden seien. heise liegen inzwischen Hinweise aus mehreren unabhängigen Quellen vor, wonach Unternehmenskunden über einen IT-Sicherheitsvorfall informiert wurden, der den Behörden fristgerecht gemeldet worden sei.\n\nVon der Störung sind neben der Deutschlandticket-App die Ticketverwaltung mehrerer Verkehrsverbünde und Stadtwerke betroffen. Stichproben von heise zeigen, dass Apps wie die der Berliner BVG oder der Münchner MVGo funktionieren; sie nutzen die Dienste von Init offenbar nicht.\n\nDer Vorfall zeigt erneut, wie abhängig die digitale Infrastruktur des Nahverkehrs von einzelnen Dienstleistern ist. Ob Kundendaten abgeflossen sind, ist offen.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/Hinweise-auf-Cyberattacke-Deutschlandticket-App-und-weitere-noch-offline-11543495.html"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Linux-Kernel bereitet Leitfäden für KI-Agenten vor",
+      "s": "Kernel-Entwickler Sasha Levin bereitet die Aufnahme sogenannter Agent Skills in Linux 7.5 vor. Die Anleitungen sollen KI-Agenten bei der Entwicklung und Wartung des Kernels unterstützen. Zugleich verschärft die Document Foundation die Regeln für KI-Beiträge zu LibreOffice, die unter Auflagen aber weiter zulässig bleiben.",
+      "l": "Die Agent Skills sind strukturierte Anleitungen, die einer KI den Umgang mit dem Kernel-Code und den Abläufen der Community näherbringen sollen. Damit trägt das Projekt der wachsenden Praxis Rechnung, in der Entwickler Teile ihrer Arbeit mit KI-Assistenten erledigen. Ob und wie die Beiträge gekennzeichnet werden, ist Teil der laufenden Diskussion.\n\nDie Document Foundation reagiert auf dieselbe Entwicklung: KI-gestützte Codebeiträge zu LibreOffice bleiben erlaubt, jedoch unter strengen Auflagen. Die Stiftung will damit Qualität und Verantwortlichkeit im Code sichern.\n\nAus der Open-Source-Welt kommen zudem neue Versionen: KDEs Notiz-App Marknote 1.7 bringt einen neu entwickelten Editor, das Systemwerkzeug Fastfetch 2.72 verbessert die Hardwareerkennung und liest den Gesundheitszustand von SSDs aus.",
+      "src": "LinuxNews.de",
+      "url": "https://linuxnews.de/"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "Wireshark 4.6.10 schließt Dutzende Sicherheitslücken",
+      "s": "Das verbreitete Netzwerk-Analysewerkzeug Wireshark ist in Version 4.6.10 erschienen. Das Update behebt Dutzende Sicherheitsprobleme und enthält die gepatchte Brotli-Bibliothek in Version 1.2.1, deren Schwachstelle nach Angaben der US-Behörde CISA andernorts bereits aktiv ausgenutzt wird.",
+      "l": "Wireshark wird weltweit von Administratoren und Forschern eingesetzt, um Netzwerkverkehr zu analysieren. Die Schwachstelle in der Kompressionsbibliothek Brotli kann laut heise nach aktuellem Stand nicht über Wireshark selbst zur Ausführung von Schadcode ausgenutzt werden. Angriffe auf Brotli in anderen Produkten sind jedoch dokumentiert, weshalb das Update auch deshalb wichtig ist.\n\nDie Installationspakete für Windows und macOS bringen die gesicherte Brotli-Version direkt mit. Linux-Nutzer erhalten die Korrekturen in der Regel über ihre Distribution und sollten prüfen, ob sie Brotli ebenfalls aktualisiert.\n\nAdministratoren wird empfohlen, die neue Version zeitnah einzuspielen, insbesondere auf Systemen, die in Netzwerken mit sensiblen Daten im Einsatz sind.",
+      "src": "heise online",
+      "url": "https://www.heise.de/en/news/Wireshark-4-6-10-fixes-dozens-of-security-issues-11542231.html"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Angreifer klauen Kreditkartendaten über WebRTC-Schnittstellen",
+      "s": "Sicherheitsforscher haben vor dem Black-Friday-Geschäft einen Skimming-Angriff entdeckt, bei dem Kreditkartendaten über WebRTC-Verbindungen abgeschöpft wurden. Betroffen waren mehrere große Onlinehändler. Die Schadsoftware blieb unentdeckt, weil WebRTC in Sicherheitsabteilungen kaum überwacht wird.",
+      "l": "WebRTC, kurz für Web Real-Time Communication, ermöglicht direkte Verbindungen zwischen Browsern, etwa für Sprach- und Videoanrufe. Die Angreifer nutzten ein über die Website geladenes Skript, das Kartendaten bei der Eingabe auslas und über eine WebRTC-Verbindung an eine von ihnen kontrollierte Domain schickte.\n\nDer Trick: Der Datenfluss lief an den üblichen Überwachungspunkten vorbei, weil WebRTC-Verkehr in vielen Unternehmen nicht als Angriffsvektor betrachtet wird. Kunden bemerkten nichts, ihre Daten konnten trotzdem abfließen.\n\nSicherheitsfirmen raten Onlinehändlern, WebRTC-Verbindungen auf ihren Seiten zu inventarisieren und einzuschränken. Für Käufer gilt die allgemeine Empfehlung, Online-Zahlungen im Blick zu behalten und Auffälligkeiten auf dem Kontoauszug sofort zu melden.",
+      "src": "heise online",
+      "url": "https://www.heise.de/en/news/Credit-card-skimming-via-WebRTC-found-ahead-of-Black-Friday-11541599.html"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "US-Behörde erlaubt SpaceX bis zu eine Million Satelliten",
+      "s": "Die US-Kommunikationsbehörde FCC hat dem Raumfahrtunternehmen SpaceX von Elon Musk den Start von bis zu einer Million Satelliten für Weltraum-Rechenzentren erlaubt. Wissenschaftler halten das Vorhaben nach einem Bericht des Handelsblatts für kaum realisierbar. Es geht um Rechenleistung im Orbit, die Konkurrenz zu erdgebundenen Rechenzentren bieten soll.",
+      "unc": true,
+      "l": "SpaceX betreibt mit Starlink bereits die größte Satellitenkonstellation der Geschichte. Mit Rechenzentren im Weltall will das Unternehmen Rechenkapazitäten künftig dort anbieten, wo Energie aus Sicht der Betreiber günstig verfügbar ist. Die Zulassung ist eine große Mengenfreigabe; ob wirklich eine Million Satelliten starten, ist ungewiss.\n\nForscher warnen vor mehreren Problemen: Weltraumschrott, Wiedereintritte und ihre Folgen für die Atmosphäre sowie die Frage, ob Glasfaserkabel auf der Erde nicht leistungsfähiger und günstiger bleiben. Kritiker sprechen von einer gefährlichen Fantasie.\n\nDer Schritt fällt in eine Phase, in der weltweit Konzerne und Staaten nach Rechenleistung für KI-Anwendungen suchen. Ein Zeitplan für konkrete Starts wurde nicht genannt.",
+      "src": "Handelsblatt"
+    },
+    {
+      "sub": "Hardware und Chips",
+      "h": "Nvidia kündigt Chip-Lieferungen für israelische Rechenzentren an",
+      "s": "Nvidia hat laut einem Marktbericht bekanntgegeben, dass mehrere Firmen seine Chips samt Netzwerktechnik und Software gekauft haben, um Rechenzentren in Israel aufzubauen. Zu den Käufern zählen Crusoe, Highrise AI, Nebius und SDS AI. Die Auslieferungen sollen schrittweise bis 2030 erfolgen.",
+      "unc": true,
+      "l": "Die Ankündigung zeigt, wie der Chip-Konzern seine internationale Präsenz ausbaut, während die Exportkontrollen der USA verschärft werden. Rechenzentren in Israel gelten als Teil der wachsenden KI-Infrastruktur im Nahen Osten, die von Investoren aus mehreren Ländern finanziert wird.\n\nFür Nvidia ist der Ausbau ein wichtiges Standbein: Der Konzern dominiert den Markt für KI-Beschleuniger, steht aber unter Druck, weil Regierungen die Lieferungen in einige Länder einschränken und Kunden wie Amazon eigene Chips entwickeln.\n\nOb alle angekündigten Projekte realisiert werden, ist offen. Rechenzentren dieser Größe brauchen Strom, Kühlung und Fachkräfte, deren Beschaffung in der Region schwierig sein kann.",
+      "src": "TradingKey"
+    }
+  ]
+}
