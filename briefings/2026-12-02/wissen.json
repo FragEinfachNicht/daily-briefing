@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "sub": "Geografie",
+      "h": "Kanada hat mehr Seen als alle anderen Länder zusammen",
+      "s": "In Kanada liegen nach Schätzungen rund 60 Prozent der natürlichen Seen der Welt, insgesamt mehr als 800.000 Gewässer. Kein anderes Land kommt auch nur in die Nähe dieses Werts. Die riesige Seenlandschaft entstand vor allem durch die Eiszeiten, die das Land mit Becken und Gewässern übersäten."
+    },
+    {
+      "sub": "Natur",
+      "h": "Giraffen haben wie Menschen nur sieben Halswirbel",
+      "s": "Trotz eines Halses, der bis zu zwei Meter lang sein kann, besitzt die Giraffe genau sieben Halswirbel, so viele wie fast alle Säugetiere, auch der Mensch. Die einzelnen Wirbel sind dafür riesig und können bis zu 25 Zentimeter lang sein. Verlängert wurde also nicht die Anzahl der Wirbel, sondern ihre Größe."
+    },
+    {
+      "sub": "Natur",
+      "h": "Auf der Erde gibt es mehr Bäume als Sterne in der Milchstraße",
+      "s": "Nach einer großen Zählung von 2015 stehen auf der Erde rund 3 Billionen Bäume. In der Milchstraße dagegen schätzen Astronomen die Zahl der Sterne auf etwa 100 bis 400 Milliarden. Rein rechnerisch entfallen also deutlich mehr Bäume auf unseren Planeten als Sterne auf unsere Galaxie."
+    },
+    {
+      "sub": "Alltag",
+      "h": "Mögliche Schachpartien: mehr als Atome im Universum",
+      "s": "Die Zahl der möglichen Schachpartien wird auf rund 10 hoch 120 geschätzt, die sogenannte Shannon-Zahl. Im beobachtbaren Universum existieren dagegen nur etwa 10 hoch 80 Atome. Benannt ist die Zahl nach dem Mathematiker Claude Shannon, der sie 1950 berechnete, um die Komplexität des Schachspiels zu beschreiben."
+    }
+  ]
+}

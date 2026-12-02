@@ -40,3 +40,7 @@
 2026-12-01 | Auf Neptun und Uranus wird Diamantenregen vermutet
 2026-12-01 | Der Amazonas wird von keiner einzigen Brücke überquert
 2026-12-01 | Eulen können ihre Augen nicht bewegen, drehen aber den Kopf bis zu 270 Grad
+2026-12-02 | Kanada hat mit rund 60 Prozent den größten Anteil der Weltseen
+2026-12-02 | Giraffen haben wie Menschen nur sieben Halswirbel
+2026-12-02 | Auf der Erde gibt es mehr Bäume als Sterne in der Milchstraße
+2026-12-02 | Die Zahl möglicher Schachpartien übersteigt die Zahl der Atome im Universum

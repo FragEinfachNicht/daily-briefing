@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Die drei Gefangenen und die Hüte",
+      "s": "Drei Gefangene sitzen hintereinander in einer Reihe: Der Hintere sieht die beiden vor ihm, der Mittlere sieht den vor ihm, der Vorderste sieht niemanden. Aus fünf Hüten, drei weißen und zwei schwarzen, setzt der Wärter jedem einen Hut auf, ohne dass jemand seinen eigenen sieht. Wer sicher sagen kann, welche Farbe er selbst trägt, wird freigelassen. Nach einer Weile, in der weder der Hintere noch der Mittlere etwas sagt, meldet sich der Vorderste: Er weiß, dass er einen weißen Hut trägt. Wie kommt er darauf?",
+      "sol": "Der Hintere würde nur schweigen, wenn er nicht zwei schwarze Hüte sieht: sähe er zwei schwarze, wüsste er sofort, dass er selbst weiß trägt, weil es nur zwei schwarze Hüte gibt. Sein Schweigen verrät dem Mittleren, dass nicht beide vor ihm liegenden, also er selbst und der Vorderste, schwarz tragen. Sieht der Mittlere nun einen schwarzen Hut beim Vordersten, wüsste er, dass er selbst weiß tragen muss, und würde sprechen. Auch er schweigt. Damit weiß der Vorderste: Der Mittlere sieht an ihm keinen schwarzen Hut, sonst hätte er reden müssen. Also trägt er selbst weiß."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Die gesuchte zweistellige Zahl",
+      "s": "Gesucht ist eine zweistellige Zahl. Addiert man ihre beiden Ziffern, ergibt sich 9. Vertauscht man die beiden Ziffern, entsteht eine Zahl, die um genau 27 kleiner ist als die gesuchte Zahl. Um welche Zahl handelt es sich?",
+      "sol": "Es ist die 63. Sei a die Zehnerziffer und b die Einerziffer, dann gilt a + b = 9. Aus 10a + b - (10b + a) = 27 folgt 9(a - b) = 27, also a - b = 3. Beide Gleichungen zusammen ergeben a = 6 und b = 3. Probe: 6 + 3 = 9 und 63 - 36 = 27."
+    }
+  ]
+}
