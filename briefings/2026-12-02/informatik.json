@@ -1,0 +1,61 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Kanada meldet mutmaßlich KI-gestützten Angriff auf Regierungsnetzwerke",
+      "s": "Die kanadische Regierung hat in ihren Netzwerken unbefugte Aktivitäten festgestellt, die vermutlich mit Hilfe von KI ausgeführt wurden. Premierminister Mark Carney bestätigte eine Kompromittierung von Daten. Einige öffentlich zugängliche Websites und Dienste wurden vorsorglich vorübergehend offline genommen.",
+      "l": "Die Vorfälle ereigneten sich den Angaben zufolge in den vergangenen Wochen. Außenministerin Anita Anand erklärte, ein Portal für Exportkontrollen gehöre zu den Zielen eines Cybersicherheitsvorfalls. Welche Websites im Einzelnen betroffen waren, wurde nicht mitgeteilt.\n\nDie kanadische Regierung geht davon aus, dass die Angriffe mithilfe von KI möglich gemacht wurden. Das fügt sich in eine Reihe neuerer Berichte, wonach KI-Werkzeuge komplexe Cyberangriffe deutlich einfacher und schneller machen. Zu den Folgen der Kompromittierung machte die Regierung zunächst keine Angaben.",
+      "src": "AFP",
+      "t": "18:18"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "KI-gestützte Cyberangriffe bringen Sicherheitsfirmen ans Limit",
+      "s": "Laut einer Reuters-Umfrage müssen einige IT-Sicherheitsfirmen Opfer von Cyberangriffen derzeit abweisen, weil ihre Notfallteams keine Kapazität mehr haben. Die meisten der 16 befragten Unternehmen meldeten für Oktober Zuwächse von 30 bis 100 Prozent. Das Bundesamt für Sicherheit in der Informationstechnik sieht die Bedrohungslage deutlich verschärft.",
+      "l": "Als Hauptgrund gilt der frei verfügbare Einsatz von KI-Agenten, die komplexe Angriffe mit wenig menschlicher Aufsicht ausführen. Die israelische Firma Sygnia berichtete, allein am 29. Oktober etwa so viele Hilfesuchende abgewiesen zu haben wie in den sechs Monaten zuvor; die Zahl der Angriffe hat sich dort im Oktober gegenüber dem Vorjahresmonat verdreifacht.\n\nDie Grundlage der Vergleiche ist unterschiedlich, manche Firmen rechnen mit dem Vorjahr, andere mit dem übrigen Jahr 2026. Kurios war ein Fall, in dem ein Unternehmen einer Ransomwaregruppe zahlen wollte, die aber antwortete, sie sei derzeit zu beschäftigt.",
+      "src": "Golem.de",
+      "url": "https://www.golem.de/news/ki-hacking-it-sicherheitsfirmen-schicken-angriffsopfer-weg-2612-215844.html"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Zwölf Jahre alte Linux-Lücke NFS2ROOT erlaubt Serverübernahme",
+      "s": "Die kritische Sicherheitslücke NFS2ROOT schlummerte zwölf Jahre im Linux-Kernel. Sie ermöglicht die Übernahme von NFS-Servern ohne vorherige Authentifizierung. Administratoren sollten ihre Systeme zeitnah prüfen und aktualisieren.",
+      "l": "NFS, das Network File System, ist ein weit verbreitetes Protokoll für Dateifreigaben in Netzwerken und steckt in vielen Rechenzentren und Serverumgebungen. Eine Lücke, die ohne Authentifizierung zur Übernahme eines Servers reicht, gilt deshalb als besonders kritisch.\n\nDass eine solche Schwachstelle zwölf Jahre unentdeckt blieb, zeigt ein bekanntes Problem der Kernel-Entwicklung: Der Code ist stark gewachsen, viele Blicke helfen nicht immer. Wer NFS-Server betreibt, sollte nach Updates Ausschau halten und Freigaben nach Möglichkeit nicht ungeschützt ins Netz stellen.",
+      "src": "LinuxNews.de",
+      "url": "https://linuxnews.de/"
+    },
+    {
+      "sub": "Hardware und Chips",
+      "h": "Open-Source-Treiber holt mehr Leistung aus Nvidia-GPUs",
+      "s": "Ein experimenteller, reverse-engineerter Linux-Treiber für Nvidia-Grafikchips verspricht laut seinen Entwicklern bis zu 26 Prozent mehr Speicherbandbreite auf Tesla-V100-Karten. Der in Rust geschriebene Treiber entfernt künstliche Sperren des offiziellen Treibers. Das Projekt sammelte binnen zwei Tagen über 2.600 GitHub-Sterne.",
+      "l": "Der vorläufige Treiber namens nvdriver wurde mit Hilfe von KI rückentwickelt und hat noch viele Fehler sowie einen eingeschränkten Hardware-Support. Auf der Rechenkarte Tesla V100 melden die Entwickler aber deutliche Zuwächse bei der Speicherbandbreite.\n\nDas Projekt stieß auf Hacker News auf große Resonanz. Ziel ist es, viele Nvidia-Generationen zu unterstützen, getestet wurde bislang vor allem mit Volta-Karten. Für die Open-Source-Grafiktreiber-Szene, in der es neben dem offiziellen Nvidia-Treiber bislang vor allem den älteren Nouveau-Treiber gibt, ist das ein bemerkenswerter Vorstoß.",
+      "src": "Cybernews",
+      "url": "https://cybernews.com/tech/developer-reverse-engineers-nvidia-driver-unlocks-more-performance/"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Raspberry Pi OS stellt auf tägliche Installationsabbilder um",
+      "s": "Raspberry Pi OS aktualisiert seine Installationsabbilder künftig täglich. Aus Sicherheitsgründen werden keine Webbrowser mehr vorinstalliert. Nutzer laden den Browser nach der Einrichtung selbst nach.",
+      "l": "Die Umstellung sorgt dafür, dass frisch aufgesetzte Systeme stets den aktuellen Sicherheitsstand mitbringen, statt auf seltener erstellte Abbilder zurückzugreifen. Der Verzicht auf vorinstallierte Browser verkleinert zudem die Angriffsfläche in der Zeit zwischen Download und Erstnutzung.\n\nFür Einsteiger ändert sich wenig: Der Browser lässt sich über die Paketverwaltung oder den Softwareinstaller mit wenigen Klicks nachinstallieren. Wer alte Abbilder nutzt, sollte sie durch die täglichen Versionen ersetzen.",
+      "src": "LinuxNews.de",
+      "url": "https://linuxnews.de/"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "KI-Assistenten sollen KDE-Plasma-Desktop direkt steuern können",
+      "s": "KDE-Entwickler Laurent Monte hat einen MCP-Server vorgestellt, der KI-Assistenten die direkte Steuerung und Konfiguration des Plasma-Desktops ermöglicht. MCP ist ein offener Standard, über den Sprachmodelle auf externe Werkzeuge zugreifen. Damit ließen sich Einstellungen künftig per Sprachbefehl ändern.",
+      "l": "Das Model Context Protocol (MCP) ist ein offener Standard, der beschreibt, wie KI-Assistenten mit externen Programmen und Datenquellen sprechen. Über den neuen Server können Assistenten also nicht nur Texte erzeugen, sondern konkret Plasma konfigurieren, etwa Einstellungen ändern oder Aktionen ausführen.\n\nDas Beispiel zeigt einen Trend: Desktops und Anwendungen öffnen sich für KI-Assistenten. Auch die Fotoverwaltung digiKam 9.2 setzt auf ein lokal laufendes Sprachmodell, um die Suche in großen Bildbeständen zu erleichtern, und verzichtet damit auf Cloud-Dienste.",
+      "src": "LinuxNews.de",
+      "url": "https://linuxnews.de/"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "Windscribe veröffentlicht Open-Source-Werkzeug Hydra für VPN-Einstiegspunkte",
+      "s": "Der VPN-Anbieter Windscribe hat das MIT-lizenzierte Open-Source-Werkzeug Hydra veröffentlicht. Es macht aus einem Linux-Server mit öffentlicher IP-Adresse einen privaten Einstiegspunkt ins Windscribe-Netzwerk. Damit sollen Blockaden öffentlicher VPN-Server umgangen werden.",
+      "l": "Öffentliche VPN-Serverlisten werden routinemäßig ausgelesen und von Regierungen oder Netzwerkbetreibern geblockt, öffentlich bekannte VPN-IP-Adressen sind leichte Ziele für Zensur. Hydra dreht den Ansatz um: Der Nutzer bringt einen eigenen Server mit, der als privater Eingang zu Windscribe dient.\n\nDas Werkzeug wird als Rust-Binary über das GitHub-Repository des Anbieters verteilt und ist unter der freien MIT-Lizenz verfügbar. Es richtet sich an technisch versierte Nutzer, die ihre Infrastruktur selbst verwalten wollen.",
+      "src": "Wisevoter",
+      "url": "https://wisevoter.com/world/2026/12/01/windscribe-releases-hydra-open-source-linux-vpn-tool",
+      "t": "18:06"
+    }
+  ]
+}

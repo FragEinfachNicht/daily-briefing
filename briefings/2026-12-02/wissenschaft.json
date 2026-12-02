@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "sub": "Technik",
+      "h": "Nvidia und SpaceX planen KI-Rechenzentren im Weltall",
+      "s": "Nvidia hat auf seiner Entwicklerkonferenz GTC in Washington mit Kyber Galaxy ein Konzept für KI-Rechenzentren im All vorgestellt, das gemeinsam mit SpaceX entwickelt wird. Die Rechner sollen auf solarbetriebenen Satelliten im niedrigen Erdorbit laufen und KI-Anfragen von der Erde bearbeiten. Ein kompakter Supercomputer dafür wiegt rund 500 Kilogramm.",
+      "l": "Grundlage ist das Rechensystem Vera Rubin NVL72, das für den Weltraum angepasst wird. Für den Raketentransport ersetzten die Ingenieure schwere Kabelmodule durch eine zentrale Leiterplatte und setzten strahlentolerante Komponenten ein. Bereits im August hatte SpaceX Details zu seinem geplanten KI-Satelliten Starmind AI1 vorgestellt, an Bord dessen eine angepasste Version des Systems laufen soll.\n\nDie Orbitalrechner sollen KI-Anfragen bearbeiten und Erdbeobachtungsdaten auswerten, etwa für Katastrophenhilfe und Klimabeobachtung. SpaceX-Chef Elon Musk verwies auf seine wiederverwendbaren Starship-Raketen, mit denen Satelliten mit Supercomputern in den Orbit gebracht werden könnten. Hintergrund ist ein wachsender Bedarf: Satelliten sammeln mehr Daten, als an Bord ausgewertet werden können.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/Nvidia-und-SpaceX-planen-Hardware-fuer-KI-Rechenzentren-im-All-11544907.html",
+      "t": "05:16"
+    },
+    {
+      "sub": "Medizin und Gesundheit",
+      "h": "Mehr HIV-Neuinfektionen in Deutschland, über 100.000 Betroffene",
+      "s": "Zum Welt-AIDS-Tag hat das Robert Koch-Institut geschätzt, dass sich 2025 in Deutschland rund 2.400 Menschen mit HIV infiziert haben, etwa 100 mehr als im Vorjahr. Insgesamt leben mehr als 100.000 Menschen mit dem Virus, rund 8.700 wissen nichts von ihrer Infektion. Auffällig ist der Anstieg bei heterosexuellen Kontakten außerhalb großer Städte.",
+      "l": "Die Schätzung umfasst Neuinfektionen in Deutschland sowie Ansteckungen von Menschen deutscher Herkunft im Ausland. Während die Zahlen bei vielen Gruppen stabil blieben, zeichnen die Daten des RKI ein besorgniserregendes Bild bei heterosexuellen Übertragungswegen, vor allem außerhalb der Metropolen.\n\nEine unentdeckte und unbehandelte HIV-Infektion bleibt lebensbedrohlich, weil sie das Immunsystem schwächt. Wirksame Medikamente ermöglichen Betroffenen heute ein langes Leben, entscheidend ist aber der Zugang zu Tests und Therapie. Gesundheitsämter bieten daher anonyme Tests an, zum Beispiel zum Welt-AIDS-Tag am 1. Dezember.",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html",
+      "t": "13:39"
+    },
+    {
+      "sub": "Raumfahrt und Natur",
+      "h": "ETH Zürich testet Holz als Satellitenmaterial auf der ISS",
+      "s": "Vier Proben aus verdichtetem Schweizer Holz sind am Dienstag an der Internationalen Raumstation angekommen. Im Experiment Arbosat sollen sie sechs Monate lang außen an der Station den Bedingungen im All ausgesetzt werden. Die ETH Zürich prüft, ob Holz Aluminium in tragenden Satellitenbauteilen ersetzen kann.",
+      "l": "Die Proben waren am Sonntag mit dem Frachter Cygnus XL gestartet. Nach Angaben von Swiss Wood Solutions, einer Ausgründung der ETH Zürich, kann ein Bauteil aus verdichtetem Holz bei gleicher Biegesteifigkeit 30 bis 40 Prozent leichter sein als eines aus Aluminium. Leichtere Satelliten bedeuten niedrigere Startkosten.\n\nHinter dem Experiment steht auch ein Umweltgedanke: Beim Verglühen von Metallsatelliten in der Atmosphäre gelangen Aluminiumoxide in höhere Luftschichten, Fachleute warnen vor Risiken für die Ozonschicht. Hält das Material den Bedingungen im All stand, könnte das die Fertigung von Satelliten grundlegend verändern. Die Ergebnisse werden in den kommenden Monaten erwartet.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/Schweizer-Holz-fuer-Satelliten-soll-sich-an-der-ISS-bewaehren-11544590.html",
+      "t": "05:16"
+    },
+    {
+      "sub": "Umwelt und Klima",
+      "h": "EU weitet CO2-Importgebühr auf Haushaltsgeräte und Möbel aus",
+      "s": "Unterhändler von Europaparlament und Rat haben sich am Dienstagmorgen darauf geeinigt, die EU-Importgebühr für CO2 auf zahlreiche verarbeitete Produkte auszuweiten. Künftig betrifft sie Waren, die überwiegend aus Stahl oder Aluminium bestehen, darunter Waschmaschinen, Rohre, Draht und Möbel. Bisher galt die Gebühr nur für Rohformen der Metalle.",
+      "l": "Die sogenannte CBAM-Gebühr ist als Ausgleich zum europäischen Emissionshandel gedacht: Wer in der EU Stahl oder Aluminium herstellt, muss CO2-Zertifikate kaufen und hat damit höhere Kosten. Importeure zahlen die entsprechende Summe als Gebühr, damit Hersteller nicht ins Ausland abwandern, wo weniger strenge Regeln gelten.\n\nParallel laufen in Brüssel Verhandlungen über eine umfassende Reform des Emissionshandels. Die Kommission hat vorgeschlagen, dass die Zahl der CO2-Zertifikate langsamer sinken soll als bislang vorgesehen, was für die Industrie länger höhere Kosten bedeutet. Die Einigung muss noch formal von Parlament und Rat beschlossen werden.",
+      "src": "AFP",
+      "t": "09:58"
+    },
+    {
+      "sub": "Umwelt und Klima",
+      "h": "Greenpeace: OMV wusste seit 2024 von PFAS im Grundwasser",
+      "s": "Nach einer Greenpeace-Recherche haben der Öl-Konzern OMV und Behörden bereits im Mai 2024 von einer PFAS-Belastung des Grundwassers bei der Raffinerie Schwechat gewusst. Die Anrainer des Ortes Mannswörth wurden laut Recherche erst im Mai 2026 informiert. Die OMV weist die Vorwürfe zurück und verweist auf regelmäßige und umfassende Informationen.",
+      "l": "Den Messungen zufolge wurden am Rand von Mannswörth rund 97 Nanogramm PFAS-20 pro Liter gemessen. Auslöser der Belastung waren demnach PFAS-haltige Löschschäume, die die Betriebsfeuerwehr des Konzerns seit den 1960er Jahren verwendet hatte. Mit Untersuchungen der privaten Hausbrunnen habe der Konzern erst zu Jahresbeginn begonnen, nachdem Behörden dazu aufgefordert hatten.\n\nGreenpeace hatte die Recherche auf Basis des Umweltinformationsgesetzes mit Angaben des Landes Niederösterreich und des Umweltbundesamts erstellt. Die OMV hält dagegen, betroffene Anrainer würden regelmäßig und umfassend informiert. PFAS werden wegen ihrer kaum abbaubaren Verbindungen auch Ewigkeitschemikalien genannt und stehen im Verdacht, gesundheitlich schädlich zu sein.",
+      "src": "ORF",
+      "url": "https://noe.orf.at/stories/3381806",
+      "t": "08:36"
+    },
+    {
+      "sub": "Raumfahrt und Natur",
+      "h": "Hunderte Sibirische Tannenhäher in Deutschland gesichtet",
+      "s": "Ornithologen beobachten seit Ende September ungewöhnlich viele Sibirische Tannenhäher in Brandenburg und anderen Teilen Deutschlands. Es ist nach Experteneinschätzung das stärkste Auftreten seit rund 30 Jahren. Ursache ist vermutlich ein Nahrungsmangel in den Herkunftsgebieten in Nordosteuropa und Sibirien.",
+      "l": "Der Vogelkundler Franco Ehlert aus Müncheberg sagte der Deutschen Presse-Agentur, die letzte große Invasion der Vögel liege 30 Jahre zurück. Einzelne Exemplare seien immer wieder beobachtet worden, nun aber seien Stückzahlen angekommen, die wirklich auffallen. Insgesamt wurden einige Hundert Tiere in Deutschland gezählt.\n\nSolche Einflugjahre entstehen, wenn es im Herkunftsgebiet nicht genug Nahrung gibt, etwa an Zirbelkiefern und Fichten. Schon Ende August waren in Finnland allein an einem Tag mehr als 400 Tiere registriert worden. Für Vogelbeobachter ist der Zuzug ein seltenes Ereignis, das nur alle paar Jahrzehnte in diesem Ausmaß auftritt.",
+      "src": "news.de",
+      "url": "https://www.news.de/panorama/860235670/seltene-gaeste-hunderte-sibirische-tannenhaeher-gesichtet-news-der-dpa-aktuell-zu-natur-umwelt-und-wissenschaft/1/",
+      "t": "04:33"
+    }
+  ]
+}

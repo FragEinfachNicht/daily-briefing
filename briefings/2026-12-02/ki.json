@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "sub": "Regulierung und Politik",
+      "h": "EU-Verbot von KI-Systemen für sexualisierte Deepfakes tritt in Kraft",
+      "s": "In der EU sind seit Mittwoch KI-Systeme verboten, mit denen Nutzer ohne Zustimmung der Betroffenen sexualisierte Bilder und Videos erstellen können. Anbieter entsprechender Anwendungen mussten die Funktionen sperren oder technisch absichern. Bei Verstößen drohen Bußgelder von bis zu 35 Millionen Euro.",
+      "l": "Das Verbot betrifft alle Chatbots und Anwendungen, die solche Deepfakes erzeugen können, und ist eine Stufe der EU-KI-Verordnung. Das Erstellen der Bilder und Videos selbst fällt dagegen in die nationale Zuständigkeit: Die Bundesregierung plant, das Erstellen sexualisierter Deepfakes künftig als Straftatbestand ins Strafgesetzbuch aufzunehmen.\n\nGeplant sind dort auch Regelungen zu digitalem Voyeurismus, etwa unbefugten Aufnahmen aus Saunen, sowie zu Vergewaltigungsvideos und sogenannten Rache-Pornos. Anbieter müssen in ihren Systemen Schutzvorkehrungen treffen, damit die verbotenen Funktionen nicht mehr nutzbar sind.",
+      "src": "AFP",
+      "t": "17:06"
+    },
+    {
+      "sub": "Forschung",
+      "h": "Anthropic bestätigt Schwachstellen in Post-Quanten-Verschlüsselung",
+      "s": "Anthropic hat bestätigt, dass seine KI-Modelle einen theoretischen Angriffsweg auf zwei Post-Quanten-Verschlüsselungsverfahren gefunden haben. Nach Angaben des Unternehmens und einer Expertengruppe besteht für heutige Systeme keine praktische Gefahr. Die Ergebnisse und Beweise sind öffentlich zugänglich gemacht worden.",
+      "l": "Tagelang hatten Gerüchte für Unruhe gesorgt, ausgehend von einem knappen X-Beitrag des Anthropic-Forschers Steve Weis und Äußerungen des Informatikers Scott Aaronson. Am Dienstag klärte das Unternehmen auf: Die Modelle fanden einen neuen Lösungsansatz für mathematische Probleme, auf denen zwei US-Post-Quanten-Standards beruhen.\n\nDie neu geschaffene Cryptography Incident Review Group, eine Gruppe führender Kryptografen unter anderem vom MIT und aus Stanford, prüfte die Erkenntnisse und sah keinen unmittelbaren Anlass zur Sorge. Verfahren wie ML-KEM und ML-DSA gelten nach wie vor als sehr widerstandsfähig. Die Debatte zeigt aber, wie sehr KI-Fortschritte die Sicherheit der Internetverschlüsselung ins Gespräch bringen.",
+      "src": "Futurezone",
+      "url": "https://futurezone.at/science/anthropic-claude-kryptografie-durchbruch-banken-verschluesselung/403209701",
+      "t": "15:50"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "Trump bringt Staatsbeteiligung an Nvidia ins Spiel",
+      "s": "US-Präsident Donald Trump hat nach einem Bericht des Portals Semafor eine staatliche Beteiligung an Nvidia ins Spiel gebracht. Mit dem Unternehmen sei darüber noch nicht gesprochen worden. Nvidia-Chef Jensen Huang steht dieser Woche dem Kongress Rede und Antwort, am Donnerstag öffentlich vor dem Bankenausschuss des Senats.",
+      "l": "Mehrere hochrangige Vertreter und Berater des Weißen Hauses halten die Idee dem Bericht zufolge für ernst zu nehmen. Ein Vorbild wäre der Einstieg des Staates bei Intel, der allerdings ein Vielfaches günstiger war. Nvidia reagierte auf Anfragen zunächst nicht.\n\nDer Zeitpunkt ist brisant: Huang muss diese Woche hinter verschlossenen Türen und am Donnerstag öffentlich vor dem Senat aussagen, es geht unter anderem um Chip-Exporte. Zuvor hatte Nvidia Pläne vorgestellt, in den USA Recheninfrastruktur im Wert von 500 Milliarden Dollar aufzubauen. Für Aktionäre rücken Fragen nach Verwässerung, Mitsprache und politischem Einfluss in den Vordergrund.",
+      "src": "Investing.com",
+      "url": "https://de.investing.com/news/stock-market-news/nvidiaaktie-trump-will-beim-kiriesen-einsteigen--40mal-so-teuer-wie-bei-intel-3791643",
+      "t": "11:40"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "ChatGPT-Störung: OpenAI behebt Fehler nach gut einer halben Stunde",
+      "s": "Am Dienstagnachmittag meldeten Nutzer weltweit Fehler beim Starten und Fortführen von ChatGPT-Gesprächen sowie bei der Coding-Hilfe Codex. OpenAI bestätigte die Störung auf seiner Statusseite und behob sie nach rund 35 Minuten. Beobachtungsdienste verzeichneten zwischenzeitlich Tausende Fehlermeldungen.",
+      "l": "Die Statusseite von OpenAI listet eine Störung der Komponenten für Conversations und Codex-Threads zwischen 15:43 und 16:18 Uhr deutscher Zeit auf. Betroffen waren Nutzer aller Tarifstufen. Nach einer Gegenmaßnahme liefen die Dienste wieder normal.\n\nEs war nicht die erste Störung binnen kurzer Zeit, bereits zuvor hatten Anwender über Ausfälle und teils verschwundene Chatverläufe geklagt. Für viele Firmen und Entwickler, die ChatGPT und Codex fest in Arbeitsabläufe eingebaut haben, zeigen solche Ausfälle, wie abhängig alltägliches Arbeiten inzwischen von einzelnen KI-Diensten ist.",
+      "src": "OpenAI Status",
+      "url": "https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+      "t": "15:43"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "Bericht: OpenAI schränkt Einsatz von KI für Mathe-Durchbrüche ein",
+      "s": "OpenAI-Forschungschef Mark Chen hat seinen Forschern nach einem Bericht von The Information angewiesen, KI-Modelle nicht für die Lösung offener mathematischer Probleme einzusetzen. Der Schritt steht im Zusammenhang mit der Debatte um den Kryptografie-Befund von Anthropic. OpenAI äußerte sich dazu zunächst nicht.",
+      "l": "Hintergrund ist die Sorge, dass leistungsfähige Modelle künftig Verschlüsselungsverfahren knacken oder andere kritische mathematische Probleme lösen könnten, bevor die Folgen absehbar sind. Bei Anthropic war genau ein solcher Fall eingetreten, wenn auch ohne praktische Auswirkungen auf heutige Systeme.\n\nForscher wie Scott Aaronson betonten, von einem solchen Befund gehe keine unmittelbare Gefahr aus. Die Vorfälle zeigen aber, dass KI-Labore begonnen haben, intern zu regeln, wann und wofür ihre Modelle in heiklen Forschungsfeldern eingesetzt werden dürfen.",
+      "src": "Futurezone",
+      "url": "https://futurezone.at/science/anthropic-claude-kryptografie-durchbruch-banken-verschluesselung/403209701",
+      "t": "15:50"
+    }
+  ]
+}
