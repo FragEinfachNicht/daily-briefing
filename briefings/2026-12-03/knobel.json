@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Ritter und Spitzbuben auf der Insel",
+      "s": "Auf einer Insel leben nur zwei Stämme: Ritter sagen immer die Wahrheit, Spitzbuben sagen immer das Gegenteil. Du triffst zwei Einheimische, A und B. A sagt: „Mindestens einer von uns beiden ist ein Spitzbub.“ Wer ist was?",
+      "sol": "A ist ein Ritter, B ein Spitzbub. Wäre A ein Spitzbub, wäre seine Aussage falsch. Das hieße, dass keiner von beiden ein Spitzbub ist, also auch A nicht. Ein Spitzbub, der die Wahrheit sagt, ist ein Widerspruch. Also kann A kein Spitzbub sein, er ist ein Ritter. Seine Aussage ist damit wahr, es gibt wirklich mindestens einen Spitzbuben unter den beiden. Da A ein Ritter ist, muss B der Spitzbub sein."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Die fleißigen Hühner im Stall",
+      "s": "Drei Hühner legen in drei Tagen drei Eier. Wie viele Eier legen zwölf Hühner in zwölf Tagen?",
+      "sol": "Es sind 48 Eier. Drei Hühner legen in drei Tagen drei Eier, ein Huhn legt also im Schnitt ein Drittel eines Eis pro Tag, das heißt ein ganzes Ei in drei Tagen. Zwölf Hühner legen an einem Tag zwölf Drittel, also vier Eier. In zwölf Tagen sind das zwölf mal vier, somit 48 Eier. Probe: 12 Hühner mal 12 Tage mal ein Drittel Ei ergibt 48."
+    }
+  ]
+}

@@ -44,3 +44,7 @@
 2026-12-02 | Giraffen haben wie Menschen nur sieben Halswirbel
 2026-12-02 | Auf der Erde gibt es mehr Bäume als Sterne in der Milchstraße
 2026-12-02 | Die Zahl möglicher Schachpartien übersteigt die Zahl der Atome im Universum
+2026-12-03 | Das Herz eines Blauwals wiegt rund 180 Kilo und kann beim Tauchen auf zwei Schläge pro Minute verlangsamen
+2026-12-03 | Bienen zeigen mit dem Schwänzeltanz Richtung und Entfernung von Futterquellen, Nobelpreis 1973 für Karl von Frisch
+2026-12-03 | Das blaue Pigment YInMn-Blau wurde 2009 durch Zufall entdeckt, das erste neue anorganische Blau seit 200 Jahren
+2026-12-03 | Bananen sind wegen des Kaliumisotops Kalium-40 leicht radioaktiv

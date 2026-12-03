@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "sub": "Medizin und Gesundheit",
+      "h": "Madrid: Immunsuppressiva bei Transplantationen fast auf null reduziert",
+      "s": "Ein Team des Universitätskrankenhauses La Paz in Madrid hat bei Transplantationspatienten die Dosis immunsuppressiver Medikamente fast auf null reduziert. Statt das Immunsystem zu unterdrücken, soll es lernen, das Spenderorgan als körpereigen zu akzeptieren. Die Studie erschien im Fachblatt Communications Medicine.",
+      "l": "Bisher müssen Organempfänger ihr Leben lang Medikamente nehmen, die das Immunsystem dämpfen und Abstoßungsreaktionen verhindern. Die Mittel erhöhen allerdings das Risiko für Infektionen, Krebs und Organschäden. Die Madrider Ärzte setzten auf einen experimentellen Ansatz, der das Immunsystem schrittweise an das neue Organ gewöhnt.\n\nDie Ergebnisse lassen hoffen, dass ein Transplantat künftig ein Leben lang hält, ohne dauerhafte Immunsuppression. Das könnte die Lebensqualität der Patienten verbessern, die Haltbarkeit von Spenderorganen verlängern und die Wartelisten entlasten. Bis das Verfahren in größerem Umfang eingesetzt werden kann, sind noch weitere Schritte nötig.",
+      "src": "Euronews",
+      "url": "https://de.euronews.com/2026/12/02/entdeckung-spanien-will-organ-transplantationen-revolutionieren",
+      "t": "08:02"
+    },
+    {
+      "sub": "Technik",
+      "h": "EU will bis 2030 Rechtsrahmen für Strom aus Kernfusion schaffen",
+      "s": "Die EU-Kommission will bis 2030 ein Gesetz für eine mögliche Energiegewinnung aus Kernfusion vorlegen. Ein klarer Rechtsrahmen gebe Investoren das nötige Vertrauen, teilte die Kommission in Brüssel mit. Bis 2034 will die EU für erste Kraftwerke bereit sein, falls die Technologie so weit fortgeschritten ist.",
+      "l": "Bei der Kernfusion verschmelzen Atomkerne zu einem schwereren Element und setzen gewaltige Mengen Energie frei, so erzeugt auch die Sonne ihre Strahlung. Anders als bei der klassischen Kernspaltung fallen in der Theorie nur indirekt und in geringem Ausmaß radioaktive Abfälle an. Eine unkontrollierbare Kettenreaktion gilt als praktisch unmöglich.\n\nIn der Praxis scheitert die Technologie bislang am Energieverbrauch: Der Betrieb der Versuchsanlagen erfordert meist mehr Energie, als dabei freigesetzt wird. In jahrzehntelanger Forschung wurde dieses Problem noch nicht gelöst. Die Vorschläge der Kommission gehen nun an das Europaparlament und den Rat der Mitgliedstaaten, solche Verhandlungen dauern in der Regel mehrere Monate.",
+      "src": "AFP",
+      "t": "12:32"
+    },
+    {
+      "sub": "Medizin und Gesundheit",
+      "h": "Studie: Sildenafil könnte Bildung von Krebsmetastasen bremsen",
+      "s": "Der Wirkstoff aus Viagra könnte nach einer neuen Studie die Bildung von Metastasen hemmen. Die Ergebnisse erschienen im Fachjournal Cancer Research. Ob sich Sildenafil für die Krebsbehandlung eignet, müssen erst weitere klinische Studien zeigen.",
+      "l": "Die Forschergruppe berichtet, dass Sildenafil in den untersuchten Modellen die Metastasenbildung bremsen konnte, also die Entstehung von Tochtergeschwülsten in anderen Organen. Welche Mechanismen im Detail verantwortlich sind und welche Krebsarten davon betroffen sein könnten, ist noch offen.\n\nVon einer eigenmächtigen Einnahme raten die Experten ausdrücklich ab. Erst klinische Studien müssen zeigen, ob sich der Wirkstoff für die Behandlung von Krebspatienten eignet. Ein Nutzen beim Menschen ist bislang nicht belegt.",
+      "src": "Heute.at",
+      "url": "https://www.heute.at/s/viagra-forscher-entdecken-eine-voellig-neue-wirkung-120290218",
+      "t": "17:10"
+    },
+    {
+      "sub": "Raumfahrt und Natur",
+      "h": "Dunst auf Exoplaneten könnte Grundbausteine des Lebens erzeugen",
+      "s": "Laborexperimente zeigen: Trifft organischer Dunst aus der Atmosphäre wasserreicher Sub-Neptune auf flüssiges Wasser, entstehen zahlreiche neue organische Verbindungen. Deren Summenformeln passen unter anderem zu Zuckern und Aminosäuren. Die Studie stammt von Forschern der Johns Hopkins University mit Partnern aus China und Frankreich.",
+      "l": "Sub-Neptune, deren Radien etwa zwischen 1,75 und vier Erdradien liegen, gehören zu den häufigsten Planetentypen, die Astronomen außerhalb des Sonnensystems finden. Ob es sich um Wasserwelten oder um Gaszwerge mit Gesteinskern handelt, ist meist ungeklärt. Energiereiche Strahlung kann dort atmosphärische Gase chemisch verändern und Dunstpartikel erzeugen.\n\nIm Labor setzten die Forscher solche Dunstpartikel mit flüssigem Wasser in Kontakt. Dabei entstanden viele neue organische Verbindungen, deren Zusammensetzung an Grundbausteine des Lebens erinnert. Zugleich erschweren Dunstschichten die spektroskopische Analyse ferner Planetenatmosphären, sie können die Suche nach Lebensspuren also behindern.",
+      "src": "scinexx",
+      "url": "https://www.scinexx.de/news/kosmos/dunst-auf-exoplaneten-koennte-grundbausteine-des-lebens-liefern/",
+      "t": "09:08"
+    },
+    {
+      "sub": "Technik",
+      "h": "Konzept: Graphen-Solarzellen sollen Infrarotlicht nutzbar machen",
+      "s": "Physiker des Helmholtz-Zentrums Dresden-Rossendorf haben berechnet, wie Graphen auch energiearme Infrarotstrahlung in Strom umwandeln könnte. Herkömmliche Silizium-Solarzellen können diesen Teil des Sonnenlichts nicht verwerten. Ein Magnetfeld und elektrische Barrieren sollen die Ladungsträger trennen.",
+      "l": "Solarzellen aus Silizium können nur Lichtteilchen in Strom umwandeln, die genug Energie haben, um Elektronen über die Bandlücke des Halbleiters anzuheben. Infrarotphotonen schaffen das nicht, ihr Anteil des Sonnenspektrums bleibt ungenutzt. Graphen besitzt keine Bandlücke und kann daher auch energieärmere Photonen absorbieren, zudem sind seine Elektronen besonders beweglich.\n\nDas Problem war bislang die effiziente Trennung der durch Licht erzeugten Ladungsträger. Das Dresdner Team schlägt ein Sandwich aus Graphen und transparenten Schichten aus hexagonalem Bornitrid vor, feine Metallstreifen auf der Oberseite sollen Spannungen im Voltbereich halten. Ein erster Laboraufbau steht noch aus, das Konzept ist zunächst eine Berechnung.",
+      "src": "scinexx",
+      "url": "https://www.scinexx.de/news/energie/graphen-nutzt-sonnenlicht-das-solarmodulen-entgeht/",
+      "t": "19:35"
+    },
+    {
+      "sub": "Forschung und Entdeckungen",
+      "h": "Röntgendaten enthüllen Bewegung im verhüllten Sternsystem",
+      "s": "Im Röntgendoppelstern IGR J16318-4848 verbirgt eine dichte Staubhülle, ob um einen Riesenstern ein Neutronenstern oder ein Schwarzes Loch kreist. Auswertungen von elf Chandra-Beobachtungen zeigen nun, dass sich das strahlende Material im Takt der Umlaufbahn bewegt. Das grenzt den Ursprung des Signals ein, löst das Rätsel aber nicht.",
+      "l": "Hochmassereiche Röntgendoppelsterne bestehen aus einem massereichen Stern und einem kompakten Begleiter, der Materie einsammelt. Das einströmende Gas erhitzt sich stark und sendet Röntgenstrahlung aus. Bei IGR J16318-4848 speist der Wind des Riesensterns eine besonders dichte Hülle aus Gas und Staub, die den kompakten Körper verbirgt.\n\nEin Team um Pragati Pradhan von der Embry-Riddle Aeronautical University wertete elf Chandra-Beobachtungen aus dem Jahr 2021 mit insgesamt rund 70 Stunden Belichtungszeit aus. Eine schmale Eisenlinie deutet darauf hin, dass das strahlende Material mit der Umlaufbewegung mitwandert. Welche Art kompakter Begleiter sich hinter dem Staub verbirgt, bleibt weiter offen, die Studie erschien im Astrophysical Journal.",
+      "src": "scinexx",
+      "url": "https://www.scinexx.de/news/kosmos/roentgenlinie-enthuellt-bewegung-im-verborgenen-sternsystem/",
+      "t": "11:45"
+    }
+  ]
+}

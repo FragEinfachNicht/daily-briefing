@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Ionos bestätigt Cyberangriff: Cloud-Dienste seit Tagen eingeschränkt",
+      "s": "Der Hosting-Anbieter Ionos hat nach mehrtägigen Ausfällen einen Sicherheitsvorfall bestätigt. Betroffen sind Cloud-Server, VPS, das Cloud Panel sowie VPN-Gateways und Loadbalancer an Standorten in Deutschland, Frankreich, Großbritannien, Spanien und den USA. Ob Kundendaten abgeflossen sind, ist unklar.",
+      "l": "Die Störungen begannen laut heise bereits Ende November: Am 29. November untersuchte das Unternehmen einen Ausfall seiner VPN-Gateways, am Tag darauf erreichten die Redaktion erste Leserhinweise auf einen Cyberangriff. Am Mittwochnachmittag kam die offizielle Stellungnahme: Die Sicherheitssysteme hätten unbefugten Zugriff auf die Public Cloud erkannt, man habe sofort Gegenmaßnahmen ergriffen und einzelne Dienste vorsorglich eingeschränkt.\n\nAuf der Statusseite sind Cloud-Server, VPS und das Cloud Panel weiterhin teilweise ausgefallen, auch interne Support-Werkzeuge sind betroffen, sodass der Kundenservice nicht alle Fragen beantworten kann. VPN-Tunnel sind seit dem 29. November teils offline. Ob Kundendaten gestohlen wurden, sagte das Unternehmen nicht, einen entsprechenden Bericht über gestohlene VPN-Schlüssel bestätigte es nicht. Ionos arbeitet mit den zuständigen Behörden zusammen.",
+      "src": "heise online",
+      "url": "https://www.heise.de/en/news/Cyberattack-disrupts-Ionos-cloud-VPS-and-other-services-11546297.html"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "USB2SHELL: Manipulierter USB-Stick verschafft Root-Rechte in Linux",
+      "s": "Sicherheitsforscher haben eine Schwachstelle im Linux-Kernel vorgeführt, die Angreifern mit manipulierter USB-Hardware Root-Rechte verschafft, ohne dass ein Login nötig ist. Der Fehler steckt im SCSI-Kern des Kernels. Die Distributionen spielen bereits Patches zurück.",
+      "l": "Ausgenutzt wird die Lücke über eine Speicherfunktion namens Command Duration Limits: Gibt sich ein USB-Gerät als ATA-Festplatte aus, die dieses Feature unterstützt, kopiert der Kernel Angaben des Geräts in einen kleinen Stack-Puffer. Dabei vertraut er auf Längenwerte, die das Gerät selbst liefert, und prüft sie nicht gegen die Puffergröße. Mit einem programmierbaren USB-Gerät wie dem Testgerät Cynthion gelang der Angriff auf einem Debian-System mit Kernel 6.12.22.\n\nIm Test funktionierte der Angriff nicht bei jedem Versuch, eine Erfolgsquote nannten die Forscher nicht. Fehlgeschlagene Versuche stürzen den Rechner laut den Sicherheitsforschern nicht ab, ein Angreifer kann es also erneut versuchen. Die Kernel-Entwickler haben bereits einen Patch, die Distributionen spielen ihn in ihre Kernel-Versionen zurück. An der Versionsnummer allein lässt sich nicht ablesen, ob ein Kernel gepatcht ist, ein Testskript der Forscher hilft beim Prüfen.",
+      "src": "heise online",
+      "url": "https://www.heise.de/en/news/USB2SHELL-Manipulated-USB-drive-grants-root-access-on-Linux-11546200.html"
+    },
+    {
+      "sub": "Hardware und Chips",
+      "h": "KI-Modelle finden 18 Jahre unentdeckte Lücke in Server-Firmware",
+      "s": "Eine kritische Schwachstelle im Netzwerk-Boot-Code der Firmware-Basis EDK II blieb 18 Jahre unentdeckt, bis KI-Systeme von Google und Anthropic sie unabhängig voneinander fanden. Die Lücke erlaubt Codeausführung, bevor das Betriebssystem startet. Das Projekt TianoCore stuft sie mit 9,5 von 10 Punkten ein.",
+      "l": "Der Fehler steckt im PXE-Treiber, mit dem Rechner ihr Betriebssystem über das Netzwerk laden, etwa wenn Unternehmen Server in großer Zahl einrichten. Erreicht ein Angreifer den Rechner in dem kurzen Boot-Fenster, bringen überlange ICMP-Fehlermeldungen einen Speicherpuffer zum Überlaufen, ein Passwort braucht er nicht. Für eine gezielte Codeausführung muss er zusätzlich den Firmware-Stand des Ziels kennen. Die fehlerhafte Längenberechnung reicht bis April 2008 zurück.\n\nGoogle fand die Lücke im Mai mit einem auf Gemini basierenden Werkzeug, Anthropic berichtete unabhängig davon einen Fund mit eigenen Modellen, beide Monate vor der Veröffentlichung im Oktober. HPE hat korrigierte BIOS-Versionen für ProLiant-Server der Generationen 10 bis 12 veröffentlicht, Supermicro liefert Updates pro Modell. Patchen bleibt mühsam, weil Server-Firmware oft selten aktualisiert wird.",
+      "src": "it-daily.net",
+      "url": "https://www.it-daily.net/shortnews/ki-findet-luecke-unter-secure-boot",
+      "t": "19:44"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "pCloud Pass: Berichte über Zugriff auf verschlüsselte Passwortdaten",
+      "s": "Nach Berichten heise online soll Angreifern im Fall des Passwortmanagers pCloud Pass eine verschlüsselte Kopie von Passwortdaten samt Master-Passwort in die Hände gefallen sein. Betroffen sei eine kleine Zahl von Adressen, hieß es in einer ersten Stellungnahme. Öffentlich geäußert hat sich das Unternehmen bislang nur auf Reddit.",
+      "l": "Wie viele Nutzer tatsächlich betroffen sind und wie es zum Zwischenfall kam, ist nicht bekannt. Der Firmenblog blieb bis zum Mittwochnachmittag ohne Stellungnahme. Auch ob jeder Empfänger einer Geräte-Benachrichtigung von der verschlüsselten Kopie betroffen ist, geht aus den Berichten nicht hervor.\n\nDer Fall zeigt erneut, wie sensibel Passwortmanager sind: Zwar schützt die Verschlüsselung die Daten grundsätzlich, doch gelangt eine Kopie der verschlüsselten Datenbank samt Master-Passwort in falsche Hände, verliert dieser Schutz seinen Wert. Nutzern bleibt vor allem, das Master-Passwort zu wechseln und den Zwei-Faktor-Schutz zu prüfen.",
+      "src": "heise online",
+      "unc": true
+    }
+  ]
+}
