@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "sub": "Astronomie",
+      "h": "Die ISS umkreist die Erde in rund 90 Minuten",
+      "s": "Die Internationale Raumstation bewegt sich mit rund 28.000 Kilometern pro Stunde um die Erde und braucht dafür etwa 90 Minuten. Die Besatzung erlebt deshalb rund 16 Sonnenaufgänge und Sonnenuntergänge pro Tag. Seit dem Jahr 2000 ist die Station ununterbrochen bemannt."
+    },
+    {
+      "sub": "Geschichte",
+      "h": "Die Chinesische Mauer ist mit bloßem Auge aus dem Weltall nicht zu sehen",
+      "s": "Der verbreitete Glaube, die Chinesische Mauer sei aus dem Weltall sichtbar, stimmt nicht. Trotz ihrer Länge ist sie zu schmal und ihre Farben gehen im Umland auf. Astronauten bestätigen, dass sie mit bloßem Auge aus der Umlaufbahn nicht zu erkennen ist, Straßen und Flughäfen dagegen schon."
+    },
+    {
+      "sub": "Natur",
+      "h": "Der Mount Everest wächst jährlich um etwa vier Millimeter",
+      "s": "Durch die Kollision der indischen mit der eurasischen Platte schiebt sich der Himalaja weiter nach oben, der Mount Everest wächst im Schnitt um etwa vier Millimeter pro Jahr. Erdbeben können die gemessene Höhe dabei auch kurzfristig verändern. Die erste exakte Vermessung von 1856 ergab rund 8.840 Meter, die offizielle Höhe aus dem Jahr 2020 beträgt 8.848,86 Meter."
+    },
+    {
+      "sub": "Körper",
+      "h": "Menschen teilen rund 60 Prozent ihrer DNA mit der Banane",
+      "s": "Rund 60 Prozent der menschlichen Gene haben ein Gegenstück in der Banane. Der Grund sind grundlegende Zellfunktionen wie Stoffwechsel und Zellteilung, die im Laufe der Evolution kaum verändert geblieben sind. Mit Schimpansen teilen Menschen dagegen etwa 98 bis 99 Prozent ihres Erbguts."
+    }
+  ]
+}

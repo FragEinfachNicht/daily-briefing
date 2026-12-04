@@ -48,3 +48,7 @@
 2026-12-03 | Bienen zeigen mit dem Schwänzeltanz Richtung und Entfernung von Futterquellen, Nobelpreis 1973 für Karl von Frisch
 2026-12-03 | Das blaue Pigment YInMn-Blau wurde 2009 durch Zufall entdeckt, das erste neue anorganische Blau seit 200 Jahren
 2026-12-03 | Bananen sind wegen des Kaliumisotops Kalium-40 leicht radioaktiv
+2026-12-04 | Die ISS umkreist die Erde in rund 90 Minuten
+2026-12-04 | Die Chinesische Mauer ist mit bloßem Auge aus dem Weltall nicht zu sehen
+2026-12-04 | Der Mount Everest wächst jährlich um etwa vier Millimeter
+2026-12-04 | Menschen teilen rund 60 Prozent ihrer DNA mit der Banane

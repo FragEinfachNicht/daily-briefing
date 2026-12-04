@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Der Mann im 20. Stock",
+      "s": "Ein Mann wohnt im 20. Stock eines Hochhauses. Jeden Morgen fährt er mit dem Aufzug in die Lobby. Am Abend steigt er im 15. Stock aus und geht die restlichen fünf Etagen zu Fuß. Nur wenn es regnet oder wenn andere Personen im Aufzug sind, fährt er direkt in den 20. Stock. Warum?",
+      "sol": "Der Mann ist klein und kann im Aufzug nur bis zur Taste für den 15. Stock reichen. Bei Regen hat er einen Schirm dabei, mit dem er die Taste für den 20. Stock drücken kann. Sind andere Personen im Aufzug, bittet er sie, die Taste für ihn zu drücken."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Brüder und Schwestern",
+      "s": "In einer Familie gibt es mehrere Brüder und Schwestern. Jedes Mädchen hat genauso viele Brüder wie Schwestern. Jeder Junge hat doppelt so viele Schwestern wie Brüder. Wie viele Töchter und wie viele Söhne hat die Familie?",
+      "sol": "Die Familie hat vier Töchter und drei Söhne. Rechnung: Hat die Familie g Töchter und b Söhne, so gilt für jedes Mädchen die Gleichung g minus 1 gleich b, denn es zählt sich selbst nicht mit. Für jeden Jungen gilt g gleich 2 mal (b minus 1), denn auch er zählt sich selbst nicht mit. Einsetzen von g gleich b plus 1 ergibt b plus 1 gleich 2b minus 2, also b gleich 3 und g gleich 4. Probe: Ein Mädchen hat 3 Schwestern und 3 Brüder, ein Junge hat 4 Schwestern und 2 Brüder, also doppelt so viele Schwestern wie Brüder."
+    }
+  ]
+}

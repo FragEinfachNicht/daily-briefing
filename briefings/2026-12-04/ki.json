@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "sub": "Regulierung und Politik",
+      "h": "Nvidia-Chef Huang räumt im US-Senat Chip-Schmuggel ein",
+      "s": "Bei einer mehr als dreistündigen Anhörung vor dem US-Senatsbankenausschuss hat Nvidia-Chef Jensen Huang eingeräumt, dass Nvidia-Chips über illegale Wege nach China gelangen. Dafür verantwortlich machte er nach eigenen Angaben nur einen einzigen Fall, eine Transaktion vom Juni 2025. Mehrere Senatoren forderten schärfere Kontrollen.",
+      "l": "Huang sagte, er könne nicht ausschließen, dass die Chips weitergeschmuggelt würden, und verwies auf die globale Verbreitung der Produkte und auf Drittlandsfirmen, die über Hongkong und weitere Kanäle handeln. Im Vordergrund standen zwei Vorfälle: die Beziehung des Konzerns zur US-amerikanischen Alice Huang, die zwischen 2024 und 2026 für den chinesischen Chipkonzern Megaspeed gearbeitet hatte, und ein nachweislicher Verkauf von Export-Chips, der im Juni 2025 hätte verhindert werden können.\n\nVertreter beider Parteien, darunter Elizabeth Warren, stellten scharfe Fragen. Die Demokraten forderten eine weitere Anhörung am 17. Dezember und Vorladungen gegenüber dem Nvidia-Verwaltungsrat und Handelsminister Howard Lutnick. Huang verwies auf einen umfangreichen Umbau der Compliance und betonte, Nvidia unterwerfe sich den Exportregeln. Nach den Anhörungsberichten gab die Aktie zeitweise nach, erholte sich aber im Handelsverlauf.",
+      "src": "AP",
+      "t": "22:00"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "Bericht: OpenAI verfehlt internes Umsatzziel für das vierte Quartal",
+      "s": "OpenAI hat nach einem Bericht des Wall Street Journal sein internes Umsatzziel für das vierte Quartal verfehlt. Ende November lag der annualisierte Umsatz bei rund 50 Milliarden Dollar, seit etwa zwei Monaten war er kaum gestiegen. Ursache ist demnach vor allem eine schwächere Nachfrage nach dem aktuellen GPT-6.2-Modell.",
+      "l": "Das Unternehmen hatte nach dem Bericht im September mit einem Jahresumsatz von 70 Milliarden Dollar kalkuliert, die Kurve flachte aber ab, nachdem neue Konkurrenzprodukte und Preisnachlässe bei Anthropic Kunden angezogen hatten. Ein für 2026 geplanter Börsengang sei verworfen worden. Auf der Ausgabenseite verpflichtete sich OpenAI in den kommenden Jahren zu Zusagen über rund 750 Milliarden Dollar für Rechenleistung, die bereits jetzt auf die Kapitalrücklagen drücken.\n\nDer Vorstand hat laut dem Bericht kurzfristige Sparprogramme gestartet und prüft neue Einnahmequellen, darunter verstärkte Unternehmensverträge und Ergänzungen im Bereich der GPT-6-Familie. Am Aktienmarkt gab es dazu keine offizielle Reaktion, da OpenAI noch nicht börsennotiert ist.",
+      "src": "Wall Street Journal",
+      "t": "03:39"
+    },
+    {
+      "sub": "Neue Modelle und Releases",
+      "h": "OpenAI bringt GPT-6 Cyber auf AWS Bedrock, GPT-6.2 Cyber soll kurz folgen",
+      "s": "OpenAI hat angekündigt, das auf Cybersicherheit spezialisierte Modell GPT-6 Cyber über den Cloud-Dienst AWS Bedrock verfügbar zu machen. Auch die neuere Variante GPT-6.2 Cyber soll dem Bericht zufolge zeitnah folgen. Kunden erhalten im Rahmen der Partnerschaft bis zu 25 Millionen Dollar an AWS-Gutschriften.",
+      "l": "Der Schritt ist Teil der gestärkten Partnerschaft zwischen OpenAI und Amazon: Beide Unternehmen hatten vor wenigen Tagen eine erweiterte Zusammenarbeit verkündet, in deren Rahmen OpenAI-Modelle auch auf AWS verfügbar werden. Auf einer Amazon-Veranstaltung hatte OpenAI-Chef Sam Altman die Kooperation persönlich beworben.\n\nMit den Cyber-Varianten reagiert OpenAI auf den wachsenden Markt für Sicherheitsautomatisierung, in dem Modelle Schwachstellen analysieren, Vorfälle einordnen und Reaktionsplaybooks vorschlagen. Kritiker warnen zugleich vor Missbrauchspotenzial, etwa wenn solche Modelle auch beim Auffinden von Angriffspunkten helfen. OpenAI verweist auf Schutzschichten und Nutzungsbeschränkungen im Modell.",
+      "src": "TokenPost",
+      "t": "03:40"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "Anthropic eröffnet KI-Labor in Indien",
+      "s": "Anthropic baut in Indien ein angewandtes KI-Labor auf, wie das Unternehmen mitteilte. Die Einheit in Bengaluru mit dem Namen Applied Frontier AI Lab soll gemeinsam mit örtlichen Forschern und Firmen eigene Modelle und Anwendungen entwickeln. Leiterin wird Irina Ghose, zuvor Managerin bei Microsoft Indien.",
+      "l": "Indien ist nach Angaben von Anthropic bereits der zweitgrößte Markt für das hauseigene Sprachmodell Claude. Das Labor soll den Standort für technische Talente stärken und den Zugang zu Regierungs- und Geschäftskunden verbessern. Das Team wird laut dem Unternehmen perspektivisch mehrere Dutzend Forscher und Ingenieure umfassen, ein Start der operativen Arbeit ist für das kommende Jahr geplant.\n\nZuvor hatte OpenAI einen ähnlichen Schritt angekündigt, ebenfalls mit einem eigenen Standort in Indien. Weltweit wächst der Druck, dort Forschungskapazitäten aufzubauen, wo die Nachfrage am schnellsten steigt. Indien ist mit mehr als 1,4 Milliarden Einwohnern der bevölkerungsreichste Staat der Erde und sieht sich zugleich als künftiger KI-Schwerpunkt, etwa durch den Bau großer Rechenzentren.",
+      "src": "AFP",
+      "t": "15:45"
+    },
+    {
+      "sub": "Regulierung und Politik",
+      "h": "EU wirft Meta vor, KI-gestützte Betrugsanzeigen nicht zu erkennen",
+      "s": "Die Europäische Kommission hat nach Informationen der Deutschen Welle Bedenken erhoben, Meta schütze Nutzer auf Facebook und Instagram zu wenig vor KI-erzeugten Betrugsanzeigen. Die Kommission prüft demnach, ob der Konzern gegen den Digital Services Act verstößt. Meta wies die Vorwürfe zurück.",
+      "l": "Nach Darstellung der Kommission werden Anzeigen, die mit Hilfe von Künstlicher Intelligenz gefälschte Gesichter oder Aussagen prominenter Personen verwenden, teilweise wochenlang geschaltet, ohne dass die automatisierten Prüfsysteme greifen. Betroffen seien vor allem Fälle mit Anlagebetrug und gefälschten Spendenaufrufen.\n\nMeta erklärte, man investiere stark in automatische Erkennung und menschliche Prüfung und entferne solche Inhalte, sobald sie gemeldet würden. Der Digital Services Act verlangt von großen Plattformen, systematische Risiken zu bewerten und wirksame Gegenmaßnahmen zu treffen. Bei Verstößen drohen Bußgelder von bis zu sechs Prozent des weltweiten Jahresumsatzes.",
+      "src": "DW",
+      "unc": true
+    }
+  ]
+}

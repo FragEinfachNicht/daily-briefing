@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "NSA und große Tech-Konzerne fordern beschleunigten Umstieg auf neue Verschlüsselung",
+      "s": "Die NSA, die Cybersicherheitsbehörde CISA und das Büro des Nationalen Cyberdirektors haben gemeinsam mit acht großen Technikkonzernen dazu aufgerufen, schneller auf Post-Quanten-Verschlüsselung umzustellen. Zu den Unterzeichnern gehören Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI und Oracle. Eine unmittelbare Gefahr für heutige Systeme sehen die Behörden nicht.",
+      "l": "In den Empfehlungen heißt es, Organisationen sollten unverzüglich Pläne erstellen, um auf die 2024 veröffentlichten Post-Quanten-Standards des US-Normierungsinstituts NIST umzusteigen. Für Nationale Sicherheitssysteme gelte eine Frist von 2035. Vor allem das quantencomputerbedingte Risiko und die Fortschritte großer KI-Modelle bei der Analyse schwacher Implementierungen treiben die Behörden an. Angreifer könnten bereits heute verschlüsselte Daten mitlesen und später entziffern, ein Szenario, das als harvest now, decrypt later bekannt ist.\n\nDer britische Geheimdienst GCHQ und die Behörde NCSC sprachen von dringender Handlungsnotwendigkeit. Cloudflare-Chef Matthew Prince riet Unternehmen, bei der Planung davon auszugehen, dass etablierte Verfahren wie RSA und elliptische Kurven eines Tages angreifbar sein werden. Kritiker verweisen auf lange Umrüstungszeiten in industrieller Hardware und Software, wo Bibliotheken und Geräte oft Jahre oder Jahrzehnte im Einsatz bleiben.",
+      "src": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/",
+      "t": "13:50"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "Kritische Lücke in JetBrains TeamCity: Angreifer können Builds manipulieren",
+      "s": "In der Entwicklerplattform TeamCity des tschechischen Anbieters JetBrains ist eine kritische Sicherheitslücke entdeckt worden, die unter dem Namen CVE-2026-136858 mit dem Schweregrad 9,1 von 10 eingestuft wird. Angreifer können sich ohne Zugangsdaten als Build-Agenten ausgeben und an Geheimnisse gelangen. Updates stehen bereit, Nutzer sollten schnell handeln.",
+      "l": "Die Lücke steckt in der Authentifizierung zwischen Build-Agenten und dem TeamCity-Server. Wer sie ausnutzt, kann geheime Werte wie Zugangsdaten aus Build-Umgebungen auslesen und nachfolgende Build-Schritte manipulieren. Sicherheitsexperten stufen das als besonders gefährlich ein, weil TeamCity häufig im Kern von Unternehmensnetzwerken steht und kompromittierte Builds Schadcode bis in ausgelieferte Produkte einschleusen können. Als Referenz gilt der große TeamCity-Sicherheitsvorfall von 2023, über den Angreifer damals in US-Behörden eindrangen.\n\nJetBrains hat die Lücke laut eigenen Angaben erfahren, nachdem der Forscher Jiawei Guo sie am 24. November gemeldet hatte. Es gibt Updates für die Versionen 2026.1.7, 2026.2.3 und 2026.3 sowie einen Patch für ältere Versionen ab 2021.2. Die JetBrains-Cloud ist bereits gepatcht. Wer den Server nicht sofort aktualisieren kann, sollte TeamCity aus dem Internet fernhalten und Zugriffsrechte einschränken.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/JetBrains-TeamCity-Angreifer-koennen-durch-Luecke-Builds-manipulieren-11547802.html"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Mastodon 5.0 veröffentlicht: größeres Redesign zum zehnjährigen Bestehen",
+      "s": "Das dezentrale soziale Netzwerk Mastodon hat die Version 5.0 veröffentlicht, rund ein halbes Jahr nach Version 4.5. Die Oberfläche wurde aufgeräumt, Favoriten heißen künftig Likes, und es gibt neue Schriftarten, Icons und Themes. Das Update erscheint im Jahr des zehnjährigen Bestehens des Netzwerks.",
+      "l": "Zu den auffälligsten Neuerungen gehört der Composer: Nachrichten werden künftig in einem modalen Fenster verfasst, der minimiert und als Entwurf abgelegt werden kann. In der Seitenleiste tauchen erstmals eigene Feeds auf, und es stehen fünf Farbschemata in jeweils drei Hell-Dunkel-Varianten zur Verfügung, zusammen 20 Kombinationen. Die Moderationswerkzeuge sind gebündelt, sodass Verwalter von Instanzen künftig weniger klicken müssen. Die Schriftart Inter und die Phosphor-Icon-Sammlung sorgen für ein einheitlicheres Aussehen.\n\nBemerkenswert ist außerdem ein eingebauter Schutz gegen KI-Crawler, mit dem Betreiber kleiner Instanzen ohne Zusatzwerkzeuge Crawling-Agents blockieren können. Das Verfahren dahinter wurde unter dem Namen coywolf vorgestellt. Im kommenden Release 5.1 will das Team einen andockbaren Composer nachliefern, der beim Lesen geöffnet bleiben kann.",
+      "src": "heise online",
+      "url": "https://www.heise.de/en/news/Mastodon-5-0-redesigns-social-network-and-simplifies-navigation-11547634.html"
+    },
+    {
+      "sub": "Hardware und Rechenzentren",
+      "h": "Greenpeace rügt 25 von 33 Mega-Rechenzentren wegen Umweltbilanz",
+      "s": "Greenpeace hat in einer Untersuchung 33 Mega-Rechenzentren mit einer Leistung von jeweils mehr als 100 Megawatt geprüft und sieht bei 25 davon erhebliche oder gravierende Mängel bei der Umweltbilanz. Sechs Betriebe stuft die Organisation als untragbar ein, nur zwei nennt sie vertretbar. Der Reformdruck durch KI-Anwendungen nimmt laut den Autoren weiter zu.",
+      "l": "Kritisiert werden unter anderem Kühlverfahren, die in Regionen mit Wasserknappheit Trinkwasser verbrauchen, der Betrieb von eigenen Gaskraftwerken und mangelnde Transparenz bei Energieverbrauch und Herkunft der Stromquellen. Der starke Ausbau von KI-Rechenzentren verschärft das Problem: Einzelne Standorte benötigen inzwischen so viel Strom wie eine mittlere Großstadt.\n\nGreenpeace fordert verbindliche Offenlegungspflichten für Energie- und Wasserverbrauch, einen schnellen Ausbau erneuerbarer Energien am Standort und strenge Auflagen für neue Projekte. Branchenverbände weisen darauf hin, dass große Betreiber vielfach in grüne Energien investieren und Effizienzgewinne erzielen. Die Kritik richtet sich aber gerade an die schnell wachsenden KI-Konzerne, die den Strombedarf zuletzt stark ansteigen ließen.",
+      "src": "AFP",
+      "unc": true
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Secunet-Aktie legt stark zu, Anleger setzen auf Nachfrage nach IT-Sicherheit",
+      "s": "Der IT-Sicherheitskonzern Secunet aus Essen hat am Donnerstag im SDAX im Handelsverlauf fast 14 Prozent zugelegt und war damit einer der Tagesgewinner. Anleger rechnen mit steigenden Investitionen in IT-Sicherheit, nachdem US-Behörden und Konzerne vor Risiken für gängige Verschlüsselungsverfahren gewarnt hatten.",
+      "l": "Secunet ist in Deutschland vor allem als IT-Dienstleister für Behörden bekannt und liefert unter anderem die elektronische Aufenthalts- und Identitätsprüfung. Anleger werteten die aktuelle Debatte über kryptografische Risiken als Bestätigung, dass Ausgaben für Sicherheitsarchitektur auf absehbare Zeit steigen werden. Ähnlich positive Reaktionen gab es bei anderen Anbietern von Verschlüsselung und Netzwerksicherheit.\n\nAnalysten erinnern zugleich an die Nieten: Um die neuen Post-Quanten-Standards NIST-empfohlener Algorithmen produktiv einzusetzen, müssen auch Kunden wie Banken und Versicherer Umrüstungen finanzieren, die deren Bilanzen belasten könnten. Für Secunet selbst gibt es derzeit keine konkreten Auftragsmeldungen, die Kursrally ist damit vor allem eine Erwartungsbewertung.",
+      "src": "dpa-AFX"
+    }
+  ]
+}
