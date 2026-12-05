@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Kanada: KI-gestützte Hacker stehlen Exportpapiere für Rüstungsgüter",
+      "s": "In Kanada haben mutmaßlich mit KI-Werkzeugen arbeitende Hacker das Exportkontrollsystem NEXCOL für militärische und strategische Güter angegriffen und mindestens 125000 Dateien erbeutet. Betroffen sind rund 4600 Personen und Organisationen. Premier Mark Carney erwägt nach eigenen Angaben offensive Cyberoperationen als Antwort.",
+      "l": "Nach Angaben der Regierungsministerin Anita Anand nutzten die Angreifer automatisierte Werkzeuge, um sich Zugang zum System zu verschaffen, mit dem Genehmigungen für Rüstungs- und Dual-Use-Exporte verwaltet werden. Die gestohlenen Dokumente enthalten Anträge und Angaben von Exporteuren. Die kanadische Abwehrbehörde sieht Hinweise, dass die Angriffe der Vorbereitung künftiger Angriffe auf die Rüstungsindustrie dienen könnten, insbesondere angesichts russischer Cyberaktivitäten.\n\nDie Regierung hat den Vorfall bestätigt und arbeitet an einer öffentlichen Aufklärung der Betroffenen. Parallel diskutiert Ottawa ein Umdenken in der Cyberdoktrin: Bislang hielt sich Kanada mit offiziell anerkannten offensiven Operationen zurück, Carney kündigte eine Prüfung an. Der Fall reiht sich in eine Serie ähnlicher Attacken ein, etwa auf das britische Arbeitsministerium und die Europäische Kommission, bei denen ebenfalls KI-gestützte Automatisierung im Spiel war.",
+      "src": "CBC News",
+      "url": "https://www.cbc.ca/news/politics/ai-hack-government-websites-defence-export-control-system-9.7447074"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "Ionos kämpft weiter mit Ausfällen nach Cyberangriff auf Cloud",
+      "s": "Der deutsche Hosting-Anbieter Ionos kämpft seit Ende November mit Ausfällen in seiner Public Cloud, die auf einen Cyberangriff zurückgehen. Betroffen sind Rechenzentren in Deutschland, Frankreich, Großbritannien, Spanien und den USA. Berichte über gestohlene Zugangsschlüssel hat das Unternehmen nicht bestätigt.",
+      "l": "Nach Angaben des Unternehmens wurden unbefugt VPN-Gateways, Verwaltungsseiten für Kubernetes-Cluster und das Cloud-Panel angegriffen, was zu Störungen seit dem 29. November führte. Kundenserver selbst sind laut Ionos nicht kompromittiert. Die Arbeit an der Wiederherstellung dauert an, einige Dienste stehen weiterhin nur eingeschränkt zur Verfügung.\n\nFachmedien berichteten unter Berufung auf Kunden, dass hinterlegte Pre-Shared-Keys für VPN-Verbindungen verloren gegangen sein könnten; Ionos hat das nicht bestätigt. Der Vorfall ist heikel für den Konzern, der als europäische Alternative zu US-Cloud-Anbietern positioniert ist und auf Datensouveränität setzt. Analysten verweisen auf den Imageschaden für den deutschen Cloud-Markt.",
+      "src": "heise online",
+      "url": "https://www.heise.de/en/news/Cyberattack-disrupts-Ionos-cloud-VPS-and-other-services-11546297.html"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "DoorDash: Hacker mit KI-Werkzeugen stehlen Kundendaten",
+      "s": "Der Lieferdienst DoorDash hat am Donnerstag einen Datenschutzvorfall bestätigt, bei dem Angreifer mit Unterstützung von KI-Tools auf Kundendaten zugegriffen haben. Betroffen sind Namen, E-Mail-Adressen, Telefonnummern und Adressen. Passwörter und Zahlungsinformationen sollen nicht gestohlen worden sein.",
+      "l": "Das Unternehmen entdeckte den unbefugten Zugriff im November. Die Angreifer sollen automatisierte KI-Werkzeuge genutzt haben, um sich in interne Systeme einzuschleichen. DoorDash hat nach eigenen Angaben die betroffenen Konten gesichert und untersucht den Umfang gemeinsam mit externen Prüfern.\n\nDer Fall reiht sich in eine Reihe neuerer Angriffe ein, bei denen KI-Werkzeuge zur Automatisierung von Social Engineering und Systemerkennung eingesetzt werden. Sicherheitsforscher warnen, dass solche Angriffe schneller, billiger und schwerer von legitimen Zugriffen zu unterscheiden sind. Für Kunden raten Experten zu besonderer Vorsicht bei Phishing-Mails, die sich auf den Vorfall beziehen.",
+      "src": "The AI Rankings",
+      "url": "https://theairankings.com/daily/2026-12-04/"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Kritische Lücke im Linux-Netfilter umgeht Firewall-Regeln",
+      "s": "Im Linux-Kernel ist eine kritische Schwachstelle im Netzfilter entdeckt worden, die über speziell gestaltete IPv6-Pakete die Umgehung von Firewall-Regeln erlaubt. Die Schwachstelle trägt die Bezeichnung CVE-2026-139281 und wird von Red Hat mit 9,1 von 10 Punkten bewertet. Für RHEL 8 steht ein gepatchter Kernel bereit.",
+      "l": "Der Fehler steckt im Verbindungs-Tracking des Netfilter-Frameworks. Angreifer können im gleichen Netzwerksegment speziell gebaute IPv6-Pakete senden, die trotz vorhandener Filterregeln akzeptiert werden. Ein Angriff erfordert keine Zugangsdaten und keine Nutzerinteraktion, setzt aber einen Netzwerkzugriff auf das Zielsystem voraus.\n\nRechenzentren und Container-Umgebungen sind besonders betroffen, weil sie auf Netfilter setzen. Administratoren wird empfohlen, die Kernel-Patches zeitnah einzuspielen, ein Neustart ist erforderlich. Da der Code breit eingesetzt wird, rechnen Sicherheitsexperten damit, dass weitere Distributionen in den kommenden Tagen ihre Updates nachliefern.",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "Kritische Schwachstelle in Industriesteuerungs-Software CODESYS",
+      "s": "In der Industriesteuerungs-Software CODESYS ist eine kritische Schwachstelle entdeckt worden, die Angreifern das Einschleusen von Schadcode über Online-Dienste erlaubt. Der Hersteller hat für 13 der 26 betroffenen Produkte bereits ein Update veröffentlicht. Der Rest folgt mit der Version 4.24.0.0 im Dezember.",
+      "l": "Die Schwachstelle trägt die Bezeichnung CVE-2026-127148 und ist ein sogenannter Out-of-Bounds-Write in Komponenten, die Online-Dienstanfragen verarbeiten. Da CODESYS in zahllosen Industrieanlagen zur Programmierung von Speicherprogrammierbaren Steuerungen eingesetzt wird, stufen Experten das Risiko als hoch ein, insbesondere wenn Steuerungen direkt mit dem Internet verbunden sind.\n\nBetriebe wird geraten, die verfügbaren Updates umgehend einzuspielen und Verbindungen von Steuerungen ins Internet zu prüfen. Das Bundesamt für Sicherheit in der Informationstechnik hat den Fall aufgenommen. Bis zur vollständigen Patch-Versorgung empfehlen Sicherheitsexperten Netzsegmentierung und den Verzicht auf direkte Fernzugriffe.",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/"
+    },
+    {
+      "sub": "Hardware und Chips",
+      "h": "Umsatz mit Chip-Fertigungsanlagen erreicht Rekord von 48,8 Milliarden Dollar",
+      "s": "Im dritten Quartal 2026 stieg der weltweite Umsatz mit Anlagen zur Chipfertigung auf 48,84 Milliarden US-Dollar, ein Plus von 45 Prozent gegenüber dem Vorjahr. Das meldete der Branchenverband SEMI am Donnerstag. Es ist bereits das dritte Rekordquartal in Folge, getrieben vom Ausbau der KI-Chip-Produktion.",
+      "l": "Die Nachfrage nach Fertigungsanlagen wächst, weil Hersteller wie TSMC, Samsung und Intel ihre Kapazitäten für fortschrittliche Chips stark ausbauen. Besonders Lithographie- und Ätzsysteme sind gefragt, die für modernste Strukturen nötig sind. Auch der Aufbau neuer Fabriken in den USA, Japan und Europa treibt die Investitionen.\n\nBranchenbeobachter rechnen auch 2027 mit weiterem Wachstum, warnen aber, dass eine Abkühlung des KI-Booms die Investitionspläne schnell bremsen könnte. Für Zulieferer ist die aktuelle Phase dennoch profitabel: Auftragseingänge und Auslastung der Anlagenhersteller liegen auf Rekordniveau.",
+      "src": "SEMI"
+    }
+  ]
+}

@@ -52,3 +52,7 @@
 2026-12-04 | Die Chinesische Mauer ist mit bloßem Auge aus dem Weltall nicht zu sehen
 2026-12-04 | Der Mount Everest wächst jährlich um etwa vier Millimeter
 2026-12-04 | Menschen teilen rund 60 Prozent ihrer DNA mit der Banane
+2026-12-05 | Ein Tag auf dem Mars dauert rund 24 Stunden und 39 Minuten
+2026-12-05 | Bambus kann an einem Tag bis zu einen Meter wachsen
+2026-12-05 | Die Kola-Bohrung ist mit gut zwölf Kilometern die tiefste Bohrung der Welt
+2026-12-05 | Der Gummibär wurde 1922 von Hans Riegel in Bonn erfunden

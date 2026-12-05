@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "sub": "Astronomie",
+      "h": "Ein Tag auf dem Mars dauert 24 Stunden und 39 Minuten",
+      "s": "Ein Marstag, sogenannter Sol, dauert 24 Stunden, 39 Minuten und 35 Sekunden und ist damit nur wenig länger als ein Erdtag. Weil die Rotation der beiden Planeten so ähnlich ist, richten sich die Arbeitspläne der Marsrover nach Sols. Ein Marsjahr dauert dafür rund 687 Erdtage."
+    },
+    {
+      "sub": "Natur",
+      "h": "Bambus kann an einem Tag bis zu einen Meter wachsen",
+      "s": "Bambus gehört zu den am schnellsten wachsenden Pflanzen der Welt, manche Arten schaffen in der Hauptwachstumszeit rund einen Meter pro Tag. Der Halm wächst dabei von unten nach oben und erreicht seine volle Höhe in wenigen Wochen. Anschließend verdickt er sich nur noch leicht."
+    },
+    {
+      "sub": "Technik",
+      "h": "Die tiefste Bohrung der Welt reicht gut zwölf Kilometer in die Erde",
+      "s": "Die Kola-Bohrung auf der russischen Halbinsel Kola ist mit 12262 Metern die tiefste Bohrung der Welt. Das sowjetische Forschungsprojekt begann 1970 und wurde 1992 eingestellt, unter anderem weil es in der Tiefe etwa 180 Grad heiß war. Dennoch wurde damit nur ein Bruchteil des Weges zum Erdmittelpunkt zurückgelegt."
+    },
+    {
+      "sub": "Wirtschaft",
+      "h": "Der Gummibär wurde 1922 in Bonn erfunden",
+      "s": "Der Gummibär geht auf Hans Riegel zurück, der 1922 in Bonn den Tanzbär als Fruchtgummi-Figur entwickelte. Aus dem Unternehmen Haribo, kurz für Hans Riegel Bonn, wurde ein Weltkonzern. Bärenförmige Fruchtgummis gab es zuvor nicht, sie waren die eigentliche Neuerung."
+    }
+  ]
+}

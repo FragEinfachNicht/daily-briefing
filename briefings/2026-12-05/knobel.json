@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Die drei Töchter",
+      "s": "Ein Aktenprüfer besucht einen Mann, der drei Töchter hat. Er kennt nur drei Hinweise: Das Produkt der drei Alter ist 36. Die Summe der drei Alter entspricht der Hausnummer des Hauses. Der Prüfende schaut auf die Hausnummer und sagt, das reiche ihm nicht. Darauf sagt der Vater: Meine älteste Tochter spielt Klavier. Wie alt sind die drei Töchter?",
+      "sol": "Die Töchter sind zwei, zwei und neun Jahre alt. Erklärung: Alle Zahlentripel mit dem Produkt 36 sind 1,1,36; 1,2,18; 1,3,12; 1,4,9; 1,6,6; 2,2,9; 2,3,6; 3,3,4. Nur bei zwei Tripeln lautet die Summe 13: 1,6,6 und 2,2,9. Weil die Hausnummer nicht genügte, muss es eine dieser beiden Kombinationen sein. Der Hinweis auf eine älteste Tochter schließt 1,6,6 aus, weil es dort keine einzige älteste Tochter gibt, sondern zwei gleichaltrige Sechsjährige. Es bleiben also 2,2,9. Probe: 2 mal 2 mal 9 ist 36, die Summe ist 13."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Becken mit Wasserhahn und Abfluss",
+      "s": "Ein Becken wird durch den Wasserhahn allein in vier Stunden gefüllt. Der Abfluss allein leert das volle Becken in zwölf Stunden. Wie lange dauert es, wenn Wasserhahn und Abfluss gleichzeitig offen sind und das Becken leer startet?",
+      "sol": "Sechs Stunden. Rechnung: Pro Stunde füllt der Wasserhahn ein Viertel des Beckens, der Abfluss lässt ein Zwölftel heraus. Zusammen bleiben pro Stunde ein Viertel minus ein Zwölftel gleich zwei Zwölftel gleich ein Sechstel übrig. Ein volles Becken entspricht einem Ganzen, also sechs mal ein Sechstel: nach sechs Stunden ist das Becken voll. Probe: Der Wasserhahn füllt in sechs Stunden anderthalb Becken, der Abfluss lässt ein halbes Becken ab, übrig bleibt genau ein volles Becken."
+    }
+  ]
+}

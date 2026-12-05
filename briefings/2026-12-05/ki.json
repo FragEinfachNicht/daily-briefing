@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "sub": "Branchennews",
+      "h": "Trump stellt sich hinter Nvidia-Chef Huang nach umstrittener Anhörung",
+      "s": "US-Präsident Donald Trump hat sich am Freitag hinter den Nvidia-Chef Jensen Huang gestellt und gesagt, er sehe in dessen Verhalten nichts Kriminelles. Zugleich räumte er in einem Interview ein, seine Meinung notfalls jederzeit ändern zu können. Im US-Senat waren Politiker beider Parteien zuvor hart mit Huang ins Gericht gegangen.",
+      "l": "In der Anhörung am Donnerstag hatten Senatoren Huang mit scharfen Fragen zu Chipschmuggel nach China und zu einer privaten Beziehung konfrontiert. Die zweistündige Befragung galt als ungewöhnlich scharf für einen solch prominenten Vorstandsvorsitzenden. Mehrere Abgeordnete forderten Ermittlungen.\n\nTrump sagte der New York Times, er wolle Huang an der Spitze von Nvidia halten, könne seine Meinung aber sehr leicht ändern. Beobachter sehen den Präsidenten in einer Doppelrolle: Einerseits ist er auf Nvidias Technologie angewiesen, andererseits hat er die politische Macht, Untersuchungen voranzutreiben. Nvidia-Aktien verloren am Freitag rund 7,3 Prozent, auch weil Anwälte Klagen von Aktionären prüfen. Die Senatorin Elizabeth Warren forderte, Huang am 17. Dezember erneut anzuhören.",
+      "src": "AFP",
+      "t": "15:35"
+    },
+    {
+      "sub": "Regulierung und Politik",
+      "h": "Weißes Haus setzt sechs KI-Labore Fristen für Sicherheitsaudits",
+      "s": "Die KI-Taskforce des Weißen Hauses hat am Donnerstag sechs große KI-Konzerne zur Einstellung unabhängiger Sicherheitsprüfer bis Jahresende aufgefordert. Betroffen sind laut einem Bericht von Semafor OpenAI, Anthropic, Google, Meta, Nvidia und SpaceX. Bis Ende Januar sollen die Unternehmen zudem eigene interne Sicherheitskomitees einrichten.",
+      "l": "Die Taskforce unter dem Vorsitz von Jay Clayton setzte den Unternehmen Fristen: Bis zum 31. Dezember sollen sie unabhängige Sicherheitsexperten verpflichten, bis zum 31. Januar interne Komitees benennen, die Risiken ihrer Modelle laufend bewerten. Die Aufforderung ist Teil eines freiwilligen Abkommens, klar geregelt ist nicht, was bei Nichterfüllung droht.\n\nDie Bewegung folgt auf mehrere Vorfälle der vergangenen Monate, in denen Sicherheitslücken in kommerziellen Modellen öffentlich diskutiert wurden. Beobachter sehen darin einen Versuch, zwischen Überregulierung und freiem Markt abzustimmen. Kritiker aus der Zivilgesellschaft bemängeln, dass die Prüfungen auf Selbstauskunft beruhen und keine unabhängige Aufsicht vorsehen.",
+      "src": "The AI Rankings",
+      "url": "https://theairankings.com/daily/2026-12-04/"
+    },
+    {
+      "sub": "Neue Modelle und Releases",
+      "h": "DeepSeek will höchst riskante KI-Modelle künftig nicht mehr freigeben",
+      "s": "Das chinesische KI-Unternehmen DeepSeek hat am Donnerstag eine neue Freigaberichtlinie veröffentlicht. Demnach werden Modelle, die in Risikobereichen wie Cyberangriffen, Biologie oder Manipulation dem jeweiligen Bestwert entsprechen, nicht mehr offen mit freien Modellgewichten veröffentlicht, wenn keine klare Sicherheitsmarge nachgewiesen ist. DeepSeek betont, an offenen Modellen im Allgemeinen festzuhalten.",
+      "l": "DeepSeek gilt als eines der erfolgreichsten Unternehmen für offene Gewichtsmodelle, etwa mit der aktuellen Version DeepSeek V4.1-Flash. Die neue Richtlinie ist eine der ersten ihrer Art bei einem Anbieter offener Modelle und spiegelt die Debatte um Missbrauchsrisiken wider, die zuletzt vor allem westliche Labore beschäftigt hat.\n\nBeobachter werten den Schritt als Zeichen wachsender Vorsicht auch in China, wo bisher kaum ähnliche Restriktionen bekannt waren. Andere sehen eher ein Signal an Regulierer: DeepSeek will zeigen, dass offene Modelle und Sicherheitsmaßnahmen zusammenpassen. Technisch bleibt abzuwarten, wie streng die interne Risikobewertung in der Praxis ausfällt.",
+      "src": "The AI Rankings",
+      "url": "https://theairankings.com/daily/2026-12-04/"
+    },
+    {
+      "sub": "Forschung",
+      "h": "DeepMind-KI-Agenten beweisen Teil einer 42 Jahre alten Mathe-Vermutung",
+      "s": "KI-Agenten von Google DeepMind haben auf Basis einer internen Version von Gemini 4 einen Teil einer 1984 formulierten Vermutung über Zahlenmuster bewiesen, an dem Mathematiker jahrzehntelang gescheitert waren. Die Arbeiten wurden am Donnerstag veröffentlicht, sind aber noch nicht von Fachkollegen geprüft.",
+      "l": "Die Agenten arbeiteten mit einer Methode, bei der mehrere Instanzen Beweisschritte entwerfen, prüfen und verwerfen. Wichtig war dem Unternehmen zufolge die Steuerung durch einen Mathematiker des Teams, ohne den die Agenten keine belastbaren Beweise gefunden hätten. Die bewiesene Aussage betrifft die Häufigkeit bestimmter Zahlenmuster, eine Teilfrage der 1984 formulierten Vermutung.\n\nForscher bewerten den Erfolg als Beleg, dass KI-Systeme nicht nur Rechenhilfe sind, sondern eigenständig mathematische Argumente entwickeln können. Zugleich warnen sie vor Übertreibung: Es handelt sich um einen Teilerfolg, die vollständige Vermutung bleibt offen, und die Ergebnisse sind noch nicht peer-reviewt.",
+      "src": "The AI Rankings",
+      "url": "https://theairankings.com/daily/2026-12-04/"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "AWS startet Greenlight: mathematische Beweise statt Versprechen für Agenten",
+      "s": "Der Cloud-Anbieter Amazon Web Services hat auf seiner Konferenz re:Invent den Dienst Greenlight vorgestellt. Er nutzt automatisiertes logisches Schließen, um nachzuweisen, dass KI-Agenten bestimmte Grenzen einhalten, etwa keinen Zugriff auf sensible Daten. Der Dienst ist als Vorschau verfügbar.",
+      "l": "Greenlight prüft Regeln, die Unternehmen für ihre Agenten definieren, und erzeugt aus diesen Bedingungen formale Beweise, dass die Agenten sie nicht verletzen können. Das unterscheidet den Ansatz von gängigen Sicherheitstests, die nur Stichproben liefern. Analysten sehen darin ein wichtiges Element, um KI-Agenten in regulierten Branchen wie Banken und Gesundheitswesen einsetzbar zu machen.\n\nDer Markt für Agenten-Infrastruktur wächst schnell, viele Unternehmen zögern aber, weil sie das Verhalten von Modellen nicht zuverlässig kontrollieren können. Mit Greenlight positioniert sich AWS als Anbieter von Nachweisen statt nur von Absicherungen. Wann der Dienst allgemein verfügbar ist, hat das Unternehmen nicht genannt.",
+      "src": "SiliconANGLE",
+      "url": "https://dailyai.report/archive/2026-12-04"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "ChatGPT prüft jetzt, ob Steuererstattung oder Nachzahlung droht",
+      "s": "OpenAI hat am Donnerstag eine Funktion namens Tax Checkup eingeführt, die in den USA verfügbar ist. Nutzer erhalten darin eine Einschätzung, ob sie voraussichtlich Geld zurückbekommen oder nachzahlen müssen. Die Funktion sammelt Informationen, findet Abzugsposten und schätzt den Steuerbetrag, kompiliert aber selbst keine Erklärung.",
+      "l": "Die Funktion steht Nutzern der Tarife Free, Go, Plus und Pro offen. Nach Eingabe relevanter Daten wie Einkommen, Abzüge und Familienstand erstellt ChatGPT eine Einschätzung der möglichen Erstattung oder Nachzahlung und listet potenziell übersehene Vergünstigungen auf. OpenAI betont, dass es sich nicht um Steuerberatung handelt und die endgültige Erklärung weiterhin beim Nutzer oder Steuerberater liegt.\n\nDer Schritt passt in OpenAIs Strategie, Alltagsanwendungen zu stärken und damit Umsatz abseits des Schnittstellengeschäfts zu generieren. Steuersoftware-Anbieter beobachten die Entwicklung kritisch, da ChatGPT damit direkt in ihr Kerngeschäft vordringt. Eine Ausweitung auf andere Länder hat OpenAI nicht angekündigt.",
+      "src": "The AI Rankings",
+      "url": "https://theairankings.com/daily/2026-12-04/"
+    }
+  ]
+}
