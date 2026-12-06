@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Drei Angler, drei Fische",
+      "s": "Zwei Väter und zwei Söhne gehen gemeinsam angeln. Jeder von ihnen fängt genau einen Fisch. Insgesamt bringen sie aber nur drei Fische mit nach Hause. Wie passt das zusammen?",
+      "sol": "Es waren nur drei Personen: Großvater, Vater und Sohn. Der Großvater ist der Vater des Vaters, der Vater ist zugleich Sohn des Großvaters und Vater des Jungen, der Junge ist der Sohn des Vaters. So gibt es zwei Väter und zwei Söhne, aber nur drei Personen, und jede bringt genau einen Fisch mit. Probe: Zwei Väter sind der Großvater und der Vater, zwei Söhne sind der Vater und der Junge, zusammen drei Angler mit je einem Fisch."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Die 17 Kamele des Erbes",
+      "s": "Ein Vater hinterlässt 17 Kamele. Sein Testament bestimmt: Die Hälfte der Kamele soll der älteste Sohn erben, ein Drittel der mittlere und ein Neuntel der jüngste. Bei der Teilung geraten die Brüder in Streit, weil sich die Anteile nicht glatt auf 17 Kamele verteilen lassen. Ein Nachbar leiht ihnen ein Kamel, damit sie die Erbschaft teilen können. Wie teilen die Brüder, und was passiert mit dem geliehenen Kamel?",
+      "sol": "Mit dem geliehenen Kamel sind es 18 Kamele. Der älteste Sohn bekommt die Hälfte, also neun, der mittlere ein Drittel, also sechs, der jüngste ein Neuntel, also zwei. Zusammen sind das 17 Kamele, das achtzehnte, geliehene Kamel geben die Brüder dem Nachbarn zurück. Der Trick dahinter: Ein Halb plus ein Drittel plus ein Neuntel ergibt zusammen nur siebzehn Achtzehntel, die Anteile ergeben also zusammen nicht das ganze Erbe, und das geliehene Kamel schließt genau diese Lücke."
+    }
+  ]
+}

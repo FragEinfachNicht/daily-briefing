@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "KI-gestützte Kampagne: Zugangsdaten von über 400 Organisationen gestohlen",
+      "s": "Das Sicherheitsunternehmen Cloud SEK hat eine KI-unterstützte Angriffskampagne aufgedeckt, bei der Zugangsdaten von mehr als 19.000 Opfern aus über 400 Organisationen erbeutet wurden. Ausgenutzt wurde die seit Ende 2025 bekannte kritische Lücke React 2 Shell, für die es seit Dezember 2025 Patches gibt. Zu den betroffenen Organisationen gehören laut den Forschern unter anderem die Harvard University und die Charité Berlin.",
+      "l": "Die als React 2 Keys bezeichnete Kampagne lief nach Angaben der Forscher zwischen dem 9. und 19. November 2026. Angreifer suchten das Internet automatisch nach verwundbaren Systemen ab und sammelten laut Cloud SEK mehr als 50.000 Geheimnisse ein, darunter Schnittstellenschlüssel für KI-Anbieter wie Anthropic, OpenAI und Google Gemini sowie für Cloud-Dienste von AWS, Azure und Google. Auch Zugänge zu Datenbanken und zu Diensten wie Slack, Telegram und Discord waren betroffen.\n\nDie Lücke React 2 Shell hat den höchsten Schweregrad 10 von 10 und betrifft React Server Components ab Version 19 sowie abhängige Projekte wie Next.js. Ein Großteil der Beute wird Brasilien zugeordnet, gefolgt von Indien und Deutschland mit 13,6 Prozent. Das Sicherheitsunternehmen stellt Betroffenen ein Werkzeug bereit, mit dem sich prüfen lässt, ob die eigene Domain betroffen ist.",
+      "src": "Golem.de",
+      "url": "https://www.golem.de/news/ki-angriffskampagne-hacker-stehlen-zugangsdaten-von-ueber-400-organisationen-2612-215970.html"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "Nach NSA-Warnung beschleunigen viele Projekte die Umstellung der Verschlüsselung",
+      "s": "Nach den Warnungen der US-Behörden zur Verschlüsselungssicherheit beschleunigen zahlreiche Internetprojekte ihre Umstellung auf quantensichere Kryptografie. Cloudflare will die neuen Verfahren bis Ende 2026 in allen Kernkomponenten unterstützen. Nach einer Analyse nutzten im November noch rund 90 Prozent der ausgestellten Zertifikate die klassischen Verfahren RSA-2048 oder ECDSA P-256.",
+      "l": "Die NSA und weitere US-Behörden hatten in den vergangenen Wochen davor gewarnt, dass Fortschritte großer KI-Firmen gängige Verschlüsselungsverfahren schwächen könnten, und zu einem schnelleren Umstieg auf quantensichere Standards geraten. Die post-quantenfesten NIST-Verfahren gelten als nicht betroffen, dennoch wächst der Druck auf Betreiber, klassische Schlüsselverfahren rasch zu ersetzen.\n\nDer Browser Chrome drängt Website-Betreiber ebenfalls zum Wechsel. Bei SSH ist die Migration schon weit fortgeschritten: Die verbreitete Implementierung OpenSSH nutzt quantensichere Schlüsselaustauschverfahren standardmäßig und unterstützt seit der Version 10.6 vom Oktober auch ein hybrides Verfahren für die Authentifizierung. Fachleute rechnen damit, dass die Umstellung der Zertifikate noch Jahre dauern wird.",
+      "src": "heise online"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Versicherungsmanager Clark: Datenleck über Dienstleister bekannt geworden",
+      "s": "Beim Versicherungsmanager Clark haben Unbekannte über eine Sicherheitslücke bei einem technischen Dienstleister auf personenbezogene Daten zugegriffen. Betroffen sind nach aktuellen Informationen unter anderem IBAN und Anträge der Kunden. Der Einstieg lief nicht über die Clark-App selbst, sondern über das Portal sach.clark.de.",
+      "l": "Clark gehört zu den größten digitalen Versicherungsverwaltern Deutschlands und verbindet Kunden mit zahlreichen Gesellschaften. Das Unternehmen benannte das betroffene Portal als Zugangspunkt. Welche Datenmenge genau abgeflossen ist und wie viele Kunden betroffen sind, blieb zunächst offen.\n\nDer Fall reiht sich in eine Serie von Angriffen über Zulieferer und Dienstleister ein, bei denen die eigentlichen Unternehmen selbst nicht gebrochen wurden. Datenschützer warnen seit Jahren vor dieser Angriffsform, weil die Sicherheitsanforderungen bei kleinen Dienstleistern oft niedriger sind. Kunden des Anbieters wird empfohlen, verdächtige Mails und Kontoabbuchungen besonders genau zu prüfen.",
+      "src": "android-digital.de",
+      "unc": true
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "Manipulierte Downloads von G.Skill-Webseite verbreiteten Windows-Backdoor",
+      "s": "Bei dem Arbeitsspeicher-Hersteller G.Skill sind nach Recherchen von Igor's Lab manipulierte Downloads von der offiziellen Website im Umlauf, die Software mit einer Windows-Hintertür enthielten. Nutzer, die Werkzeuge des Anbieters herunterluden, installierten sich so unbeabsichtigt Schadsoftware. Umfang und Dauer der Kompromittierung waren zunächst unklar.",
+      "l": "Angriffe auf die Downloadkanäle von Hardwareherstellern gelten als besonders heikel, weil Nutzer den offiziellen Quellen traditionell vertrauen. Eine Backdoor erlaubt Angreifern, auf infizierten Rechnern Befehle auszuführen, Daten zu kopieren oder weitere Schadprogramme nachzuladen. Betroffen sind dem Bericht zufolge Windows-Systeme.\n\nFür Nutzer empfiehlt es sich, nach Downloads der letzten Wochen die installierten Programme zu prüfen, Virenscanner zu aktualisieren und Software nur aus verifizierten Quellen zu beziehen. Der Hersteller hatte den Vorfall zunächst nicht öffentlich kommentiert. Die Prüfung von Prüfsummen gehört seit Jahren zu den empfohlenen Standards der IT-Sicherheit, wird in der Praxis aber oft vernachlässigt.",
+      "src": "Igor's Lab",
+      "unc": true
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Woolworths bestätigt Datenabgriff mit rund 14 Millionen Kundendatensätzen",
+      "s": "Der australische Handelskonzern Woolworths hat unbefugten Zugriff auf eine Datenbank mit rund 14 Millionen Kunden- und Mitgliedsdatensätzen bestätigt. Welche Daten genau abgeflossen sind, teilte das Unternehmen zunächst nicht mit. Betroffen sind Kunden und Mitglieder von Programmen des Konzerns.",
+      "l": "Woolworths zählt zu den größten Einzelhändlern Australiens und betreibt Supermärkte, Baumärkte und Treueprogramme mit Millionen Nutzern. Bei einem Datenabfluss dieser Größenordnung drohen Phishing-Kampagnen, Identitätsmissbrauch und Betrug mit gestohlenen Kontodaten. Das Unternehmen untersucht den Vorfall und informiert nach eigenen Angaben die betroffenen Kunden.\n\nDer Fall zeigt, dass auch Konzerne außerhalb der Technologiebranche zu attraktiven Zielen für Cyberangriffe geworden sind. Verbraucherschützer raten, nach Datenlecks Passwörter zu wechseln, insbesondere bei wiederverwendeten, und bei verdächtigen Nachrichten Vorsicht walten zu lassen.",
+      "src": "Igor's Lab",
+      "unc": true
+    }
+  ]
+}

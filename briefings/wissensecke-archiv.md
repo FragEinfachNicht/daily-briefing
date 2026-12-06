@@ -56,3 +56,7 @@
 2026-12-05 | Bambus kann an einem Tag bis zu einen Meter wachsen
 2026-12-05 | Die Kola-Bohrung ist mit gut zwölf Kilometern die tiefste Bohrung der Welt
 2026-12-05 | Der Gummibär wurde 1922 von Hans Riegel in Bonn erfunden
+2026-12-06 | Schottlands Wappentier ist das Einhorn
+2026-12-06 | Die kürzeste Straße der Welt ist die Ebenezer Place in Wick mit 2,06 Metern
+2026-12-06 | Goldfische können sich über Wochen und Monate an Dinge erinnern
+2026-12-06 | Der längste dokumentierte Hühnerflug dauerte 13 Sekunden

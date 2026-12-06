@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Branchennews",
+      "h": "OpenAI schaltet am 11. Dezember sechs Modelle ab, darunter GPT-5 und o3",
+      "s": "OpenAI nimmt am 11. Dezember die Modelle gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 und o3-pro vom Netz, darunter auch ältere Schnappschüsse und feinjustierte Varianten. Es ist die größte einzelne Modellabschaltung in der Geschichte des Unternehmens. Der Hinweis steht seit Juni auf der Deprecations-Seite, die Frist rückt nun in greifbare Nähe.",
+      "l": "Für Entwickler bedeutet der Termin, dass Anwendungen, die noch auf die älteren Modelle setzen, rechtzeitig umstellen müssen. Nachfolger sind die im November veröffentlichten Modelle GPT-6.2 Astra und GPT-6.2 Sol. Solche Abschaltungen betreffen nur die Programmierschnittstelle, nicht den Chatbot selbst.\n\nDer Schritt fällt in eine unruhige Woche für OpenAI: Berichten des Wall Street Journal zufolge liegt der annualisierte Umsatz mit rund 50 Milliarden Dollar rund 20 Prozent unter den internen Zielen für das vierte Quartal, was zuletzt auch an den Börsen für Druck bei Technologiewerten sorgte. Zugleich setzt die KI-Taskforce des Weißen Hauses die großen Labore unter Druck, bis Jahresende unabhängige Sicherheitsprüfer zu verpflichten.",
+      "src": "The AI Controller"
+    },
+    {
+      "sub": "Forschung",
+      "h": "Anthropic veröffentlicht Vorverlust-Kurve als Maßstab für Modell-Fortschritt",
+      "s": "Anthropic hat nach Angaben mehrerer US-Fachdienste ein Forschungspapier veröffentlicht, in dem die Vorverlust-Kurve der Claude-Modelle offengelegt wird. Chefwissenschaftler Jared Kaplan warnt darin, dass Grenzen allein auf der Trainingsmetrik Fortschritte durch Nachtraining übersehen und Entwicklungen sogar in riskantere Bahnen drängen könnten. Das Papier reagiert auf eine ähnliche Offenlegung von OpenAI.",
+      "l": "Die Vorverlustkurve zeichnet ab, wie sich ein Modell während des Grundtrainings entwickelt. Kaplan zeigt demnach, dass Modelle mit nahezu gleichem Verlust sehr unterschiedliche Fähigkeiten haben können, weil Nachtraining mit Rückmeldung die Leistung unabhängig davon steigert. Eine feste Obergrenze für den Verlust hätte nach dieser Analyse manche heute verfügbaren Modelle verhindert, ohne tatsächlich sicherer zu machen.\n\nDie Veröffentlichung gilt als ungewöhnlicher Einblick in die interne Modellentwicklung; unter den aufgezeichneten Punkten ist demnach auch das bislang nicht veröffentlichte, leistungsfähigste interne Modell des Unternehmens. Beobachter werten den Schritt im Kontext der laufenden Debatte über gemeinsame Sicherheitsmaßstäbe zwischen den großen Laboren.",
+      "src": "The Token Times"
+    },
+    {
+      "sub": "Neue Modelle und Releases",
+      "h": "Alibaba veröffentlicht offenes Modell Qwen4 35B A3B mit Million-Kontext",
+      "s": "Alibaba hat das offene Sprachmodell Qwen4 35B A3B veröffentlicht, das am 5. Dezember in die großen Modellverzeichnisse aufgenommen wurde. Das Modell mit 35 Milliarden Parametern unterstützt laut Anbieter einen Kontext von rund einer Million Token. Es ist eines von vier neuen offenen Modellen, die in den ersten Dezembertagen erschienen.",
+      "l": "Die Bezeichnung A3B steht in der Modellreihe für besonders wenige aktivierte Parameter pro Anfrage, was den Betrieb auf günstigerer Hardware erlaubt. Ein großer Kontext ermöglicht es, sehr lange Dokumente oder Codebasen auf einmal zu verarbeiten. Offene Modelle mit freien Gewichten finden vor allem bei Unternehmen Interesse, die Daten nicht an geschlossene Dienste geben wollen.\n\nDer Schritt passt in den Wettlauf um den offenen Sektor: Chinesische Anbieter wie Moonshot und DeepSeek haben in den vergangenen Monaten mehrfach vorgelegt, während die großen US-Labore auf geschlossene Flaggschiffe setzen. Analysten sehen die Lücke zwischen offenen und geschlossenen Modellen zuletzt auf wenige Monate geschrumpft.",
+      "src": "LLM Gateway"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "YouTube will vollständig KI-generierte Musik von Tantiemen ausschließen",
+      "s": "YouTube hat nach einem Branchenbericht eine neue Regelung angekündigt, nach der vollständig KI-generierte Musik nicht mehr am Abo-Umsatz der Künstler beteiligt wird. Anders als beim Streamingdienst Tidal will die Plattform solche Inhalte aber nicht entfernen. Für Musiker ändert sich damit, wie KI-Cover und KI-Tracks vergütet werden.",
+      "l": "Streamingdienste ringen seit Monaten damit, wie KI-generierte Musik im Vergütungssystem behandelt wird. Tidal hatte sich für einen Ausschluss solcher Inhalte entschieden, YouTube wählt einen Mittelweg: Die Titel bleiben auffindbar, fließen aber nicht in die Aufteilung der Abo-Einnahmen ein. Kritiker warnen, dass so hochwertige menschliche Produktionen von Inhalten ohne menschlichen Anteil überflutet werden könnten.\n\nUnklar ist zunächst, wie zuverlässig sich vollständig KI-generierte Titel von solchen mit menschlicher Beteiligung unterscheiden lassen. Die Entscheidung könnte Schulen prägen, weil YouTube mit dem größten Musik-Katalog des Streaming-Markts gilt. Künstlerverbände fordern seit Langem einheitliche Regeln für KI-Inhalte.",
+      "src": "WorldAttention",
+      "unc": true
+    },
+    {
+      "sub": "Neue Modelle und Releases",
+      "h": "Google schaltet Gemini-Modell Argon Mitte Dezember ab",
+      "s": "Google stellt die Programmierschnittstelle für das Gemini-4-Modell Argon zum 15. Dezember ab. Anfragen werden danach automatisch an das Nachfolgemodell Gemini 4 Carbon umgeleitet, das mit vier Dollar pro Million Eingabe- und 20 Dollar pro Million Ausgabe-Token kostet. Entwickler müssen ihre Anwendungen nicht zwingend anpassen.",
+      "l": "Argon gehörte zur im November ausgebauten Gemini-4-Familie, zu der auch die Varianten Carbon, Hydrogen und Neon gehören. Die Abschaltung ist Teil des üblichen Lebenszyklus, bei dem ältere Varianten nach dem Erscheinen des Nachfolgers vom Netz genommen werden. Die automatische Umleitung soll die Umstellung für Kunden reibungslos halten.\n\nFür Unternehmen mit hohem Datendurchsatz kann der Preisunterschied zwischen den Varianten allerdings spürbar sein. Betreiber wird geraten, die Antworten nach der Umstellung zu prüfen, weil sich Verhalten und Stärken der Modelle unterscheiden können.",
+      "src": "boutlet.io"
+    }
+  ]
+}
