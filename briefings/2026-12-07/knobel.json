@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Vier Freunde, vier Lieblingsfächer",
+      "s": "Anna, Ben, Cem und Dora haben jeweils genau ein Lieblingsfach: Mathe, Biologie, Geschichte und Kunst, und jedes Fach kommt genau einmal vor. Bekannt ist: Ben hat Biologie. Dora hat weder Geschichte noch Kunst. Und Cem hat nicht Kunst. Welches Lieblingsfach hat wer?",
+      "sol": "Ben hat Biologie. Für Dora bleibt damit nur noch Mathe übrig, da sie weder Geschichte noch Kunst hat und Biologie bereits vergeben ist. Für Cem und Anna bleiben Geschichte und Kunst; da Cem nicht Kunst hat, hat Cem Geschichte und Anna Kunst. Probe: Alle vier Fächer sind genau einmal vergeben, und alle drei Hinweise sind erfüllt."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Das Buch mit 600 Seiten",
+      "s": "Ein Buch hat 600 Seiten. Die Seiten sind von 1 bis 600 durchnummeriert. Wie oft kommt darin die Ziffer 1 vor?",
+      "sol": "An der Einerstelle steht die 1 bei jeder zehnten Seite, also 60 Mal (1, 11, 21 bis 591). An der Zehnerstelle steht sie in jedem Hunderterblock zehnmal (10 bis 19, 110 bis 119 und so weiter), bei sechs Blöcken ebenfalls 60 Mal. An der Hunderterstelle steht sie bei allen Seiten von 100 bis 199, also 100 Mal. Insgesamt ergibt das 60 plus 60 plus 100, also 220 Vorkommen. Probe: Keine Seite wurde doppelt gezählt, keine Stelle vergessen."
+    }
+  ]
+}

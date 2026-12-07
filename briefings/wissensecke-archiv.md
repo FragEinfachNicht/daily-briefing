@@ -60,3 +60,7 @@
 2026-12-06 | Die kürzeste Straße der Welt ist die Ebenezer Place in Wick mit 2,06 Metern
 2026-12-06 | Goldfische können sich über Wochen und Monate an Dinge erinnern
 2026-12-06 | Der längste dokumentierte Hühnerflug dauerte 13 Sekunden
+2026-12-07 | Oktopusse steuern ihre acht Arme über eigene Nervenknoten
+2026-12-07 | Das Licht der Sonne ist rund acht Minuten zur Erde unterwegs
+2026-12-07 | Der Salto Ángel fällt mit 979 Metern höher als jedes Gebäude
+2026-12-07 | In den Niederlanden gibt es mehr Fahrräder als Einwohner

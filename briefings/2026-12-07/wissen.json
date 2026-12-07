@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "sub": "Natur",
+      "h": "Oktopusse steuern ihre acht Arme über eigene Nervenknoten",
+      "s": "Oktopusse besitzen rund 500 Millionen Nervenzellen, ein großer Teil davon sitzt in den Armen. Jeder Arm hat ein eigenes Nervenzentrum und kann Bewegungen weitgehend selbstständig ausführen. Das zentrale Gehirn steuert vor allem Sehen und Lernen, eine Armbewegung muss dort nicht erst entschieden werden."
+    },
+    {
+      "sub": "Astronomie",
+      "h": "Das Licht der Sonne ist rund acht Minuten zur Erde unterwegs",
+      "s": "Das Sonnenlicht braucht für die rund 150 Millionen Kilometer von der Sonne zur Erde etwa acht Minuten und 20 Sekunden. Wir sehen die Sonne also immer so, wie sie vor gut acht Minuten aussah. Würde die Sonne in diesem Moment verlöschen, wüssten wir davon erst rund acht Minuten später."
+    },
+    {
+      "sub": "Geografie",
+      "h": "Der Salto Ángel fällt mit 979 Metern höher als jedes Gebäude",
+      "s": "Der Salto Ángel in Venezuela fällt rund 979 Meter in die Tiefe und ist der höchste Wasserfall der Welt. Zum Vergleich: Das höchste Gebäude der Welt, der Burj Khalifa in Dubai, misst 828 Meter. Wegen der großen Fallhöhe verdunstet ein Teil des Wassers bereits unterwegs zu Nebel."
+    },
+    {
+      "sub": "Alltag",
+      "h": "In den Niederlanden gibt es mehr Fahrräder als Einwohner",
+      "s": "In den Niederlanden rollen laut Schätzungen rund 23 Millionen Fahrräder, bei etwa 18 Millionen Einwohnern. Im Schnitt besitzt fast jeder Bewohner mehr als ein Rad. Das Land hat zudem eines der dichtesten Radwegenetze der Welt."
+    }
+  ]
+}

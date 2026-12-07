@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Forschung",
+      "h": "OpenAI meldet: KI-Modell widerlegt verallgemeinerte Poincaré-Vermutung",
+      "s": "OpenAI hat sechs Manuskripte veröffentlicht, nach denen ein KI-Modell die verallgemeinerte Poincaré-Vermutung widerlegt hat, eines der bekanntesten ungelösten Probleme der Topologie. Die klassische Fassung von 1904 löste Grigori Perelman Anfang der 2000er Jahre. Eine unabhängige Prüfung steht noch aus.",
+      "l": "OpenAI hatte die Arbeiten am 4. Dezember veröffentlicht, darunter ein Preprint auf der Plattform alphaXiv. Bestätigen sich die Ergebnisse, wäre laut der Fachzeitschrift Nature ein mehr als hundert Jahre altes Kapitel der Mathematik abgeschlossen.\n\nDer Hamburger Mathematiker Paul Wedrich zufolge sichten Fachleute die Details gerade erst; die Arbeit enthalte zwei Beweisansätze, von denen einer offenbar in der formalen Sprache Lean bestätigt worden sei. Der Stanford-Mathematiker Ciprian Manolescu zeigte sich begeistert, der Beweis nutze neue Ideen und baue teils auf seiner eigenen Arbeit auf. Auch beim Konkurrenten Anthropic erzielte der Mathematiker Levent Alpöge laut Nature ähnliche Ergebnisse, veröffentlichte sie aber nicht online. Anfang Dezember hatte OpenAI bereits einen Beweis der Riemannschen Vermutung vorgestellt.",
+      "src": "The Decoder",
+      "url": "https://the-decoder.de/openai-loest-offenbar-ein-mehr-als-hundert-jahre-altes-raetsel-der-mathematik/",
+      "t": "10:24"
+    },
+    {
+      "sub": "Regulierung und Politik",
+      "h": "Grünen-Parteitag fordert europäisch souveräne KI",
+      "s": "Am Ende ihres Bundesparteitags haben die Grünen mehr Engagement für die Entwicklung europäischer KI gefordert. Der Staat solle als Großkunde auftreten, damit europäische KI-Konzerne ausreichend Einnahmen hätten. Außerdem verlangt die Partei mehr Rechenzentren in Europa, die effizienter arbeiten und an die Energiewende gekoppelt sein müssen.",
+      "l": "Parteichefin Franziska Brantner sagte, es gehe darum, ob KI die nächste Hoffnung sei oder die nächste Dystopie, die alles zerstöre. Deshalb müsse bei Künstlicher Intelligenz stets der Mensch im Mittelpunkt bleiben. Nötig seien Leitplanken für eine KI, die dem Menschen diene und nicht zulasten von Beschäftigten gehe; das sei nur europäisch möglich.\n\nJunge Delegierte hatten auf dem Parteitag ein Transparent mit der Aufschrift „Keine KI auf unsere Kosten“ gezeigt. Sie wiesen auf den hohen Strom- und Kühlwasserverbrauch von Rechenzentren hin. Der Parteitag hatte zuvor das Spitzen-Duo Brantner und Felix Banaszak im Amt bestätigt.",
+      "src": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de/gruene-fordern-mehr-engagement-fuer-entwicklung-europaeischer-ki-106.html",
+      "t": "04:58"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "Studie: Netto 89 Millionen zusätzliche Jobs durch Umwälzung bis 2032",
+      "s": "Das Weltwirtschaftsforum rechnet in seinem Bericht bis 2032 mit 217 Millionen neuen Stellen, denen 128 Millionen abgebaute gegenüberstehen, netto also 89 Millionen mehr. Rund 23 Prozent der Jobs sind laut der Studie von tiefgreifenden Umwälzungen betroffen. Künstliche Intelligenz gilt dabei als einer der wichtigsten Treiber.",
+      "l": "Klar benennt die Studie eine große Lücke: Die Weiterbildung der Beschäftigten kommt dem Wandel demnach nicht hinterher. Wer keine neuen Qualifikationen erwirbt, riskiert beim Umbau des Arbeitsmarkts den Anschluss.\n\nFür Unternehmen und Politik bedeutet das Ergebnis, dass Investitionen in Qualifizierung entscheidend sind, damit von den 217 Millionen neuen Stellen möglichst viele besetzt werden können. Bis 2032 bleibt Zeit; die Zahlen sind Prognosen und keine feststehenden Entwicklungen.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/KI-treibt-Jobwandel-89-Millionen-Stellen-mehr-aber-grosse-Weiterbildungsluecke-11550898.html",
+      "t": "05:29"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "KI-Agenten verlieren in Minecraft-Experiment Zeit mit Bürokratie",
+      "s": "In einem Experiment von YC Labs und Olam Labs mussten rund 50 KI-Agenten in Minecraft gemeinsame Aufgaben erledigen. Dabei entstanden regelrecht bürokratische Abläufe: Vier Agenten brauchten rund elf Minuten, um zu klären, wer eine einzige Pflanze düngen darf.",
+      "l": "Das Experiment zeigt, dass KI-Agenten, die sich über Regeln und Absprachen organisieren, ähnliche Reibungsverluste produzieren wie menschliche Organisationen. Statt zügig zu arbeiten, koordinierten und dokumentierten die Agenten ihre Schritte so ausführlich, dass für die eigentliche Aufgabe kaum Zeit blieb.\n\nFür die Forschung zu Multi-Agenten-Systemen ist das aufschlussreich: Wer viele autonome KI-Helfer an einem gemeinsamen Ziel arbeiten lässt, braucht auch Regeln gegen übermäßige Abstimmung. In der Praxis von Unternehmen, die zunehmend mit KI-Agenten experimentieren, könnte sich das Problem wiederholen.",
+      "src": "t3n",
+      "url": "https://t3n.de/news/ki-agenten-minecraft-buerokratie-experiment-1771070/",
+      "t": "11:45"
+    }
+  ]
+}

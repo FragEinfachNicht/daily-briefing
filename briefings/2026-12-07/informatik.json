@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Chrome und Edge entziehen verbreiteten TLS-Schlüsseln ab März 2027 das Vertrauen",
+      "s": "Google hat entschieden, dass Chrome ab dem 15. März 2027 Zertifikaten mit dem Signaturalgorithmus ECDSA P-256 nicht mehr vertraut. Betroffene Seiten bekommen dann eine Warnung über die volle Seitenhöhe angezeigt. Microsoft zieht mit dem Edge-Browser nach.",
+      "l": "Hintergrund ist die Debatte über die Sicherheit klassischer Verschlüsselungsverfahren, die nach den Funden von KI-Unternehmen zu Schwächen und Warnungen von Behörden entbrannt ist. Die Ankündigung erfolgte Anfang Dezember, die betroffenen Betreiber haben bis März 2027 Zeit für die Umstellung.\n\nWebsite-Betreiber sollten laut Google ihre Zertifikatsketten prüfen und rechtzeitig auf neuere Verfahren umstellen. Der Schritt betrifft vor allem Seiten, deren Zertifikatskette auf ECDSA P-256 setzt; RSA-Zertifikate und neuere Post-Quanten-Verfahren sind nicht betroffen. Wer nichts ändert, riskiert ab dem Stichtag Warnseiten und damit Besuchsverluste.",
+      "src": "t3n",
+      "url": "https://t3n.de/news/chrome-edge-https-zertifikate-sperre-1777182/",
+      "t": "18:03"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "OpenAI bestätigt Datenabfluss über den Analysedienst Mixpanel",
+      "s": "OpenAI hat bestätigt, dass über den eingebundenen Analysedienst Mixpanel Nutzerdaten abgeflossen sind. Betroffen sind API-Kunden, deren Namen, E-Mail-Adressen und grobe Standortinformationen offengelegt wurden. Nach Unternehmensangaben sind Finanzinformationen und Passwörter nicht betroffen.",
+      "l": "Der Fall passt nach Analyse des Blogs Igor’s Lab in ein Muster der vergangenen Woche: Analyse- und Drittanbieter-Dienste, die an Produktivsysteme angebunden sind, öffnen Angriffsflächen, wenn Datenflüsse nicht strikt getrennt sind. Mit den abgeflossenen Daten sind gezielte Phishing-Angriffe möglich, auch wenn die sensibelsten Daten geschützt blieben.\n\nDie Woche hatte eine ungewöhnliche Häufung bestätigter Sicherheitsvorfälle gebracht, von Zero-Day-Angriffen auf verbreitete Unternehmenssoftware bis zu großen Datenpannen bei Dienstleistern. Igor’s Lab sieht das Hauptproblem in mangelnder Segmentierung in Dienstleisterketten und in der wachsenden Bedeutung gesammelter Massendaten im Untergrund.",
+      "src": "Igor's Lab",
+      "url": "https://www.igorslab.de/en/leakwatch/",
+      "t": "05:37"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Benchmarks: Linux schlägt Windows bei AMD-KI-Tests mit ROCm 10.2",
+      "s": "Ein Benchmark-Vergleich mit der neuen AMD-Software ROCm 10.2 auf einem Ryzen AI 9 HX 375 und einer Radeon 890M zeigt: In vielen KI- und GPU-Anwendungen läuft Linux schneller als Windows 11. Beim Sprachmodell Qwen3 27B lag Windows dagegen knapp vorn. Die Tests stammen von der Website GameGPU.",
+      "l": "ROCm ist AMDs Software-Plattform für KI- und Rechen-Workloads, das Pendant zu Nvidias CUDA. Lange galt ROCm als vor allem unter Linux ausgereift. Dass Windows bei einem Testmodell vorn liegt, zeigt, wie eng die beiden Plattformen inzwischen zusammenrücken.\n\nFür Nutzer, die Sprachmodelle lokal betreiben, sind solche Vergleiche praktisch relevant: Sie entscheiden, auf welchem Betriebssystem sich eine AMD-Grafiklösung lohnt. Die Messwerte stammen von einem Enthusiasten, der sie über den Kanal Open Game and Development veröffentlichte; die Ergebnisse sind damit nicht unabhängig reproduziert.",
+      "src": "Borns IT- und Windows-Blog",
+      "url": "https://borncity.com/news/amd-rocm-10-2-im-vergleich-linux-schlaegt-windows-bei-vielen-ki-und-gpu-tests/",
+      "t": "03:32"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "WhatsApp verlängert Benutzernamen-Schlüssel auf sechs Zeichen",
+      "s": "In der Beta von WhatsApp für Android und iOS wächst der Schlüssel für Benutzernamen von vier auf sechs Zeichen. Der Schlüssel schützt laut dem Analyseportal WABetaInfo Erstkontakte über Benutzernamen, damit nicht jeder, der einen Namen errät, einfach eine Anfrage schicken kann. Ein Start für alle Nutzer ist offen.",
+      "l": "Die Benutzernamen-Funktion erlaubt es, Kontakte auszutauschen, ohne die eigene Telefonnummer preiszugeben. Der zusätzliche Schlüssel sorgt dafür, dass nicht jeder, der einen Namen kennt, sofort Kontakt aufnehmen kann. Je länger der Schlüssel, desto aufwendiger wird das Ausprobieren zufälliger Kombinationen.\n\nWann die Funktion den Beta-Status verlässt, ist unklar. WhatsApp hat die Neuerung nach Angaben von WABetaInfo in beiden Beta-Apps ausgerollt; ob vor dem allgemeinen Start noch Anpassungen folgen, war zunächst nicht bekannt.",
+      "src": "Borns IT- und Windows-Blog",
+      "url": "https://borncity.com/news/whatsapp-schluessel-neuer-code-waechst-von-vier-auf-sechs-stellen/",
+      "t": "05:01"
+    }
+  ]
+}
