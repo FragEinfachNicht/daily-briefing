@@ -64,3 +64,7 @@
 2026-12-07 | Das Licht der Sonne ist rund acht Minuten zur Erde unterwegs
 2026-12-07 | Der Salto Ángel fällt mit 979 Metern höher als jedes Gebäude
 2026-12-07 | In den Niederlanden gibt es mehr Fahrräder als Einwohner
+2026-12-08 | Kängurus können nicht rückwärts laufen
+2026-12-08 | Quallen gab es schon lange vor den Dinosauriern
+2026-12-08 | Ein Tag auf dem Merkur ist länger als ein Merkurjahr
+2026-12-08 | Die Hawaii-Inseln werden nordwestlich immer älter

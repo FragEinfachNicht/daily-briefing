@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "sub": "Natur",
+      "h": "Kängurus können nicht rückwärts laufen",
+      "s": "Kängurus können weder rückwärts laufen noch rückwärts hüpfen. Der Grund ist ihr Körperbau: Die kräftigen Sprungbeine und der lange, dicke Schwanz erlauben praktisch nur Vorwärtsbewegungen und das charakteristische Hüpfen."
+    },
+    {
+      "sub": "Natur",
+      "h": "Quallen gab es schon lange vor den Dinosauriern",
+      "s": "Quallen existieren seit mehr als 500 Millionen Jahren. Sie sind damit deutlich älter als die Dinosaurier, die erst vor rund 230 Millionen Jahren auftauchten. Ohne Herz, Gehirn und Knochen überstanden sie mehrere Massenaussterben der Erdgeschichte."
+    },
+    {
+      "sub": "Astronomie",
+      "h": "Ein Tag auf dem Merkur ist länger als ein Merkurjahr",
+      "s": "Auf dem Merkur dauert ein Sonnentag, also von einem Mittag zum nächsten, rund 176 Erdtage. Ein Merkurjahr mit einer vollen Umrundung der Sonne vergeht dagegen in nur 88 Erdtagen. Der Sonnentag auf dem Planeten ist damit doppelt so lang wie sein Jahr."
+    },
+    {
+      "sub": "Geografie",
+      "h": "Die Hawaii-Inseln werden nordwestlich immer älter",
+      "s": "Die Inseln von Hawaii liegen über einem Hotspot, einem festen Punkt im Erdmantel, aus dem Magma aufsteigt. Weil die Pazifische Platte langsam darüber weggleitet, entstehen nacheinander immer neue Inseln. Je weiter nordwestlich eine Insel liegt, desto älter ist sie; die Hauptinsel Hawaii ist die jüngste und wächst noch."
+    }
+  ]
+}

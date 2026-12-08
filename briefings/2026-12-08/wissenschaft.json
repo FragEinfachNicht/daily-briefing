@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "sub": "Raumfahrt",
+      "h": "NASA zeigt erste Bilder des neuen Roman-Weltraumteleskops",
+      "s": "Die NASA hat am Montagabend die ersten wissenschaftlichen Bilder des Weltraumteleskops Nancy Grace Roman vorgestellt, darunter Aufnahmen des Orionnebels und des Zentrums der Milchstraße. Das Teleskop war Ende August gestartet und arbeitet am Lagrange-Punkt L2 rund 1,5 Millionen Kilometer von der Erde entfernt. Die Bilder zeigen, wozu die Weitwinkelkamera fähig ist.",
+      "l": "Die Kamera erfasst in einer einzigen Aufnahme ein Himmelsareal, das größer ist als die Vollmondscheibe; ihr Detektor besteht aus 18 Sensoren mit zusammen rund 300 Millionen Pixeln. Zwischen Start und ersten Bildern lagen nur gut drei Monate, das James-Webb-Teleskop hatte dafür fast doppelt so lange gebraucht. Roman hat einen 2,4 Meter großen Spiegel wie das Hubble-Teleskop, sieht aber ein hundertfach größeres Himmelsfeld. In den kommenden Durchmusterungen sollen Hunderte Millionen Galaxien kartiert werden, um Dunkle Energie und Dunkle Materie zu erforschen und mehr als tausend Exoplaneten zu entdecken. Die Vorstellung fand anlässlich der Jahrestagung der American Geophysical Union in San Francisco statt.",
+      "src": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "t": "21:30"
+    },
+    {
+      "sub": "Forschung und Entdeckungen",
+      "h": "Nature kürt die zehn prägenden Wissenschaftler des Jahres 2026",
+      "s": "Das Fachjournal Nature hat seine Liste der zehn Wissenschaftlerinnen und Wissenschaftler vorgestellt, die das Jahr 2026 geprägt haben. Dazu gehört der Berliner Nacktmull-Forscher Mohammed Khallaf vom Max-Delbrück-Centrum. Er entdeckte, wie die Königin einer Nacktmull-Kolonie die Fortpflanzung anderer Weibchen verhindert.",
+      "l": "Khallaf fand heraus, dass nur die Nacktmull-Königin die Chemikalie Isopropylmyristat produziert, die andere Weibchen von der Fortpflanzung abhält. Der aus Ägypten stammende Geruchsforscher kam über Pflanzeninsekten-Signale und Fruchtfliegen zum Berliner Labor von Gary Lewin. Auf der Liste steht auch der Mathematiker Tristan Buckmaster, der in Bonn und Leipzig studierte und an der New York University lehrt: Er lehnte ein Angebot von OpenAI ab, beim Millennium-Problem Navier-Stokes-KI-Modelle zu nutzen, und prangerte den Vorschlag öffentlich an. Weitere Ausgezeichnete sind unter anderem die Copernicus-Klimaforscherin Samantha Burgess, die WHO-Ebolaforscherin Marie-Roseline Bélizaire und die Teilchenphysikerin Yanping Huang.",
+      "src": "n-tv",
+      "url": "https://www.n-tv.de/wissen/Top-10-bei-Nature-diese-Wissenschaftler-praegten-das-Jahr-2026-id31618287.html",
+      "t": "17:13"
+    },
+    {
+      "sub": "Forschung und Entdeckungen",
+      "h": "KI hilft, neue Coronaviren in Museums-Fledermäusen zu finden",
+      "s": "Mit Vorschlägen eines KI-Algorithmus haben Forscher in gefrorenen Fledermausproben eines US-Naturkundemuseums mehrere bisher unbekannte Coronavirus-Varianten gefunden. Von 1.330 untersuchten Proben aus 102 Fledermausarten enthielten 16 Coronaviren. Ob die neuen Varianten Menschen infizieren können, ist unklar.",
+      "l": "Der Algorithmus berechnet, welche Proben mit welcher Wahrscheinlichkeit ein Virus enthalten, und berücksichtigt unter anderem, wie ähnlich eine Fledermausart Arten ist, die gefährliche Viren tragen. Die Tiere wurden zwischen 2019 und 2023 in der Demokratischen Republik Kongo gesammelt. Bemerkenswert ist ein neuartiges SARS-ähnliches Coronavirus in einer 2019 gesammelten angolanischen Fledermaus, also vor der Pandemie, aus einer Region mit hohem Kontakt zwischen Mensch und Tier. Naturkundemuseen rund um die Welt lagern nach Angaben des Teams mehr als eine Milliarde Proben, ein bislang weitgehend ungenutztes Archiv. Auch nach Paramyxoviren wurde gesucht: Von 491 Proben waren drei positiv.",
+      "src": "heise online",
+      "url": "https://www.heise.de/en/news/AI-helps-find-new-SARS-like-coronaviruses-in-museum-bats-11551654.html",
+      "t": "11:49"
+    },
+    {
+      "sub": "Technik",
+      "h": "Modell klärt 44 Jahre altes Rätsel um stabiles Fusionsplasma",
+      "s": "Forschende der Eidgenössischen Technischen Hochschule Lausanne (EPFL) haben ein Modell entwickelt, das berechnet, wie viel Heizleistung ein Fusionsreaktor für den stabilen H-Modus benötigt. Beim Übergang in diesen Zustand gehen schlagartig deutlich weniger Turbulenzen und Wärme verloren. Für den internationalen Reaktor ITER errechnet das Team 43 Megawatt, weniger als die geplanten 73 Megawatt.",
+      "l": "In Tokamak-Fusionsreaktoren wird ein extrem heißes Plasma mit starken Magnetfeldern in einer ringförmigen Kammer gehalten. Das Problem: Turbulenzen lassen Wärme nach außen entweichen. Bereits 1982 war entdeckt worden, dass sich dieses Verhalten oberhalb einer bestimmten Heizleistung schlagartig ändert, wenn das Plasma vom L-Modus in den effizienteren H-Modus übergeht. Das neue Modell berücksichtigt dafür erstmals Plasmadichte und Magnetfeldausrichtung und zeigt eine optimale Dichte für einen energiesparenden Übergang. Beim US-Projekt SPARC liegt der berechnete Bedarf leicht über der Planung. Die Erkenntnisse sollen künftige Fusionsanlagen besser planbar machen.",
+      "src": "WinFuture",
+      "url": "https://winfuture.de/news,163160.html",
+      "t": "14:46"
+    },
+    {
+      "sub": "Natur",
+      "h": "Äthiopische Wassermaus nach fast 100 Jahren wiederentdeckt",
+      "s": "Forschende haben im Yayu-Biosphärenreservat im Südwesten Äthiopiens drei Exemplare der Äthiopischen Wassermaus nachgewiesen. Die Art war zuletzt 1927 bestätigt worden und galt zeitweise als möglicherweise ausgestorben. Angelockt wurden die Tiere unter anderem mit Erdnussbutter.",
+      "l": "Die Äthiopische Wassermaus (Nilopegamys plumbeus) war 1927 erstmals gefunden und 1928 anhand eines einzigen Tiers wissenschaftlich beschrieben worden. Danach blieb sie über Jahrzehnte verschollen; die Weltnaturschutzunion IUCN führt sie als vom Aussterben bedroht. Das neue Vorkommen liegt mehrere hundert Kilometer südlich des Gebiets des letzten bekannten Nachweises. Die Erfassung der Artenvielfalt organisierte der Naturschutzbund Nabu gemeinsam mit Partnern. Laut National Geographic wurden insgesamt drei Exemplare gefunden; eine genetische Auswertung soll die Bestimmung absichern.",
+      "src": "watson",
+      "url": "https://www.watson.de/nachhaltigkeit/good-news/713381350-mit-erdnussbutter-aufgespuert-forscher-finden-seltenes-tier-nach-fast-100-jahren-wieder",
+      "t": "12:39"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Datenleck bei DoorDash: 274 Millionen E-Mail-Adressen im Umlauf",
+      "s": "Beim US-Lieferdienst DoorDash ist es nach Unternehmensangaben zu einem durch KI-Tools unterstützten Cyberangriff gekommen. Ein Datensatz mit 274 Millionen eindeutigen E-Mail-Adressen wurde dem Portal Have I Been Pwned übermittelt. Zu dem Vorfall bekannte sich eine Gruppierung namens The Cabal.",
+      "l": "Die Gruppe veröffentlichte laut Have I Been Pwned zunächst 6,9 Millionen Einträge mit Kundennamen, E-Mail-Adressen, Telefonnummern sowie Liefer- und Abholadressen und behauptet, über einen Datensatz mit mehr als 300 Millionen Einträgen zu verfügen. DoorDash teilte mit, es gebe keine Hinweise auf Identität oder Motiv der Angreifer; entwendet wurden demnach keine vollständigen Bankverbindungen, Zahlungskartendaten oder Passwörter. Die ausgenutzte Sicherheitslücke sei geschlossen, externe Experten seien hinzugezogen worden. Der Lieferdienst reiht sich damit in eine wachsende Liste von Unternehmen ein, die von mit KI-Tools automatisierten Cyberattacken betroffen waren.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/Datenleck-bei-DoorDash-274-Millionen-E-Mail-Adressen-betroffen-11552284.html",
+      "t": "20:45"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "G.Skill verteilte eine Woche lang Schadsoftware über Downloadlinks",
+      "s": "Dem Hardwarehersteller G.Skill wurden zwischen dem 30. November und dem 5. Dezember Downloadlinks auf der eigenen Website ausgetauscht, über die Malware verbreitet wurde. Betroffen waren unter anderem die Versionen 1.00.31 bis 1.00.38 der Beleuchtungssoftware. Wer in dem Zeitraum installiert hat, soll sein System als kompromittiert betrachten.",
+      "l": "Die manipulierten Installer waren stark aufgebläht, in einem Fall mit 105 statt 7,5 Megabyte, und verwiesen auf die Domain gskill.cfd statt gskill.com. Die Schadsoftware startet mit Windows, übermittelt Geräte- und Nutzerdaten an einen Server und fragt etwa alle drei Minuten neue Befehle ab, sodass Angreifer Code aus der Ferne ausführen und weitere Schadsoftware nachladen können. G.Skill hat die betroffenen Links inzwischen aus dem Downloadbereich entfernt und eigene Untersuchungen eingeleitet. Empfohlen werden, alle kürzlich eingegebenen Passwörter von einem sicheren Gerät aus zu ändern und auf dem befallenen PC mindestens einen Malwarescan oder eine Neuinstallation.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/G-Skill-Downloads-schleusten-eine-Woche-lang-Backdoor-Trojaner-ein-11552157.html",
+      "t": "17:36"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "USA sperren britischen Netzbetreiber RETN aus, Sorge um offenes Internet",
+      "s": "Das US-Handelsministerium hat dem in Osteuropa aktiven britischen Netzbetreiber RETN weitgehend verboten, ab dem 1. Januar 2027 für US-Kunden tätig zu sein. Betroffen sind auch Peering, Transit und das BGP-Routing. Experten fürchten einen Präzedenzfall für eine Spaltung des Internets.",
+      "l": "Die Anordnung des Bureau of Industry and Security stützt sich auf eine einzige Passage einer Exekutivverordnung, die Behörden bei „unacceptable risk“ eingreifen lässt; sie erging ohne öffentliche Ankündigung. Kurz zuvor hatte die FCC RETN auf ihre Sicherheitsrisikoliste gesetzt, einen Tag später reichte das Unternehmen Klage in Washington ein. RETN-Chef Tony O'Sullivan nannte die Entscheidung grundlos und will sich dagegen wehren. Betroffen sind auch private Ethernet-Verbindungen, Cloud-Dienste und DDoS-Schutz für US-Kunden. Beobachter erinnern an den Fall des Hongkonger Konzerns PCCW Global, dessen regulierte Dienste in den USA ebenfalls abgebaut werden sollen.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/USA-sperren-Netzbetreiber-RETN-Experten-fuerchten-Spaltung-des-Internets-11551822.html",
+      "t": "13:07"
+    },
+    {
+      "sub": "Hardware und Chips",
+      "h": "Nvidia räumt geheime Zusagen an China ein, die dem Kongress verborgen blieben",
+      "s": "Nach Aussagen des Nvidia-Justizchefs Tim Teter schloss das Unternehmen 2020 mit der chinesischen Kartellbehörde eine Vereinbarung mit geheimen Klauseln ab. Darin versprach Nvidia unter anderem, die Technologie des israelischen Zulieferers Mellanox nicht in die USA zu verlagern. Chinesische Firmen nutzten Mellanox-Technik später, um US-Exportkontrollen zu umgehen.",
+      "l": "Nvidia brauchte für die Übernahme von Mellanox die Zustimmung der chinesischen Anti-Monopol-Behörde. Die Vereinbarung enthielt sieben Klauseln, von denen zwei vertraulich blieben; sie sah vor, dass Mellanox weitgehend unverändert weiterbesteht. Chinesische Staatsunternehmen rüsteten danach erlaubte, weniger leistungsfähige Nvidia-Chips mit der schnellen Mellanox-Netzwerktechnik auf und beschleunigten damit KI-Projekte, ohne direkt verbotene Chips zu beziehen; die sogenannten H800-Chips wurden später von den USA blockiert. Teter nannte die Zusage eine schräge Klausel, die Nvidia aber leicht zu akzeptieren gewesen sei. Der Vorsitzende des China-Unterausschusses im Repräsentantenhaus, John Moolenaar, kritisierte, Teter habe keine geraden Antworten gegeben. Nvidia und die chinesischen Beteiligten äußerten sich nicht.",
+      "src": "CBS News",
+      "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+      "t": "05:50"
+    }
+  ]
+}

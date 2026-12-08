@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Regulierung und Politik",
+      "h": "OpenAI und Anthropic bleiben vage, NSA prüft Regeln für Krypto-Forschung",
+      "s": "OpenAI und Anthropic haben am Wochenende in einer gemeinsamen Erklärung ohne Belege erklärt, unabhängig voneinander Schwachstellen in kryptografischen Verfahren entdeckt zu haben. Es bestehe keine unmittelbare Gefahr für die Öffentlichkeit. Laut Reuters prüft die NSA zeitgleich weitreichende Beschränkungen für KI-gestützte Kryptografie-Forschung.",
+      "l": "Die KI-Labore sprechen sich in der Erklärung dagegen aus, diese Art von Forschung zu verlangsamen, und berufen sich auf die Turing-Preisträgerin Shafi Goldwasser. Reuters berichtet unter Berufung auf anonyme Quellen, der Nachrichtendienst erwäge unter anderem Sicherheitsprüfungen für Angestellte, die solche Forschung betreiben, sowie Vorgaben, den kommerziellen Zugang zu diesen Fähigkeiten einzuschränken. Ob die Pläne formale Vorgaben werden und wie sie durchgesetzt würden, ist offen. Würden sie umgesetzt, wäre es die strengste US-Einschränkung im Bereich Kryptografie seit den 1990er Jahren, als starke Verschlüsselung zeitweise wie eine Waffe behandelt wurde.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/KI-und-Kryptografie-OpenAI-und-Anthropic-aeussern-sich-nebuloes-11551086.html",
+      "t": "07:07"
+    },
+    {
+      "sub": "Neue Modelle und Releases",
+      "h": "MiniMax und DeepSeek halten Modell-Zugriff aus Sicherheitsgründen zurück",
+      "s": "Das chinesische KI-Unternehmen MiniMax verzögert die Veröffentlichung der Parameter seines neuesten Modells aus Sicherheitsgründen. Auch DeepSeek erwägt, die Gewichte seines stärksten Modells zurückzuhalten. Grund sind Befürchtungen, die Modelle könnten Verschlüsselungsverfahren knacken.",
+      "l": "MiniMax hatte Ende November mitgeteilt, Tests mit seinem stärksten Modell hätten mehrere Verschlüsselungsverfahren geknackt, die bei der US-Standardisierungsbehörde NIST eingereicht worden waren; keines davon wurde übernommen. Ab einem gewissen Level müsse der Zugang zu solchen Fähigkeiten begrenzt werden, hieß es; derzeit haben nur ausgewählte Partner Zugriff auf Teile des Modells. DeepSeek hatte bereits am vergangenen Donnerstag gewarnt, fortgeschrittene KI-Modelle könnten für Cyber- oder biologische Angriffe missbraucht werden. Die Entscheidung markiert einen Wandel: Chinesische Unternehmen galten lange als Fürsprecher offener Modelle, während die großen US-Anbieter geschlossen sind. Zuletzt hatten Weißes Haus, NSA und CISA zur beschleunigten Umstellung der digitalen Infrastruktur auf neue Verschlüsselung aufgerufen.",
+      "src": "Lianhe Zaobao",
+      "url": "https://www.zaobao.com.sg/en/news/china/chinese-ai-firms-restrict-access-models-over-misuse-fears",
+      "t": "01:47"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "OpenEuroLLM veröffentlicht Prelude 9B, Europas erstes offenes Modell",
+      "s": "Das EU-geförderte Konsortium OpenEuroLLM hat sein erstes Sprachmodell veröffentlicht: Prelude 9B umfasst neun Milliarden Parameter und wurde mit Daten aus 35 Sprachen trainiert. Offen liegen nicht nur die Modellgewichte, sondern auch Trainingscode, Trainingsdaten und Protokolle. Die Beteiligten erhoffen sich mehr Unabhängigkeit von Anbietern außerhalb Europas.",
+      "l": "Trainiert wurde Prelude auf dem europäischen Supercomputer Leonardo in Bologna mit 1.024 Grafikprozessoren und rund zehn Billionen Tokens; die Architektur folgt dem chinesischen Qwen3-Modell. Auffällig ist die Transparenz: Zwischenstände, Trainingskonfiguration und Auswertungen stehen unter der Lizenz Apache 2.0, die kommerzielle Nutzung erlaubt. Trotz europäischer Ausrichtung bestehen 80 Prozent der Trainingsdaten aus englischen Texten, Mathematik und Code. Bei mehrsprachigen Benchmarks zählt das Konsortium Prelude zu den stärksten offenen Modellen. Vom Projekt, das auf ein Budget von 37,4 Millionen Euro kam, davon 20,6 Millionen aus dem EU-Programm Digitales Europa, sind unter anderem die Universität Tübingen, das Fraunhofer-Institut IAIS und das Forschungszentrum Jülich beteiligt. Ein Chatbot ist Prelude noch nicht; ein angepasstes Modell soll in den nächsten Wochen folgen.",
+      "src": "IT-Daily.net",
+      "url": "https://www.it-daily.net/shortnews/prelude-9b-europa-sprachmodell",
+      "t": "14:59"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "Metas KI-Agent Muse ist ab sofort auch in Deutschland verfügbar",
+      "s": "Meta hat seinen persönlichen KI-Agenten Muse in Deutschland gestartet. Er ist für Nutzer ab 18 Jahren über iOS, Android, die Website muse.ai und WhatsApp erreichbar. Muse kann Aufgaben wie Formulare ausfüllen, Erstattungen anfordern oder E-Mails entwerfen, sofern der Nutzer zustimmt.",
+      "l": "Muse läuft auf eigener Hardware von Meta und kann daher weiterarbeiten, auch wenn das Gerät des Nutzers ausgeschaltet ist. Für sensible Aktionen wie das Senden von E-Mails oder Einkäufe ist eine ausdrückliche Freigabe nötig; bezahlt wird über Link und PayPal, Meta betont, der Agent sehe keine Passwörter. Als Partner genannt werden Spotify, Ticketmaster, Trivago, Idealo, MediaMarktSaturn, Flix und Kleinanzeigen. Kleine Aufgaben sind kostenlos, intensivere Nutzung erfordert ein Abo. Bei der Einrichtung muss eine Meta-Datenschutzvereinbarung bestätigt werden, die auch Werbung einschließt; Meta sagt zu, die gesammelten Informationen nicht für Werbung zu verwenden.",
+      "src": "heise online",
+      "url": "https://www.heise.de/en/news/Meta-s-AI-agent-Muse-launches-in-Germany-11552141.html",
+      "t": "16:36"
+    }
+  ]
+}

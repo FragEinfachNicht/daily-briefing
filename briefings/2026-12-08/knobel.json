@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Drei Schalter, eine Lampe",
+      "s": "Im Keller eines Hauses gibt es drei Lichtschalter. Genau einer von ihnen schaltet die Lampe in einem Zimmer im ersten Stock. Vom Zimmer aus sieht man den Keller nicht, und das Zimmer darf nur ein einziges Mal betreten werden. Wie findest du heraus, welcher Schalter zur Lampe gehört?",
+      "sol": "Schalte den ersten Schalter ein und warte einige Minuten, dann schalte ihn wieder aus. Danach schaltest du den zweiten Schalter ein und gehst ins Zimmer. Leuchtet die Lampe, gehört sie zum zweiten Schalter. Ist sie aus, aber noch warm, gehörte sie zum ersten Schalter, der eben an war. Ist sie aus und kalt, gehört sie zum dritten Schalter. So braucht man nur einen einzigen Gang ins Zimmer."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Die Rechnung, die nicht aufgeht",
+      "s": "Drei Freunde bezahlen gemeinsam ein Hotelzimmer und geben dem Kellner 30 Dollar, je 10 Dollar pro Person. Der Hotelier stellt fest, dass das Zimmer nur 25 Dollar kostet und gibt dem Kellner 5 Dollar zurück. Der Kellner behält 2 Dollar Trinkgeld und gibt jedem Gast 1 Dollar zurück. Jeder Gast hat also 9 Dollar bezahlt, das ergibt 27 Dollar, plus 2 Dollar Trinkgeld sind 29 Dollar. Wo ist der dreißigste Dollar geblieben?",
+      "sol": "Die Rechnung wird falsch zusammengesetzt. Die 27 Dollar, die die Gäste insgesamt bezahlt haben, enthalten das Trinkgeld bereits: 25 Dollar Zimmerpreis plus 2 Dollar für den Kellner ergeben 27 Dollar. Addiert man darauf noch einmal die 2 Dollar, zählt man das Trinkgeld doppelt. Richtig zusammengesetzt heißt es: 27 Dollar, die die Gäste zahlten, plus 3 Dollar Rückgabe ergeben die ursprünglichen 30 Dollar. Es fehlt also nirgends ein Dollar."
+    }
+  ]
+}
