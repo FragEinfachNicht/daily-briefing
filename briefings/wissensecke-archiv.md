@@ -68,3 +68,7 @@
 2026-12-08 | Quallen gab es schon lange vor den Dinosauriern
 2026-12-08 | Ein Tag auf dem Merkur ist länger als ein Merkurjahr
 2026-12-08 | Die Hawaii-Inseln werden nordwestlich immer älter
+2026-12-09 | Flusspferde sind die nächsten lebenden Verwandten der Wale
+2026-12-09 | Am Äquator wiegt man weniger als am Pol
+2026-12-09 | Göbekli Tepe gilt als ältester bekannter Tempel der Welt
+2026-12-09 | Eine typische Schönwetterwolke wiegt rund 500 Tonnen

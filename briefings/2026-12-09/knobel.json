@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "sub": "Logikrätsel",
+   "h": "Der vier Liter Krug",
+   "s": "Du stehst an einem Wasserhahn und hast zwei Krüge: einen 5-Liter- und einen 3-Liter-Krug. Keines der Gefäße hat eine Messmarkierung. Es steht dir unbegrenzt Wasser zur Verfügung. Wie schaffst du es, genau 4 Liter Wasser abzumessen?",
+   "sol": "Schritt für Schritt: 1. Fülle den 5-Liter-Krug voll. 2. Gieße aus ihm den 3-Liter-Krug voll, im 5-Liter-Krug bleiben 2 Liter. 3. Leere den 3-Liter-Krug. 4. Gieße die 2 Liter aus dem 5-Liter-Krug in den 3-Liter-Krug. 5. Fülle den 5-Liter-Krug erneut voll und gieße ihn in den 3-Liter-Krug, bis dieser voll ist. Es passt aber nur noch 1 Liter hinein, denn darin sind schon 2 Liter. Im 5-Liter-Krug bleiben genau 5 minus 1 gleich 4 Liter. Die Prüfung: 2 plus 1 ergibt 3, der 3-Liter-Krug ist voll, und im großen Krug stehen 4 Liter."
+  },
+  {
+   "sub": "Mathe und Zahlen",
+   "h": "Die Uhr, die zu schnell geht",
+   "s": "Eine analoge Küchenuhr mit zwölfstündigem Zifferblatt geht fünf Minuten pro Stunde vor. Am Montag um 06:00 Uhr wurde sie korrekt gestellt. Wann zeigt sie zum ersten Mal wieder die richtige Uhrzeit an?",
+   "sol": "Die Uhr läuft pro realer Stunde 5 Minuten vor. Um wieder die korrekte Zeit anzuzeigen, muss sie genau 12 Stunden, also 720 Minuten, voraus sein, denn dann stehen die Zeiger wieder an derselben Stelle wie die einer richtigen Uhr. 720 Minuten Vorsprung entstehen bei 5 Minuten pro Stunde nach 720 geteilt durch 5 gleich 144 Stunden. 144 Stunden sind genau 6 Tage. Von Montag 06:00 Uhr an gerechnet ist das der folgende Sonntag, ebenfalls 06:00 Uhr. Rechnung: 6 Tage mal 24 Stunden gleich 144 Stunden, mal 5 Minuten gleich 720 Minuten gleich 12 Stunden. Passt."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "items": [
+  {
+   "sub": "Sicherheit und Datenschutz",
+   "h": "Microsoft schließt am Patchday 1.329 Schwachstellen",
+   "s": "Microsoft hat mit dem Dezember-Patchday 1.329 Schwachstellen in seinen Produkten geschlossen, darunter zwei, die laut Konzern aktiv ausgenutzt werden. Es ist einer der größten Patchdays des Jahres.",
+   "l": "Die aktive Ausnutzung betrifft eine Rechteausweitung in Azure API Management (CVE-2026-139934) und eine Spoofing-Schwachstelle in Exchange Server (CVE-2026-145693). Die Release Notes nennen weder Angreifer noch Opfer, nur dass Ausnutzung festgestellt wurde. Zwei weitere Lücken waren vor dem Patchday öffentlich bekannt: eine Rechteausweitung in Windows Narrator und eine in Microsoft Entra Connect, über die sich Angreifer mit hohen Rechten im lokalen Verzeichnis Zugriff auf privilegierte Cloud-Identitäten verschaffen können.\n\nWindows stellt mit 811 der 1.329 Lücken den größten Block, dahinter folgen Office mit 220 und SQL Server mit 104. Zudem schließt Microsoft eine kritische Remotecode-Ausführungslücke in .NET Framework mit dem Schweregrad 9,8 von 10. Administratoren wird empfohlen, die Updates zeitnah zu verteilen.",
+   "src": "CyberScoop",
+   "url": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/",
+   "t": "21:49"
+  },
+  {
+   "sub": "Sicherheit und Datenschutz",
+   "h": "Cyberangriffe: Munich Re und Ergo nehmen Online-Dienste vom Netz",
+   "s": "Der weltgrößte Rückversicherer Munich Re und seine Düsseldorfer Tochter Ergo haben wegen Cyberangriffen ihre Online-Dienste tagelang abgeschaltet. Die Systeme werden inzwischen schrittweise wieder hochgefahren. Es wird ermittelt.",
+   "l": "Der Dax-Konzern hatte Cyberangriffe auf mehrere Konzerngesellschaften in der vergangenen Woche festgestellt und vorsorglich alle über das Internet erreichbaren Systeme weltweit vom Netz genommen. Seit Montag laufen die Dienste nach Angaben des Unternehmens kontrolliert wieder an, priorisiert nach ihrer Bedeutung für das Geschäft. Bis alles wieder laufe, könne es einige Zeit dauern.\n\nDas Geschäft laufe grundsätzlich weiter, sagte ein Ergo-Sprecher: Telefon und E-Mail funktionierten, kundenrelevante Prozesse wie Schadenmeldungen seien erreichbar. Auf der Ergo-Website ist ein Hinweis auf Wartungsarbeiten zu sehen. Ob Daten abgeflossen sind, wird noch untersucht; die bayerische Cybercrime-Staatsanwaltschaft und das Landeskriminalamt ermitteln. Munich Re ist zugleich einer der größten Anbieter von Cyberversicherungen und beschäftigt rund 44.000 Menschen in mehr als 50 Ländern.",
+   "src": "Süddeutsche Zeitung",
+   "url": "https://www.sueddeutsche.de/bayern/ermittlungen-laufen-munich-re-und-ergo-sind-ziel-von-hackerangriffen-geworden-dpa.urn-newsml-dpa-com-20090101-261208-930-113945",
+   "t": "11:52"
+  },
+  {
+   "sub": "Hardware und Chips",
+   "h": "Bericht: TSMC und Samsung stoppen Chip-Projekte für chinesische Autokunden",
+   "s": "TSMC und Samsung haben nach Informationen des chinesischen Mediums LatePost Projekte für Automobilchips chinesischer Kunden auf fortgeschrittenen Fertigungsprozessen gestoppt. Hintergrund sind verschärfte US-Exportkontrollen.",
+   "l": "Betroffen sind laut dem Bericht sowohl Neuentwicklungen als auch Chips, die bereits im Tape-out, in der Verpackung oder im Test waren. Bisher konnten assistierte Fahr- und Infotainment-Chips chinesischer Anbieter auch in modernen 4- und 5-Nanometer-Verfahren gefertigt werden, sofern bestimmte Bedingungen erfüllt waren und Foundries oder Testunternehmen die Prüfung übernahmen. Das US-Handelsministerium hatte die Regeln am 19. November verschärft: Betroffene chinesische Kunden müssen nun Anträge stellen und Compliance-Prüfungen abwarten.\n\nEinige chinesische Automobilhersteller prüfen inzwischen, ob sie auf Chips von Nvidia, Qualcomm oder zugelassene heimische Anbieter umsteigen können. Besonders das assistierte Fahren gilt als erster Bereich, der Engpässe spüren könnte. Der Bericht beruht auf Angaben aus der Lieferkette; ein offizieller Bestätigung von TSMC oder Samsung gibt es nicht.",
+   "src": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/08/tsmc-samsung-halt-some-chinese-automotive-chip-projects-report/",
+   "t": "05:31",
+   "unc": true
+  },
+  {
+   "sub": "Netzwerke und Internet",
+   "h": "US-Außenministerium schaltet Zahlungssystem für Diplomaten ab",
+   "s": "Das US-Außenministerium hat nach einem Cyberangriff sein weltweites Zahlungssystem für Diplomaten abgeschaltet. Über das System SHIFTS werden unter anderem Mieten, Gehälter und Schulgebühren von Mitarbeitern in US-Botschaften bezahlt.",
+   "l": "Der Sicherheitsvorfall ereignete sich laut Berichten des Senders NBC bereits vor rund zwei Wochen; das Secure HTTP Internet File Transfer System, kurz SHIFTS, wurde daraufhin vom Netz genommen. Es ist nach wie vor offline, das Ministerium greift auf Ausweichwege zurück, um etwa Mieten, Schulgebühren und Gehälter zu begleichen. Das System gilt für Angreifer als besonders wertvoll, weil es Daten über Personen und Organisationen enthält, die öffentlich nicht mit dem Außenministerium in Verbindung gebracht werden.\n\nDer Vorfall reiht sich in eine Serie von Angriffen auf US-Behörden, darunter Finanz-, Verteidigungs- und Verkehrsministerium. Nach Angaben der New York Times stecken hinter mehreren jüngeren Eindringlingen Hacker aus China, die neue KI-Werkzeuge nutzten. Eine offizielle Bestätigung der Verantwortung gibt es nicht.",
+   "src": "Business Standard",
+   "url": "https://www.business-standard.com/world-news/us-state-department-shifts-payment-system-shut-down-cyber-breach-hack-126120800430_1.html",
+   "t": "08:03",
+   "unc": true
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "items": [
+  {
+   "sub": "Regulierung und Politik",
+   "h": "Microsoft fordert verbindliche KI-Sicherheitsgesetze bis Mitte 2027",
+   "s": "Microsoft-Präsident Brad Smith hat den US-Kongress aufgefordert, in der ersten Jahreshälfte 2027 ein umfassendes KI-Sicherheitsgesetz zu verabschieden. In einem Positionspapier schlägt das Unternehmen unter anderem gesetzliche Grenzen für die gefährlichsten KI-Fähigkeiten vor.",
+   "l": "In dem am Dienstag veröffentlichten Papier schreibt Microsoft, KI müsse unter menschlicher Kontrolle bleiben. In diesem Jahr hätten KI-Systeme Anweisungen missachtet und KI-gestützte Cyberangriffe Dienste lahmgelegt. Das Rennen um die KI laufe ohne Regeln und ohne Zielmarke. Das Papier nennt fünf Schritte, darunter gesetzliche Grenzen für die Entwicklung und Nutzung der gefährlichsten KI-Fähigkeiten und staatliche Sicherheitsprüfungen für fortschrittliche Frontier-Modelle.\n\nZudem verlangt Microsoft, dass Cloud-Anbieter ihre Kunden identifizieren, bevor diese KI-Modelle nutzen, um Missbrauch zu erschweren. Smith rief zur internationalen Kooperation auf und unterstützte die Schritte der US-Regierung. Der Vorschlag kommt, während in Washington über die Haushaltslage gestritten wird; ein Gesetzentwurf existiert bislang nicht.",
+   "src": "Microsoft Blog",
+   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "t": "09:38"
+  },
+  {
+   "sub": "Neue Modelle und Releases",
+   "h": "Google veröffentlicht Bildmodell Nano Banana 3",
+   "s": "Google hat mit Nano Banana 3 ein neues Bildmodell veröffentlicht, das Bildbearbeitung zu einem mehrstufigen Arbeitsablauf macht. Objekte lassen sich isolieren, Ebenen trennen und gezielt verändern, während der Rest des Bildes unverändert bleibt.",
+   "l": "Das Modell erkennt einzelne Objekte in einem Bild. Nutzer können ein Objekt antippen, darüber malen oder es per Textanweisung auswählen und ändern. Flache Bilder lassen sich in Hintergrund-, Objekt- und Textebenen aufteilen, wobei der verdeckte Hintergrund automatisch ergänzt wird. Neu sind auch Umfärbungen mit exakten Hex-Codes, Textgestaltung nach Schriftart sowie transparente Hintergründe für Sticker und Icons.\n\nÜber die API und das Tool Flow kann Nano Banana 3 geschichtete SVG-Dateien mit live editierbarem Text ausgeben, inklusive Szeneneffekten wie Schatten und Spiegelungen, die auf Veränderungen reagieren. Google verspricht zudem stabilere mehrstufige Bearbeitungen und schärferen Text. Ausgegeben werden nativ 1K- und 2K-Bilder, hochskaliert bis 8K. Das Modell rollt in der Gemini-App, der Suche, Flow und der Gemini-API aus und kostet dort ab rund 0,034 US-Dollar je Bild.",
+   "src": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/google-launches-nano-banana-3-with-layers-and-object-editing/",
+   "t": "21:59"
+  },
+  {
+   "sub": "Neue Modelle und Releases",
+   "h": "Meta bringt Muse Ember 1.1 und senkt die Token-Preise um 30 Prozent",
+   "s": "Meta hat mit Muse Ember 1.1 eine aktualisierte Version seines kleinen, effizienten KI-Modells veröffentlicht. Die Token-Preise sinken um 30 Prozent, in der ersten Woche ist die Nutzung über die Meta-API kostenlos.",
+   "l": "Das multimodale Modell ist für hohe Auslastung bei Agenten-Aufgaben gedacht: Codier-Teilaufgaben, Werkzeugaufrufe und das Auswerten von Dokumenten. Meta meldet gegenüber der Vorgängerversion bessere Werte bei mehrstufigen Werkzeug-Workflows, reicheren visuellen und 3D-Code-Ausgaben und schnellerer Verarbeitung langer Eingaben. Nach Meta-Angaben halbieren sich die geschätzten Kosten pro Aufgabe etwa.\n\nNach der kostenlosen Aktionswoche bis zum 15. Dezember kosten eine Million Input-Token 0,07 US-Dollar und eine Million Output-Token 0,35 US-Dollar, ein Drittel weniger als zuvor. Gecachte Eingaben werden um die Hälfte auf 0,002 US-Dollar verbilligt, den früheren Aufpreis für Prompts über 200.000 Token streicht Meta. In Metas Kosten-Nutzen-Vergleich liegt das Modell vor GPT-6 Luna von OpenAI und Claude Haiku 5.5 von Anthropic.",
+   "src": "VentureBeat",
+   "url": "https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half",
+   "t": "19:51"
+  },
+  {
+   "sub": "Forschung",
+   "h": "KI-Agenten finden 225 unbekannte Windows-Sicherheitslücken",
+   "s": "Microsoft-Forscher haben ein Team aus KI-Agenten in die Build-Pipeline von Windows integriert. Das System namens Hyenas fand 225 bislang unbekannte Windows-Sicherheitslücken, die inzwischen alle geschlossen sind.",
+   "l": "Hyenas entstand mit Forschern der Arizona State University und der University of California San Diego. Insgesamt führte das System zu 266 CVE-Einträgen, auch im Linux-Kernel und in Open-Source-Projekten. 196 der Lücken, rund 74 Prozent, gelten als kritisch oder hoch eingestuft. Zu den Funden zählt eine Use-after-free-Schwachstelle im Windows-Kernnetzwerktreiber, die unerlaubten Remotecode von außen ermöglichen könnte, sowie eine Doppelfreigabe in der IKEv2-Verarbeitung.\n\nIm System übernehmen verschiedene Agenten unterschiedliche Rollen: Einer kartiert den Code und schreibt ein Bedrohungsmodell, ein allgemeiner Prüfer und ein auf Varianten bekannter Fehler spezialisierter Agent arbeiten jede Funktion durch, dazu kommen bis zu fünf Spezialisten aus einer Bibliothek von 151. Da alle Lücken gepatcht sind, bleibt das Risiko vor allem bei Geräten ohne aktuelle Updates.",
+   "src": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/",
+   "t": "08:30"
+  }
+ ]
+}
