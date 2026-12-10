@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "Google rollt Gemini-Agent für Unternehmen weltweit aus",
+      "s": "Google macht seinen Gemini-Agent ab sofort weltweit für Unternehmen verfügbar. Das kündigte Konzernchef Sundar Pichai am Mittwoch an. Der Agent arbeitet direkt in Gmail, Docs, Sheets, Chat und Calendar und kann mehrstufige Aufgaben selbstständig erledigen. Mitgeliefert werden auch vorbereitete Agenten ohne Programmieraufwand.",
+      "l": "Der Gemini-Agent war bislang nur ausgewählten Firmenkunden verfügbar und läuft jetzt für Unternehmen weltweit, im Web und auf mobilen Geräten. Google liefert sogenannte Minis mit: vorgefertigte Kollegen-Agenten, die sich ohne Code zusammenklicken lassen. Administratoren können daneben Fremdmodelle einbinden, darunter Claude Opus 5.5 und Claude Sonnet 5.5 von Anthropic; OpenAI-Modelle sollen kommende Woche in einer Vorschau folgen.\n\nDamit tritt Google direkt gegen Agenten-Angebote von OpenAI und Meta an, die ihre Assistenten ebenfalls in Office-Workflows verankern. Eine Version für Verbraucher stellte Pichai in Aussicht. Die Einbindung von Modellen der Konkurrenz gilt als ungewöhnlicher Schritt, weil Google damit auch Geschäfte seiner Rivalen innerhalb des eigenen Workspace erlaubt.",
+      "src": "Google",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "t": "17:54"
+    },
+    {
+      "sub": "Regulierung und Politik",
+      "h": "Britische Kartellbehörde untersucht Metas Umgang mit KI-Agenten",
+      "s": "Die britische Wettbewerbsbehörde CMA hat am Mittwoch eine Untersuchung gegen Meta eröffnet. Geprüft wird, ob Meta gegen britisches Kartellrecht verstößt, indem es KI-Agenten anderer Anbieter den Zugang zu WhatsApp verweigert oder erschwert. Die Behörde beabsichtigt zudem vorläufige Maßnahmen, um den Zugang während des Verfahrens zu sichern.",
+      "l": "Meta hatte seinen eigenen Agenten Muse am 23. November in Großbritannien gestartet und Nutzern von WhatsApp dafür einen prominenten, direkten Zugang eingeräumt. Rivalen wie Anthropic oder OpenAI können ihre Agenten dort dagegen nicht anbieten. Nach Ansicht der CMA schränkt das die Auswahl für Millionen Nutzer ein und untergräbt die Entstehung eines wettbewerbsfähigen Markts für KI-Agenten.\n\nDer Behörde zufolge könnte eine Wahl zwischen verschiedenen Agenten in WhatsApp auch kleinen Entwicklern eine Chance geben, mit Metas Angeboten zu konkurrieren. Eine Rechtsverletzung nimmt die CMA ausdrücklich nicht an, das Verfahren ist offen. Die Behörde hat Meta mitgeteilt, dass sie beabsichtigt, vorläufige Maßnahmen zu verhängen, solange die Untersuchung läuft.\n\nMeta kann zu den Vorwürfen Stellung nehmen; ein Termin für eine Entscheidung nannte die Behörde nicht.",
+      "src": "CMA",
+      "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+      "t": "17:53"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "OpenAI stattet ChatGPT mit Warnungen bei Gewalt-Fixierung aus",
+      "s": "OpenAI hat am Mittwoch neue Schutzmechanismen für ChatGPT vorgestellt. Zeigen Gespräche eine anhaltende Fixierung auf Gewalt, erscheinen künftig Warnungen im Chat, Gespräche können beendet und Konten für 24 Stunden pausiert werden. Entwickelt wurden die Maßnahmen gemeinsam mit dem Sicherheitsunternehmen Moonshot.",
+      "l": "Die Eingriffe greifen zwischen der bloßen Ablehnung eines Antrags und einer dauerhaften Sperrung des Kontos. OpenAI betont, dass das bloße Reden über Gewalt allein nicht ausreicht, um ein Gespräch zu beenden. Nach eigenen Schätzungen wären rund 60 Prozent der markierten Konten schon vor einer Prüfung durch Sicherheitsexperten gewarnt oder pausiert worden.\n\nDas Unternehmen räumt zugleich ein, dass die Technik nicht zuverlässig vorhersagen kann, wer tatsächlich Gewalt verüben wird, und dass sich das reale Risiko durch die Maßnahmen nicht messbar nachweisen lässt. OpenAI geriet zuletzt in die Kritik, weil laut Gerichtsakten ein junger Kanadier die Planung seines Angriffs auf eine Schule mit ChatGPT unterstützt hatte. Das Unternehmen hatte sich dafür bei den Angehörigen entschuldigt.\n\nDie neuen Maßnahmen werden schrittweise ausgerollt.",
+      "src": "OpenAI",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "t": "20:00"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "Alibaba bündelt Unternehmenssoftware in neuer KI-Sparte",
+      "s": "Der chinesische Internetkonzern Alibaba fasst seine Unternehmensgeschäfte in einer neuen Enterprise-AI-Division zusammen. Dazu gehören die Büroplattform DingTalk, Qwen Office, das Programmierwerkzeug Qoder und die Datenplattform Lingyang. Das berichtete das Wirtschaftsportal Caixin am Mittwoch.",
+      "l": "Die neue Sparte entsteht innerhalb der Geschäftseinheit Alibaba Token Hub (ATH), die direkt vom Alibaba-Chef Eddie Wu geführt wird. Leiter der Division wird nach Caixin-Informationen der Manager Chen Yusen. Die Zusammenführung gilt als Reaktion auf einen Wettlauf um die Arbeitsplätze von morgen: ByteDance bündelt seine Agenten-Produkte unter der Marke Doubao Work und integriert die Kollaborationsplattform Feishu, Tencent zieht mit einem integrierten Arbeitsplatz nach.\n\nAlibaba will mit der gebündelten Software Firmen darauf vorbereiten, KI-Agenten in den Arbeitsalltag zu integrieren. Beobachter weisen darauf hin, dass der Erfolg des Umbaus davon abhängt, ob Alibaba die Investitionen in Rechenleistung in dauerhafte Umsätze mit Firmenkunden umwandeln kann.",
+      "src": "Caixin Global",
+      "url": "https://www.caixinglobal.com/2026-12-09/alibaba-forms-enterprise-ai-division-to-unify-workplace-products-102513658.html",
+      "t": "10:20"
+    }
+  ]
+}

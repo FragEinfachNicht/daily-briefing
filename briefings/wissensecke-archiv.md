@@ -72,3 +72,7 @@
 2026-12-09 | Am Äquator wiegt man weniger als am Pol
 2026-12-09 | Göbekli Tepe gilt als ältester bekannter Tempel der Welt
 2026-12-09 | Eine typische Schönwetterwolke wiegt rund 500 Tonnen
+2026-12-10 | Milchstraße und Andromeda nähern sich mit rund 110 Kilometern pro Sekunde
+2026-12-10 | Der Magen produziert täglich rund 1,5 Liter Magensäure
+2026-12-10 | Papier wurde um 105 nach Christus in China erfunden
+2026-12-10 | Bluetooth ist nach dem dänischen König Harald Blauzahn benannt

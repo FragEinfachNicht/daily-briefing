@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Zwei Seile und 45 Minuten",
+      "s": "Du hast zwei Seile und ein Streichholz. Jedes Seil brennt nach dem Anzünden in genau 60 Minuten vollständig ab, brennt aber ungleichmäßig: Zwischen zwei Punkten kann es sehr schnell oder sehr langsam verbrennen. Wie misst du damit genau 45 Minuten?",
+      "sol": "Zünde gleichzeitig beide Enden von Seil A und ein Ende von Seil B an. Seil A ist nach genau 30 Minuten abgebrannt, egal wie ungleichmäßig es brennt, weil es von zwei Seiten gleichzeitig abbrennt. In diesem Moment zündest du auch das zweite Ende von Seil B an. Von Seil B sind dann noch 30 Minuten Brenndauer übrig; da es nun von beiden Seiten abbrennt, sind diese 30 Minuten nach genau 15 weiteren Minuten aufgebraucht. Insgesamt sind 30 plus 15 gleich 45 Minuten vergangen."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Gauß und die Zahlen von 1 bis 100",
+      "s": "Addiere alle Zahlen von 1 bis 100. Welches Ergebnis erhältst du, ohne eine Taschenrechnersumme von Hand zu addieren? Wie lautet der schnellste Rechenweg?",
+      "sol": "Man fasst die Zahlen zu 50 Paaren zusammen: 1 plus 100, 2 plus 99, 3 plus 98 und so weiter bis 50 plus 51. Jedes Paar ergibt die Summe 101. Es gibt 50 solcher Paare, also gilt 50 mal 101 gleich 5050. Die Summe aller Zahlen von 1 bis 100 beträgt damit 5050."
+    }
+  ]
+}

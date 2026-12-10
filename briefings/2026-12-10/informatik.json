@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "EU-Gericht stützt Verbot personalisierter Werbung ohne Einwilligung",
+      "s": "Das Gericht der Europäischen Union hat am Mittwoch in der Rechtssache T-8/24 die Klage von Meta abgewiesen. Damit ist bestätigt: Der Europäische Datenschutzausschuss durfte der irischen Aufsichtsbehörde verbieten, Metas Datenverarbeitung für verhaltensorientierte Werbung ohne Einwilligung im gesamten Europäischen Wirtschaftsraum zuzulassen. Meta kann noch in Berufung gehen.",
+      "l": "Ausgangspunkt war Metas Praxis, personenbezogene Daten für maßgeschneiderte Werbung zu verwenden. Ende 2022 hatte der Datenschutzausschuss EDSA die Rechtfertigung mit Vertragserfüllung für unzulässig erklärt. Ab April 2023 stützte Meta die Verarbeitung stattdessen auf sogenannte berechtigte Interessen. Im Oktober 2023 forderte der EDSA die irische Data Protection Commission im Dringlichkeitsverfahren auf, dies im gesamten EWR zu untersagen.\n\nDas Luxemburger Gericht stellte klar, dass der EDSA die irische Behörde dazu anweisen durfte. Personalisierte Werbung sei für den Betrieb von Facebook und Instagram nicht unbedingt notwendig, hieß es. Der Streit war auf Betreiben norwegischer Datenschützer entstanden, die dem Konzern bereits seit Jahren täglich Bußgelder aufgelegt hatten.\n\nMeta hatte inzwischen reagiert: Es gibt eine werbefreie, kostenpflichtige Variante sowie die Möglichkeit, weniger Daten preiszugeben und dafür weniger personalisierte Werbung zu sehen. Gegen das Urteil kann der Konzern den EuGH anrufen.",
+      "src": "n-tv",
+      "url": "https://www.n-tv.de/ticker/EU-Gericht-stoppt-personalisierte-Werbung-bei-Meta-id31626619.html",
+      "t": "10:49"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "Chrome und Firefox schließen insgesamt 387 Sicherheitslücken",
+      "s": "Google und Mozilla haben am Dienstag umfangreiche Sicherheitsupdates veröffentlicht. Chrome 159 bringt 273 Fehlerbehebungen, darunter sechs kritische, Firefox 162 behebt 114 Schwachstellen. Keine der Lücken ist nach Angaben der Hersteller derzeit aktiv ausgenutzt worden.",
+      "l": "Chrome 159.0.8154.58/.59 wird für Windows und macOS ausgerollt, für Linux erscheint die Version 159.0.8154.58. Die Mehrzahl der behobenen Fehler sind Use-after-free- und Autorisierungsprobleme. Google zahlte nach eigenen Angaben rund 86.000 US-Dollar Bug-Bounty für 29 Meldungen externer Forschender; fast 20 der Lücken meldeten Forschende von Anthropic und OpenAI.\n\nFirefox 162 beseitigt 114 Schwachstellen, darunter 61 mit hoher und 33 mit mittlerer Einstufung. OpenAIs Sicherheitsteams werden für 26 der Firefox-Meldungen genannt. Mozilla veröffentlichte zugleich Thunderbird 162 mit 121 Fehlerbehebungen; viele davon fließen auch in die Versionen Firefox ESR 153.9 und ESR 115.47 ein.\n\nNutzer sollten die Browser zeitnah aktualisieren, da die Details der Lücken von den Herstellern bewusst zurückgehalten werden.",
+      "src": "SecurityWeek",
+      "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+      "t": "07:30"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Linux Foundation gründet Stiftung für Raumschiff-Software",
+      "s": "Die Linux Foundation hat die Space Grade Linux Foundation gegründet. Die Stiftung betreut Space Grade Linux, eine offene Referenzdistribution für Softwaresysteme in der Raumfahrt. Ankündigt wurde der Schritt beim Open Source Summit Japan in Tokio.",
+      "l": "Space Grade Linux ist eine auf Yocto basierende Referenzdistribution, die eigens für Raumfahrtsysteme entwickelt wurde. Das Projekt entstand aus einem Workshop am NASA Goddard Space Flight Center und lief seit 2024 als Sondergruppe innerhalb des ELISA-Projekts der Linux Foundation. Ziel ist es, Insellösungen verschiedener Missionen zu vermeiden und gemeinsame Tests sowie Updates zu ermöglichen.\n\nZu den Gründungsmitgliedern zählen unter anderem die Europäische Weltraumorganisation ESA, NEC, SES, Open Robotics und Wind River sowie das Barcelona Supercomputing Center. Den Vorsitz des technischen Lenkungsgremiums übernimmt Michael Monaghan von der NASA Goddard.\n\nMit der Stiftung erhält das Projekt eine neutrale organisatorische Heimat, die das Fragmentieren von Raumfahrtsoftware reduzieren und gemeinsame Zulassungsprozesse erleichtern soll.",
+      "src": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/linux-foundation-launches-space-grade-linux-foundation-to-advance-open-source-software-for-space-systems-302961166.html",
+      "t": "06:01"
+    },
+    {
+      "sub": "Hardware und Chips",
+      "h": "US-Kongress plant schärfere Chip-Exportkontrollen gegen China",
+      "s": "In den Entwürfen des jährlichen Verteidigungsgesetzes der USA haben Verhandler aus Repräsentantenhaus und Senat Bestimmungen aus drei Gesetzesvorlagen aufgenommen, die den Verkauf von US-Chips nach China verschärfen sollen. Auslöser sind die Enthüllungen rund um den Chipkonzern Nvidia und dessen Chef Jensen Huang. Über die Entwürfe wird in den nächsten Tagen abgestimmt.",
+      "l": "Es geht um das Gesetz zur Verteidigungspolitik 2027 (NDAA), dessen Texte in beiden Kammern noch verhandelt werden. Die aufgenommenen Bestimmungen stammen aus drei Maßnahmen, die Exportbeschränkungen für KI-Chips und Chipherstellungswerkzeuge nach China verschärfen würden. Nach den Enthüllungen rund um Nvidia und Huang hatten Abgeordnete beider Parteien eine härtere Linie gefordert.\n\nDie Verabschiedung wäre ein Kurswechsel: Bisher hatte die US-Regierung Exportkontrollen vor allem über Verwaltungsanordnungen gestaltet, nun würde der Kongress Regeln festschreiben. Zugleich bleibt das Gesetz in anderen Teilen umstritten, die Abstimmungen stehen in beiden Kammern noch aus.",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html",
+      "t": "13:51"
+    }
+  ]
+}
