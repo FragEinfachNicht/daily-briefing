@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "sub": "Märkte und Konjunktur",
+      "h": "US-Verbraucherpreise im November gesunken",
+      "s": "In den USA sind die Verbraucherpreise im November im Monatsvergleich um 0,1 Prozent gesunken, saisonbereinigt. Im Jahresvergleich stiegen sie um 3,7 Prozent. Die Kernrate ohne Energie und Nahrungsmittel legte um 0,2 Prozent im Monat und 2,9 Prozent im Jahr zu. Auffällig war der Rückgang der Energiepreise um 4,6 Prozent im Monat, Benzin verbilligte sich um 8,6 Prozent.",
+      "l": "Das Statistikamt BLS veröffentlichte die Zahlen am Donnerstag, 10. Dezember. Der Monatsvergleich zeigt erstmals seit Monaten ein Minus, das vor allem auf die stark gefallenen Energiepreise zurückgeht.\n\nFür die Geldpolitik ist die Kernrate wichtiger als der Gesamtwert: Sie wächst mit 2,9 Prozent im Jahr weiter merklich schneller als das Ziel der Notenbank. Erst am Mittwoch hatte die Fed ihre Zinsen erhöht. Die neuen Daten dürften die Debatte darüber verschärfen, ob die Inflation nachhaltig fällt oder nur eine energiebedingte Atempause macht.",
+      "src": "Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "t": "14:30"
+    },
+    {
+      "sub": "Aktien allgemein",
+      "h": "Dax gibt nach Fed-Zinserhöung deutlich nach",
+      "s": "Der Dax ist am Donnerstag, 10. Dezember, um 1,43 Prozent auf 25.605,05 Punkte gefallen. Der EuroStoxx 50 verlor 1,3 Prozent auf 6128 Punkte. Belastet waren vor allem SAP mit minus 3,4 Prozent und die Autowerte: VW verlor 2,0 Prozent, BMW und Mercedes je 1,9 Prozent. Rheinmetall legte mit plus 3,1 Prozent als einer der wenigen Werte zu.",
+      "l": "An den deutschen Börsen standen mehrere Belastungen gleichzeitig im Raum. Die Zinserhöung der US-Notenbank vom Mittwoch trieb die Zinssorgen, dazu kamen Sorgen um die Bewertung der KI-Konzerne und der Verfalltag an den Terminbörsen, der die Schwankungen verstärkte.\n\nDer Softwarekonzern SAP war mit minus 3,4 Prozent der größte Bremsklotz im Dax. Bei den Autowerten standen VW mit minus 2,0 Prozent sowie BMW und Mercedes mit je minus 1,9 Prozent tiefrot im Kassierer. Rheinmetall zog mit plus 3,1 Prozent gegen den Trend an.",
+      "src": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/der_boersen_tag/Der-Boersen-Tag-Donnerstag-10-Dezember-2026-id31629905.html",
+      "t": "17:37"
+    },
+    {
+      "sub": "Märkte und Konjunktur",
+      "h": "Staatsanwaltschaft fordert 13 Jahre Haft für Wirecard-Chef Braun",
+      "s": "Im Wirecard-Prozess hat die Staatsanwaltschaft für den früheren Vorstandschef Markus Braun 13 Jahre Haft gefordert. Für den früheren Chefbuchhalter des Konzerns beantragte die Anklagebehörde neuneinhalb Jahre. Die Plädoyers fielen am 300. Verhandlungstag, das Urteil wird für den 14. Januar erwartet.",
+      "l": "Die Staatsanwaltschaft begründete die hohen Strafanträge mit hoher krimineller Energie der Angeklagten. Der Ex-Chefbuchhalter der Gruppe soll neuneinhalb Jahre Gefängnis verbüßen.\n\nDer Prozess um den Zusammenbruch des Zahlungsdienstleisters läuft seit Jahren, der 300. Verhandlungstag markiert eine besondere Marke. Nach den Plädoyers folgt die Verteidigung, ehe das Gericht am 14. Januar das Urteil sprechen will. Bis dahin bleibt Braun in Haft.",
+      "src": "Legal Tribune Online",
+      "url": "https://www.lto.de/recht/kanzleien-unternehmen/k/plaedoyer-und-strafantraege-wirecard-prozess-staatsanwaltschaft-fordert-13-jahre-haft-markus-braun",
+      "t": "15:50"
+    },
+    {
+      "sub": "Die 5 weltweit größten Aktien",
+      "h": "Die fünf wertvollsten Aktien der Welt: Apple klar vorn",
+      "s": "Die fünf Unternehmen mit dem höchsten Börsenwert, Stand US-Handelsschluss am Donnerstag, 10. Dezember:\n\nPlatz 1: Apple, rund 4,961 Billionen US-Dollar, plus 3,08 Prozent.\n\nPlatz 2: Alphabet, rund 3,298 Billionen US-Dollar, plus 3,68 Prozent.\n\nPlatz 3: Microsoft, rund 3,279 Billionen US-Dollar, plus 3,56 Prozent.\n\nPlatz 4: Nvidia, rund 3,032 Billionen US-Dollar, plus 5,46 Prozent.\n\nPlatz 5: Amazon, rund 2,702 Billionen US-Dollar, plus 2,97 Prozent.\n\nDie Reihenfolge änderte sich gegenüber dem Vortag nicht. Alphabet liegt mit gut 19 Milliarden US-Dollar nur knapp vor Microsoft.",
+      "l": "Alle fünf Konzerne gewannen am Donnerstag deutlich dazu, den größten Zuwachs verzeichnete Nvidia mit 5,46 Prozent. Die Werte profitierten von der Zuversicht der Anleger in die KI-Branche, die an den US-Märkten den Ton angibt.\n\nDer Abstand zwischen den Plätzen 2 und 3 ist mit rund 19 Milliarden US-Dollar so klein, dass dort weiter mit Wechseln zu rechnen ist. Die Zahlen beruhen auf dem US-Handelsschluss vom Donnerstag, 10. Dezember.",
+      "src": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com",
+      "t": "22:00"
+    },
+    {
+      "sub": "Anthropic",
+      "h": "Time kürt Anthropic-Chef Dario Amodei zur Person des Jahres",
+      "s": "Das US-Magazin Time hat Dario Amodei, den Gründer und Chef des KI-Unternehmens Anthropic, zur Person des Jahres 2026 gewählt. Zur Begründung nannte die Redaktion ihn den Autor dieses schwindelerregenden Moments. Es ist das zweite Jahr in Folge, dass die Auszeichnung an eine führende Figur der KI-Branche geht.",
+      "l": "Time begründet die Wahl mit der prägenden Rolle, die Amodei und sein Unternehmen in der KI-Entwicklung des Jahres spielen. Das Magazin würdigt damit zugleich die Geschwindigkeit, mit der die Branche Modelle und Produkte vorantreibt.\n\nAnthropic selbst erlebte 2026 einen tiefen Einschnitt: Am 19. November ging das Unternehmen an die Nasdaq, der Ausgabepreis lag bei 111,50 US-Dollar. Seither steht der Konzern im Zentrum der Debatte über Chancen und Risiken der künstlichen Intelligenz, zuletzt auch mit eigenen Warnungen zu den Risiken seiner Modelle.",
+      "src": "Time",
+      "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+      "t": "13:38"
+    },
+    {
+      "sub": "Goldkurs",
+      "h": "Goldpreis rutscht in der Nacht unter 3.670 US-Dollar je Feinunze",
+      "s": "Der Goldpreis ist in der Nacht zum Freitag gefallen. Spotgold notierte in der Nacht zum Freitag, 11. Dezember, bei rund 3.670 bis 3.673 US-Dollar je Feinunze, rund 0,4 Prozent unter dem Stand vom Vorabend. Als Gründe galten die Zinserhöung der US-Notenbank Fed um 0,25 Prozentpunkte am Mittwoch und ein dadurch gestützter Dollar.",
+      "l": "Am Donnerstagmorgen hatte Gold noch bei rund 3.780 US-Dollar je Feinunze notiert und rund 1,4 Prozent verloren. In der Nacht setzte sich die Abwärme fort, zeitweise fiel der Preis unter die Marke von 3.670 US-Dollar.\n\nHöhere Zinsen machen zinslose Anlagen wie Gold für Anleger unattraktiver, zugleich verteuert ein starker Dollar Gold für Käufer außerhalb der USA. Beides drückte den Preis zum Ende der Woche.",
+      "src": "ChainCatcher",
+      "url": "https://www.chaincatcher.com/en/article/2312110",
+      "t": "01:49"
+    },
+    {
+      "sub": "Bitcoin",
+      "h": "Bitcoin fällt auf rund 47.100 US-Dollar, Stimmung am Tiefpunkt",
+      "s": "Der Bitcoin-Kurs lag am frühen Freitagmorgen, 11. Dezember, bei rund 47.101 US-Dollar und damit deutlich unter dem Niveau der Vortage. Der Fear-and-Greed-Index der Branche stand mit 5 Punkten am Boden der Skala und zeigt extreme Angst an. Analysten verweisen auf einen bärischen Trend unter allen drei täglichen gleitenden Durchschnitten.",
+      "l": "Der Kurs notiert damit unter allen drei täglichen gleitenden Durchschnitten, was technisch als bärisches Signal gilt. Ein kurzfristiger Gegentrend der Käufer hatte am Donnerstag ansatzweise eingesetzt, hielt aber nicht.\n\nDer Fear-and-Greed-Index bei 5 von 100 Punkten zeigt extreme Angst an. Solche Extremwerte gelten in der Branche ambivalent: Sie begleiten oft fallende Kurse, historisch aber auch den Beginn von Gegenbewegungen. Belastend ist die marktgemeinsame Stimmung nach den Kursverlusten der vergangenen Wochen.",
+      "src": "Cryptonomist",
+      "url": "https://en.cryptonomist.ch/2026/12/11/bitcoin-price-rebound-faces-bearish-trend-extreme-december-11-2026/",
+      "t": "01:50"
+    }
+  ]
+}

@@ -76,3 +76,7 @@
 2026-12-10 | Der Magen produziert täglich rund 1,5 Liter Magensäure
 2026-12-10 | Papier wurde um 105 nach Christus in China erfunden
 2026-12-10 | Bluetooth ist nach dem dänischen König Harald Blauzahn benannt
+2026-12-11 | Krokodile können ihre Zunge nicht herausstrecken
+2026-12-11 | Kolibris sind die einzigen Vögel, die rückwärts fliegen können
+2026-12-11 | Olympische Goldmedaillen bestehen überwiegend aus Silber
+2026-12-11 | Der Olympus Mons ist mit rund 22 Kilometern der höchste Vulkan des Sonnensystems

@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "sub": "Forschung",
+      "h": "Anthropic stuft KI-Risiken höher ein als im August",
+      "s": "Anthropic hat am Donnerstag, 10. Dezember, zwei Updates zu seinem Risikobericht vom August veröffentlicht. Danach stuft das Unternehmen das Misalignment-Risiko von sehr niedrig auf niedrig und das Risiko automatisierter KI-Forschung von niedrig auf unklar ein. Außerdem warnt das Unternehmen, dass kein Frontier-Entwickler die besten Angreifer am Diebstahl von Modellgewichten hindern kann. Das nächste große Pretraining wurde auf Januar verschoben.",
+      "l": "In den Updates heißt es, das aktuelle Modell sei deutlich fähiger als zum Zeitpunkt des Augustberichts. Weil sich damit auch das Gefahrenpotenzial verschiebe, habe Anthropic die Einstufungen angepasst: Das Risiko, dass Modelle Ziele verfolgen, die den Absichten ihrer Entwickler zuwiderlaufen, gilt nicht mehr als sehr niedrig, sondern als niedrig.\n\nBeim Thema automatisierte KI-Forschung ging die Einstufung von niedrig auf unklar zurück. Beim Schutz der Modellgewichte vor Diebstahl räumt das Unternehmen ein, dass selbst die besten Verteidigungen den besten Angreifern nicht standhalten. Als Konsequenz verzögert Anthropic sein nächstes großes Pretraining auf Januar.",
+      "src": "The Independent",
+      "url": "https://www.the-independent.com/tech/anthropic-ai-catastrophic-risk-dario-amodei-b3100834.html",
+      "t": "05:39"
+    },
+    {
+      "sub": "Forschung",
+      "h": "OpenAI: GPT-6.2 Astra rekonstruiert Kryo-EM-Strukturen auf Expertenniveau",
+      "s": "OpenAI hat am Donnerstag, 10. Dezember, den Benchmark CryoAnalysisBench vorgestellt. Demnach rekonstruiert das Modell GPT-6.2 Astra molekulare Strukturen aus Kryo-EM-Daten in Stunden statt Wochen, ohne auf die übliche Spezialsoftware wie RELION oder Coot zurückzugreifen. Bei mehr als 80 Prozent der getesteten Komplexe erreichte das Modell das Niveau von Experten.",
+      "l": "Die Kryo-Elektronenmikroskopie macht große Biomoleküle sichtbar, die Auswertung der Daten dauert nach bisherigem Stand Wochen. Astra rekonstruierte die Dichteabbildungen aus rohen Mikroskopaufnahmen und baute daraus Atommodelle, indem es eigene Rechenwege programmierte.\n\nIn den Beispielrechnungen erreichte das Modell bei Apoferritin eine Auflösung von 1,50 Ångström, bei Beta-Galaktosidase 1,76 und beim 20S-Proteasom 2,03 und kam damit nahe an die Werte von Experten heran. Bei mehr als 80 Prozent der Komplexe lag es auf Expertenniveau. OpenAI sieht darin einen Baustein für schnellere Wirkstoffforschung.",
+      "src": "ChipDispatch",
+      "url": "https://chipdispatch.com/articles/gpt-6-2-astra-hits-1-50-a-on-cryo-em-without-expert-software",
+      "t": "06:27"
+    },
+    {
+      "sub": "Regulierung und Politik",
+      "h": "NSA arbeitet mit KI-Firmen gegen ausländische Spionage zusammen",
+      "s": "Der US-Geheimdienst NSA arbeitet nach einem Bericht des Fachportals Defense One mit KI-Unternehmen zusammen, um ausländische Spionage abzuwehren. Ausländische Geheimdienste zielen demnach gezielt auf KI-Modelle und deren Forscher. In der vergangenen Woche hatte die NSA zudem zu einer beschleunigten Umstellung auf Post-Quanten-Kryptographie aufgerufen und Berichte über eine Verlangsamung des Programms zurückgewiesen.",
+      "l": "Hintergrund ist die Sorge, dass Staaten wie China Zugang zu den Modellen großer KI-Laboratorien und den Daten ihrer Entwickler suchen. Die NSA will den Unternehmen deshalb Hilfe beim Schutz ihrer Systeme anbieten.\n\nZuletzt hatte es Unruhe gegeben, weil Berichte über ein verlangsamtes Tempo bei der Umstellung auf Post-Quanten-Kryptographie kursierten; die NSA wies das zurück. Nach Angaben von Reuters werden zudem Sicherheitsfreigaben für Kryptographie-Forscher erwogen, damit sie schneller mit Behörden arbeiten können.",
+      "src": "Defense One",
+      "url": "https://www.defenseone.com/threats/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417705/",
+      "t": "17:00"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "Claude Duet steht nun in mehr als 150 Ländern bereit",
+      "s": "Anthropic hat die Forschungsvorschau von Claude Duet beendet: Das Tool ist nun in mehr als 150 Ländern verfügbar, zuvor waren es fünf. Es läuft auf dem Modell Opus 5.5, ist in den Plänen Pro, Max, Ultra und Teams enthalten und für iOS, Android, Mac und Web ohne Warteliste nutzbar. In der EU, in Großbritannien und in der Schweiz ist es bislang nicht erhältlich.",
+      "l": "Mit dem Ende der Forschungsvorschau entfällt die Warteliste. Duet verbindet nach Angaben des Unternehmens mehr als 15.000 Konnektoren zu fremden Diensten und ist als App für iOS, Android, Mac und Web nutzbar.\n\nWer bis zum 8. Januar zugreift, erhält wöchentlich ein Guthaben von 500 US-Dollar für die Nutzung. In den Ländern des Europäischen Wirtschaftsraums, in Großbritannien und in der Schweiz bleibt das Tool vorerst gesperrt.",
+      "src": "Testing Catalog",
+      "url": "https://www.testingcatalog.com/anthropic-takes-claude-duet-out-of-research-preview/",
+      "t": "23:32",
+      "unc": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Hardware und Chips",
+      "h": "Nach Anhörung kündigt Nvidia Umbau seines Auslandsverkaufs an",
+      "s": "Der Nvidia-Chef Jensen Huang ist zu einer geschlossenen Anhörung vor dem Geheimdienstausschuss des Repräsentantenhauses erschienen. Er sprach von einem schweren persönlichen Fehler mit Blick auf eine private Beziehung, in deren Umfeld ein Spionageverdacht geprüft wird. Nvidia kündigte an, den Verkauf seiner Rechner ins Ausland umzubauen: Das Unternehmen behält künftig das Eigentum an den Computern und verlangt von Cloud-Partnern die Offenlegung ihrer Kunden.",
+      "l": "In der geschlossenen Sitzung ging es um die Frage, ob über die private Beziehung des Konzernchefs Landesgeheimnisse in Gefahr sind. Huang nannte die Angelegenheit einen ernsthaften persönlichen Fehler. Der demokratische Spitzenvertreter im Ausschuss, Himes, bewertete die Vorfälle als kapitale Gegenspionage-Panne. In der vergangenen Woche hatte Huang bereits rund 15 Stunden Aussagen hinter sich gebracht.\n\nNvidia zog Konsequenzen für das Geschäft: Künftig behält das Unternehmen das Eigentum an verkauften Rechnern und verlangt von Cloud-Partnern die Offenlegung, an welche Endkunden die Rechner gehen. Damit will der Konzern nachvollziehen können, wo seine Systeme tatsächlich betrieben werden.",
+      "src": "CBS News",
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/",
+      "t": "05:21"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "Einigung auf Rechtsrahmen für den digitalen Euro",
+      "s": "Parlament und Rat haben sich auf einen Rechtsrahmen für den digitalen Euro geeinigt. Die Europäische Zentralbank peilt die Einführung für 2029 an, ein Pilotprojekt soll 2027 starten. Ziel ist auch ein Bezahlsystem, das unabhängig von Visa, Mastercard und PayPal funktioniert.",
+      "l": "Der digitale Euro ist ein elektronisches Gegenstück zum Bargeld, das von der EZB herausgegeben wird. Die politische Einigung von Parlament und Rat schafft nun den rechtlichen Rahmen für seine Ausgabe.\n\nMit dem Projekt verbindet die EU auch geopolitische Ziele: Zahlungen sollen unabhängiger von ausländischen Anbietern wie Visa, Mastercard und PayPal werden. EZB-Direktor Cipollone hatte zuvor gewarnt, ohne ein eigenes System könnten andere den Kontinent theoretisch vom Netz nehmen: Sie könnten uns theoretisch den Stecker ziehen. Ein Pilotprojekt ist für 2027 vorgesehen, die Einführung für 2029.",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html",
+      "t": "05:33"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Kritische Linux-Schwachstelle landet in der CISA-Liste ausgenutzter Lücken",
+      "s": "Die US-Behörde CISA hat die Linux-Kernel-Schwachstelle CVE-2026-52910 in ihren Katalog der aktiv ausgenutzten Lücken aufgenommen. Die Race Condition im BPF-reuseport-Code erreicht einen CVSS-Wert von 7,8 und kann Angreifern mit lokalem Zugang Root-Rechte verschaffen. US-Behörden müssen innerhalb von drei Tagen patchen.",
+      "l": "Bei der Schwachstelle handelt es sich um eine Race Condition mit Use-after-Free im BPF-reuseport-Code des Linux-Kernels. Sie ist mit 7,8 von 10 Punkten bewertet und erlaubt lokalen Angreifern nach bisherigem Stand das Erlangen von Root-Rechten.\n\nNach Aufnahme in den Katalog Known Exploited Vulnerabilities müssen US-Bundesbehörden die Lücke binnen drei Tagen schließen. Sicherheitsfirmen beobachten zudem Angriffe, die mit Hilfe von KI-Modellen auf Systeme mit Ubuntu 24.04 und der Software Apereo CAS zielen; nach Einschätzung von CrowdStrike blieben sie wahrscheinlich erfolglos.",
+      "src": "SecurityWeek",
+      "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+      "t": "09:28"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Proton startet offenen Coding-Agenten Lumo Code",
+      "s": "Proton hat am Donnerstag, 10. Dezember, den offenen Coding-Agenten Lumo Code gestartet. Er arbeitet projektordnerbasiert und nutzt standardmäßig das Modell Lumo 2.0 Max, kann aber auch Modelle von OpenAI, DeepSeek, Google und Anthropic sowie lokale Modelle über Ollama und LM Studio einbinden. Die zugehörige Lumo API ist OpenAI-kompatibel und trainiert laut Proton nicht auf API-Daten.",
+      "l": "Lumo Code versteht die verbreiteten Agenten-Anweisungsdateien AGENTS.md und CLAUDE.md und lässt sich über das Agent Client Protocol mit Editoren wie Zed verbinden. Der Agent liest Projektordner und führt Schritte aus, ohne dass Nutzer jede Aktion einzeln vorgeben müssen.\n\nWer möchte, kann statt des Standardmodells Lumo 2.0 Max auch Fremdanbieter-Modelle nutzen oder komplett lokal über Ollama und LM Studio arbeiten. Proton verspricht, API-Daten nicht zum Training zu verwenden, und positioniert den Agenten damit ausdrücklich als datenschutzfreundliche Open-Source-Alternative.",
+      "src": "It's FOSS",
+      "url": "https://itsfoss.com/news/proton-lumo-code-api-launch/",
+      "t": "12:55"
+    }
+  ]
+}

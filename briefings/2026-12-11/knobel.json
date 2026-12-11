@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Zehn Münzstapel und nur eine Wägung",
+      "s": "Vor dir liegen zehn Stapel mit je zehn Münzen. Eine echte Münze wiegt 10 Gramm. Genau ein Stapel besteht komplett aus Fälschungen, die je 11 Gramm wiegen. Du hast eine Digitalwaage und darfst genau einmal wiegen. Wie findest du heraus, welcher Stapel gefälscht ist?",
+      "sol": "Nummeriere die Stapel von 1 bis 10. Nimm vom Stapel 1 genau eine Münze, vom Stapel 2 zwei Münzen und so weiter bis zum Stapel 10, von dem du alle zehn Münzen nimmst. Insgesamt sind das 55 Münzen.\n\nWären alle echt, würden sie 55 mal 10 Gramm wiegen, also 550 Gramm. Jede Falschmünze ist genau ein Gramm zu schwer. Ist zum Beispiel Stapel 3 gefälscht, wiegt die Probe 553 Gramm. Der Überschuss über 550 Gramm verrät damit in Gramm direkt die Nummer des Falschstapels."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Von 3524 zur Kaprekar-Konstante",
+      "s": "Schreibe die Ziffern der Zahl 3524 einmal absteigend und einmal aufsteigend und bilde die Differenz der beiden Zahlen. Wiederhole dieses Verfahren mit jedem Ergebnis. Nach wenigen Schritten landest du immer bei derselben Zahl. Welche ist es, und wie viele Schritte brauchst du ab 3524?",
+      "sol": "Erster Schritt: 5432 minus 2345 ergibt 3087. Zweiter Schritt: 8730 minus 0378 ergibt 8352. Dritter Schritt: 8532 minus 2358 ergibt 6174. Wiederholt man das Verfahren mit 6174, kommt erneut 6174 heraus, denn 7641 minus 1467 ist ebenfalls 6174.\n\nDie Zahl 6174 heißt Kaprekar-Konstante: Bei fast allen vierstelligen Zahlen, deren Ziffern nicht alle gleich sind, endet das Verfahren dort. Ab der Startzahl 3524 sind es genau drei Schritte."
+    }
+  ]
+}
