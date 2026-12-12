@@ -80,3 +80,7 @@
 2026-12-11 | Kolibris sind die einzigen Vögel, die rückwärts fliegen können
 2026-12-11 | Olympische Goldmedaillen bestehen überwiegend aus Silber
 2026-12-11 | Der Olympus Mons ist mit rund 22 Kilometern der höchste Vulkan des Sonnensystems
+2026-12-12 | Grönlandhaie können über 400 Jahre alt werden
+2026-12-12 | Katzen können Süßes nicht schmecken
+2026-12-12 | Pinguine haben Knie, versteckt im Gefieder
+2026-12-12 | Das Wort „okay“ tauchte erstmals 1839 in einer US-Zeitung auf

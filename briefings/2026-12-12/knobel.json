@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Der Stein im Ruderboot",
+      "s": "Ein Mann sitzt mit einem schweren Stein in einem Ruderboot auf einem kleinen Teich. Der Stein liegt im Boot. Wirft er den Stein über Bord, sodass er auf den Grund des Teichs sinkt: Steigt dann der Wasserspiegel des Teichs, sinkt er oder bleibt er gleich?",
+      "sol": "Der Wasserspiegel sinkt. Solange der Stein im Boot liegt, verdrängt er über den Auftrieb eine Wassermenge, die genau seinem Gewicht entspricht. Am Grund des Teichs verdrängt er nur noch Wassermenge in Höhe seines eigenen Volumens. Weil der Stein dichter ist als Wasser, entspricht sein Gewicht einer größeren Wassermenge als sein Volumen. Im Boot wurde also mehr Wasser verdrängt als am Grund, und genau deshalb sinkt der Wasserspiegel des Teichs, sobald der Stein über Bord ist."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Die Uhr mit den Schlägen",
+      "s": "Eine Standuhr braucht für sechs Schläge fünf Sekunden. Wie lange braucht sie für zwölf Schläge?",
+      "sol": "Elf Sekunden. Zwischen sechs Schlägen liegen fünf Abstände; diese fünf Abstände dauern zusammen fünf Sekunden, ein Abstand dauert also genau eine Sekunde. Bei zwölf Schlägen liegen elf Abstände, die Uhr braucht also elf Sekunden. Viele schätzen spontan zehn Sekunden, weil sie zwölf Schläge auf sechs Schläge verdoppeln, vergessen aber, dass beim ersten Schlag noch kein Abstand vergangen ist."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Hacker veröffentlicht Passdaten von Promis und Politikern",
+      "s": "Der Sicherheitsforscher Eaton Zveare hat nach eigener Aussage Passdaten von Prominenten und Politikern veröffentlicht, darunter Sam Altman, Prinz Harry und Frankreichs Präsident Macron. Er sagt, er habe dafür Einwanderungssysteme von sechs Ländern gehackt, darunter Nigeria, Sambia und Fidschi. Die nigerianische Regierung bestätigte einen großen Datenabfluss.",
+      "l": "Zveare veröffentlichte teilweise geschwärzte Bilder von Pässen und Visumunterlagen auf seinem Blog und will damit auf Schwachstellen in Grenzsystemen aufmerksam machen, die nach seinen Worten Daten von Milliarden Menschen enthalten.\n\nBetroffen sind laut seinen Angaben neben Nigeria, Sambia, Fidschi, Äthiopien, Sri Lanka und Ghana Besucher und Visumantragsteller; auch Bill Gates, Indiens Premier Modi, Dänemarks Königin Mary und Bundespräsident Steinmeier erscheinen in dem Material.\n\nNigerias Einwanderungsbehörde bestätigte, der Angriff habe 2025 während einer Systemumstellung stattgefunden; man habe seither mehrere Sicherheitsschichten nachgerüstet. Die britische Regierung prüft den mutmaßlichen Abfluss britischer Pässe, unter anderem von Harry, Tony Blair und Boris Johnson. Sri Lanka untersucht den Vorfall, die übrigen Länder äußerten sich zunächst nicht.",
+      "src": "CBS News",
+      "url": "https://www.cbsnews.com/news/passport-hack-harry-world-leaders-nigeria/",
+      "t": "05:21"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "GitHub bestätigt Datendiebstahl aus rund 4.300 internen Repositorien",
+      "s": "GitHub hat die Folgen des Supply-Chain-Angriffs vom Mai abgeschlossen: Rund 4.300 interne Repositorien waren kopiert worden, etwa 500 mehr als zunächst bekannt. Darin fanden sich Daten von Firmenkunden wie Namen, geschäftliche Kontaktdaten und Angaben zu Konten und Konfigurationen. Betroffene Kunden wurden in der vergangenen Woche informiert.",
+      "l": "Der Plattformbetreiber betont, keine Daten in Kunden-Konten oder Kunden-Repositorien seien betroffen; die Informationen lagen in eigenen Ablagen des Unternehmens, etwa Auszüge aus Support-Verkehren.\n\nEin kopiertes Repositorium enthielt den privaten Schlüssel, mit dem Update-Pakete für GitHub Enterprise Server signiert werden. Der Schlüssel wurde bereits im Mai außerplanmäßig ausgetauscht, Hinweise auf Missbrauch gibt es laut GitHub nicht. Betreiber selbst gehosteter Instanzen, die den Austausch nicht abgeschlossen haben, sollen dies nachholen.\n\nDer Angriff vom Mai ging nach Unternehmensangaben auf eine weitere Lieferketten-Infektion zurück: Schädliche Versionen von 42 npm-Paketen der @tanstack-Familie schleusten einen Zugangsdaten-Dieb auf Entwicklerrechner ein, bevor sie entfernt wurden.",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "t": "17:41"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Bericht: CISA setzte ungeprüfte Sicherheits-Software in 96 Behörden ein",
+      "s": "Die US-Behörde CISA hat nach einem Bericht des Ministeriums-Inspekteurs vorgeschriebene Tests von Sicherheits-Software unterlassen und ungeprüfte Werkzeuge in rund 96 Bundesbehörden ausgerollt. Das Programm dafür kostete seit 2012 fast 3,9 Milliarden US-Dollar. Kritische Systeme könnten dadurch angreifbar sein.",
+      "l": "Dem Bericht zufolge lief der Vertrag für unabhängige Tests im Juli 2025 aus. Ursache waren demnach verzögerte Freigaben: Die damalige Heimatschutzministerin Kristi Noem hatte angeordnet, Verträge über 100.000 Dollar persönlich zu prüfen, dazu kamen konkurrierende Prioritäten.\n\nCISA habe schnelle Auslieferung vor operationaler Prüfung priorisiert und habe bis heute kein vollständiges Testregime. Der Inspekteur warnt, das stelle die Zuverlässigkeit künftiger Prüfentscheidungen infrage.\n\nDer Bericht erschien, während Experten vor einer starken Zunahme KI-gestützter Cyberangriffe warnen: Gouverneur Wes Moore rief am Freitag für Maryland den Notstand aus, weil Attacken in mehr als einem Dutzend Bundesstaaten Portale für Arbeitslosengeld und Staatzahlungen lahmgelegt hatten.",
+      "src": "CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/11/cisa-failed-to-fully-test-cybersecurity-tools-us-inspector-general-says/",
+      "t": "00:20"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Angreifer nutzen frisch gepatchte PAN-OS-Schwachstelle aus",
+      "s": "Palo Alto Networks warnt, dass eine erst kürzlich gepatchte Schwachstelle in der Firewall-Software PAN-OS bereits ausgenutzt wird. Die Lücke mit der Nummer CVE-2026-0342 kann über manipulierte SAML-Antworten Denial-of-Service-Zustände auslösen oder Anfragen aus der Firewall ins interne Netz erlauben. Patches stehen seit dem 9. Dezember bereit.",
+      "l": "Die Schwachstelle beruht auf einer unzureichenden Prüfung kryptografischer Signaturen in der SAML-Authentifizierung und erhält im CVSS-Schema 8,3 von 10 Punkten. Betroffen sind PA- und VM-Series-Firewalls sowie Panorama-Appliances mit aktivem SAML-Profil. Wiederholte Angriffsversuche können die Geräte laut Hersteller in den Wartungsmodus zwingen.\n\nZusätzlich zu den Patches, deren weiterer Teil für den 16. Dezember geplant ist, rät Palo Alto, Authentifizierungsprotokolle und Verbindungen aus Firewalls ins interne Netz auf Auffälligkeiten zu prüfen und Management-Interfaces auf vertrauenswürdige IP-Adressen zu beschränken. Gemeldet wurde die Lücke unter anderem von OpenAI. Bereits gepatchte Versionen von Prisma Access enthalten die Korrekturen ebenfalls.",
+      "src": "SecurityWeek",
+      "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+      "t": "06:42"
+    },
+    {
+      "sub": "Hardware und Chips",
+      "h": "Volkswagen entwickelt eigene Fahrzeug-Chips in Dresden",
+      "s": "Der Volkswagen-Konzern will zusammen mit internationalen Technologiepartnern eigene Chips für seine Fahrzeuge entwickeln. Die neue Chipfamilie trägt den Namen Lambda 51° und soll Bausteine für Fahrerassistenz, Infotainment, Telematik und KI-Anwendungen enthalten. Die Entwicklung soll in der Gläsernen Manufaktur in Dresden angesiedelt werden.",
+      "l": "Bisher passte VW seine Software an Standardchips an; künftig sollen die Bausteine gezielt auf die Konzernsoftware zugeschnitten sein. Ein System-on-a-Chip bündelt mehrere Recheneinheiten auf einem Baustein.\n\nLangfristig wollen die Wolfsburger die eigenen Chips schrittweise in allen Fahrzeuggestalten weltweit einsetzen, vom Einstiegs- bis zum Luxusmodell. Für die Beschaffung zuständige Markenvorstand Karsten Schnake begründete den Schritt mit mehr Einfluss auf eine Schlüsseltechnologie und größerer Unabhängigkeit von externen Entwicklungs-Roadmaps; frühere Lieferengpässe hätten gezeigt, wie wichtig die Versorgung mit kritischen Komponenten sei.\n\nIn der Dresdner Manufaktur, in der der Konzern die Fahrzeugfertigung eingestellt hat, sollen auch Prototypen entstehen.",
+      "src": "Golem.de",
+      "url": "https://www.golem.de/news/lambda-51-vw-will-massgeschneiderte-chips-in-dresden-entwickeln-2612-216302.html",
+      "t": "16:32"
+    }
+  ]
+}

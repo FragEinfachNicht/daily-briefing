@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "sub": "Neue Modelle und Releases",
+      "h": "OpenAI veröffentlicht GPT-6.3 Astra und verdreifacht Nutzungskontingente",
+      "s": "OpenAI hat am Freitag das neue Spitzenmodell GPT-6.3 Astra veröffentlicht, gut einen Monat nachdem der Vorgänger 6.2 viele Nutzer enttäuscht hatte. Das Modell soll besser im Programmieren, im visuellen Design und in professioneller Arbeit sein und versteht erstmals Ton und Video direkt. Zahlende ChatGPT-Nutzer dürfen es dreimal so oft nutzen wie zuvor.",
+      "l": "Chef Sam Altman räumte ein, an 6.2 habe es Kritik gegeben: Nutzer hätten sich ein Modell gewünscht, das leichter zusammenarbeitet, klarer schreibt und Absichten besser versteht.\n\nGPT-6.3 Astra rollt ab Freitag in ChatGPT und im Coding-Assistenten Codex für die Tarife Plus, Pro, Business, Edu und Enterprise aus; Entwickler zahlen im API unverändert 8 Dollar pro Million Eingabe- und 40 Dollar pro Million Ausgabe-Token. Ein neuer persistenter Modus erlaubt Arbeiten an einer Aufgabe über Stunden, teils über einen Tag.\n\nIm Benchmark Terminal-Bench 4.1 liegt das Modell laut OpenAI vor Googles Gemini 4 Neon und Anthropic Claude Fable 5.2, bei einem Zehntel der Kosten pro Aufgabe. Wegen potenzieller Cyber-Risiken trägt es weiterhin die Einstufung „Critical“. Der Start erfolgt im Vorfeld eines erwarteten Börsengangs.",
+      "src": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/openai-launches-gpt-6-3-astra/",
+      "t": "20:44"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "OpenAI schaltet GPT-5 und o3 in der Programmierschnittstelle ab",
+      "s": "OpenAI hat am Freitag die Modelle der GPT-5-Familie samt Größenvarianten und die o3-Modelle aus seiner Programmierschnittstelle entfernt. Entwickler sollen auf GPT-6.2 Sol umsteigen. Der Abbau war schon seit Juni geplant.",
+      "l": "Der Ablauf betrifft gpt-5 in allen Größenvarianten sowie die o3-Modelle. OpenAI hatte den Termin bereits am 11. Juni angekündigt und den Entwicklern damit ein halbes Jahr Zeit für die Migration gelassen.\n\nDie Entscheidung fällt in eine Phase, in der das Unternehmen sein Angebot zuspitzt: Nur einen Tag zuvor war GPT-6.3 Astra gestartet. Für Altanwendungen, die auf den alten Modellnamen bestehen, endet damit die Unterstützung; kritische Abläufe müssen auf Nachfolgemodelle umgestellt werden.",
+      "src": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/openai-shuts-down-gpt-5-o3-gpt-6-2-sol/",
+      "t": "18:00",
+      "unc": true
+    },
+    {
+      "sub": "Forschung",
+      "h": "Anthropic-Ökonomen halten KI-Überrundung der Menschen bis Ende 2028 für möglich",
+      "s": "Eine Studie von fünf Anthropic-Ökonomen und einem Stanford-Forscher kommt zu dem Schluss, dass KI bis Ende 2028 „vastly more capable“ als die besten Menschen bei den meisten kognitiven Aufgaben sein könnte. Die Autoren geben dem Szenario eine Wahrscheinlichkeit von mehr als 50 Prozent. Grundlage ist die Annahme, dass KI zunehmend eigene Nachfolgemodelle entwickelt.",
+      "l": "Die am Donnerstag veröffentlichte Arbeit modelliert die sogenannte rekursive Selbstverbesserung: KI-Systeme tragen immer stärker zur Entwicklung ihrer eigenen Nachfolger bei, was den Fortschritt beschleunigen kann.\n\nRechnen die Forscher dies fort, übertreffen KI-Modelle danach spätestens in zwei Jahren Menschen in Feldern von Programmieren, Mathematik und Medizin bis zu Chipentwurf, Robotik und Ökonomie. Auch bei kreativen Aufgaben, Finanzverwaltung, psychischer Unterstützung und Nachhilfe halten sie das für möglich. Anthropic testet den Angaben zufolge bereits mehrere neue Modelle, eines davon deutlich leistungsfähiger als das bislang fortgeschrittenste.\n\nDie Autoren betonen, dass Schritte zur Verlangsamung des Fortschritts das Szenario verändern würden. Die Aussagen gelten als Einschätzung der Autoren, nicht als Vorhersage des Unternehmens.",
+      "src": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869326",
+      "t": "17:00"
+    },
+    {
+      "sub": "Regulierung und Politik",
+      "h": "Meta sperrt externe KI-Assistenten ab 14. Dezember von WhatsApp aus",
+      "s": "Meta schließt die WhatsApp-Schnittstelle für Unternehmen ab dem 14. Dezember für allgemeine KI-Assistenten. Erster betroffener Anbieter ist die Agenten-App Instinct; in Europa, Brasilien und der Türkei bleibt sie vorerst erlaubt. Großbritanniens Wettbewerbsbehörde CMA hat derweil eine Untersuchung eröffnet.",
+      "l": "Instinct-Gründer Noah Shinn hatte den Schnitt am 10. Dezember auf der Plattform X verkündet. Meta verweist auf eine Regel, die „allgemeine KI-Assistenten“ von der Business-API ausschließt; der eigene Agent Muse bleibt im System. Konkurrenten können ihre Nutzer künftig über Android- und iOS-Apps sowie Google Messages erreichen.\n\nDie britische Wettbewerbs- und Marktbehörde CMA untersucht, ob Meta Mitbewerber unzulässig abwehrt; sie kann Meta während des Verfahrens verpflichten, Rivalen vorläufig weiter laufen zu lassen. Die Sperrung wirft Wettbewerbsfragen auf, weil WhatsApp mit Milliarden Nutzern ein zentraler Vertriebskanal ist und Meta den Kanal für den eigenen Agenten reserviert.",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/meta-closing-whatsapp-outside-ai-121815040.html",
+      "t": "13:18"
+    }
+  ]
+}
