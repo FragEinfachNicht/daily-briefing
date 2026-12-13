@@ -84,3 +84,7 @@
 2026-12-12 | Katzen können Süßes nicht schmecken
 2026-12-12 | Pinguine haben Knie, versteckt im Gefieder
 2026-12-12 | Das Wort „okay“ tauchte erstmals 1839 in einer US-Zeitung auf
+2026-12-13 | Nashornhörner bestehen aus dem gleichen Material wie Finger- und Fußnägel
+2026-12-13 | Schokolade war jahrtausendelang ein Getränk
+2026-12-13 | Russland umfasst elf Zeitzonen
+2026-12-13 | In der Antarktis brodelt in einem Vulkan ein dauerhafter Lavasee

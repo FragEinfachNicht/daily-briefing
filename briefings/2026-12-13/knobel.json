@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Wie viele Kinder hat Frau Meier?",
+      "s": "Frau Meier hat sechs Töchter. Jede ihrer Töchter hat genau einen Bruder. Wie viele Kinder hat Frau Meier?",
+      "sol": "Frau Meier hat sieben Kinder. Alle sechs Töchter haben denselben Bruder: Wer der Bruder einer Tochter ist, ist auch der Bruder aller anderen Töchter, denn sie alle haben dieselbe Mutter. Es genügt also ein einziger Sohn. Zusammen mit den sechs Töchtern ergibt das sieben Kinder."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Welche dreistellige Zahl ist gesucht?",
+      "s": "Gesucht ist eine dreistellige Zahl. Ihre Hunderterziffer ist dreimal so groß wie ihre Einerziffer, ihre Quersumme ist 13. Vertauscht man Hunderter- und Einerziffer, wird die Zahl um 198 kleiner. Wie heißt die Zahl?",
+      "sol": "Die Zahl ist 391. Schreibt man sie als abc, ändert sich durch das Vertauschen von Hunderter- und Einerziffer der Wert um 99 mal (a minus c): 391 minus 193 ist 198, also ist a minus c = 2. Da a = 3c gilt, folgt 3c minus c = 2, also c = 1 und a = 3. Aus der Quersumme folgt b = 13 minus 3 minus 1 = 9. Probe: Hunderterziffer 3 ist dreimal die Einerziffer 1, die Quersumme 3 + 9 + 1 = 13, und 391 minus 193 = 198."
+    }
+  ]
+}

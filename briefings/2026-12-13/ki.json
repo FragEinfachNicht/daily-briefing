@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "sub": "Neue Modelle und Releases",
+      "h": "OpenAI veröffentlicht GPT-6.3 Astra mit Fokus auf niedrigere Kosten",
+      "s": "OpenAI hat das Modell GPT-6.3 Astra vorgestellt. Es soll vor allem pro Aufgabe billiger sein: Im Benchmark Terminal-Bench 4.1 erreicht es 67,3 Prozent und liegt damit knapp vor der Konkurrenz. Die API-Preise bleiben unverändert.",
+      "l": "GPT-6.3 Astra ist seit dem 11. Dezember in ChatGPT und Codex verfügbar, und zwar für die Tarife Plus, Pro, Business, Edu und Enterprise. Im Benchmark Terminal-Bench 4.1 erreichte das Modell 67,3 Prozent; Claude Opus 5.5 und Fable 5.2 kamen jeweils auf 65,8 Prozent, Gemini 4 Neon auf 61,2 Prozent.\n\nOpenAI beziffert die Kosten auf rund 4,40 US-Dollar je gelöster Aufgabe, etwa ein Zehntel dessen, was Fable 5.2 kostet. Die Preise von 8 US-Dollar für Eingabe- und 40 US-Dollar für Ausgabe-Tokens bleiben unverändert, gecachte Eingaben kosten 0,40 US-Dollar. Außerdem werden die Nutzungslimits etwa verdreifacht und API-Antworten sollen rund 25 Prozent schneller kommen. Ein unabhängiger Praxistest liegt noch nicht vor.",
+      "src": "heise online",
+      "url": "https://www.heise.de/en/news/GPT-6-3-Astra-OpenAI-touts-lower-cost-per-task-above-all-11558487.html",
+      "t": "10:42"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "Googles KI-Brillen seit Donnerstag in den USA erhältlich",
+      "s": "Die ersten KI-Brillen von Google und Samsung sind seit Donnerstag in den USA im Verkauf, die Preise beginnen bei 395 US-Dollar. Es gibt 30 Varianten. Kritiker loben Design und Kamera, sehen aber keinen klaren Vorsprung vor Meta.",
+      "l": "Google verkauft die Brillen zusammen mit Samsung und den Partnern Warby Parker und Gentle Monster; es gibt 30 Varianten. Die Presseeinschätzung fällt überwiegend positiv aus: Gelobt werden Design, Kamera und Übersetzungsfunktionen.\n\nGleichzeitig sehen viele Tester keinen klaren Vorsprung gegenüber den Smart Glasses von Meta. Die Gemini-Integration wird unterschiedlich bewertet. Wie sich die Brillen im Alltag bewähren, wird sich in den kommenden Wochen zeigen.",
+      "src": "heise online",
+      "url": "https://www.heise.de/en/news/Google-s-AI-Glasses-Early-Reviews-See-Serious-Meta-Rival-11558323.html",
+      "t": "07:00"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "AWS baut Rechenzentren im Nahen Osten trotz Angriffen weiter aus",
+      "s": "Amazon Web Services hält trotz iranischer Drohnenangriffe auf Standorte in den Vereinigten Arabischen Emiraten und in Bahrain an seinen Ausbauplänen im Nahen Osten fest. Das sagte die AWS-Managerin Madhavi Reddy auf der Messe GITEX in Dubai.",
+      "l": "Die Angriffe hätten an den Plänen nichts geändert, sagte Reddy, die das Geschäft von AWS im Nahen Osten verantwortet. In den Vereinigten Arabischen Emiraten will das Unternehmen bis 2032 rund 20 Milliarden Dirham investieren, umgerechnet etwa 5 Milliarden Euro.\n\nDie Region gilt als Wachstumsmarkt für Cloud-Dienste. Trotz der Sicherheitslage sieht AWS die Nachfrage weiter steigen. Wann die nächsten Standorte in Betrieb gehen, nannte das Unternehmen zunächst nicht.",
+      "src": "The Straits Times",
+      "url": "https://www.straitstimes.com/world/middle-east/amazon-says-uae-data-centres-on-track-despite-attacks",
+      "t": "14:40"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Datenabfluss bei Zahlungsdienstleister betrifft rund 575.000 Fluggäste",
+      "s": "Beim Zahlungsdienstleister Apexx sind Daten von rund 575.000 Fluggästen abgeflossen, darunter rund 500.000 Kunden von Ryanair und 75.000 von Jet2. Gestohlen wurden Namen, Kontaktdaten und Buchungsnummern. Apexx hat die Zahlungsabwicklung für Ryanair gestoppt.",
+      "l": "Betroffen sind demnach rund 500.000 Ryanair-Kunden und 75.000 Kunden der Fluggesellschaft Jet2. Bei 23 Personen flossen auch Zahlungsdaten ab. Zudem sind nach Unternehmensangaben Daten von rund 100 Kunden von Virgin Atlantic betroffen.\n\nGetrennt davon gab Apexx einen weiteren Vorfall mit Kundendaten und Zugangsdaten von Wizz Air bekannt. Das Unternehmen hat die Zahlungsabwicklung für Ryanair vorübergehend eingestellt. Wie es zu dem Datenabfluss kam, war zunächst nicht bekannt.",
+      "src": "heise online",
+      "url": "https://www.heise.de/en/news/Data-breach-at-Ryanair-s-payment-processor-11558549.html",
+      "t": "15:06"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Britische Kernforschungsbehörde nach Cyberangriff im Störmodus",
+      "s": "Nach einem Cyberangriff hat die britische Atomenergiebehörde UKAEA ihre Microsoft-365-Umgebung blockiert und den Betrieb weitgehend eingestellt. Die nationale Cyber-Sicherheitsbehörde NCSC hilft bei der Bewältigung. Die UKAEA spricht von einem eingedämmten Vorfall.",
+      "l": "Der Vorfall ereignete sich am Mittwoch, seitdem ist die Microsoft-365-Umgebung des Forschungszentrums blockiert. Die UKAEA forscht an der Kernfusion; sie betreibt keine Kernkraftwerke und keine Waffenprogramme.\n\nDie britische Cyber-Sicherheitsbehörde NCSC, die zum Geheimdienst GCHQ gehört, unterstützt die Behörde. Nach Berichten der Times könnte die Störung bis in die nächste Woche andauern. Details zu möglichen Datendiebstählen nannte die UKAEA zunächst nicht.",
+      "src": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/home-news/uk-atomic-energy-authority-nuclear-data-breach-b3101598.html",
+      "t": "16:22"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "OpenWrt kürzt die Support-Zeiträume für ältere Versionen",
+      "s": "Das Router-Betriebssystem OpenWrt pflegt künftig nur noch die jeweils aktuelle Hauptversion. Ältere Releases erhalten damit deutlich früher keine Updates mehr. Der Grund ist der Mangel an Entwicklern und Testern.",
+      "l": "Bisher blieb eine Version mindestens ein Jahr lang beziehungsweise sechs Monate nach dem Erscheinen des Nachfolgers unterstützt. Künftig endet der Support, sobald die nächste Hauptversion erscheint.\n\nDie Version 24.10 wird bereits seit September 2026 nicht mehr gepflegt, die aktuelle Version 25.12 wird voraussichtlich bis etwa Februar 2027 unterstützt. Entwickler Hauke Mehrtens erklärte, das Projekt könne den Aufwand für mehrere Versionen nicht mehr leisten. Sicherheitshinweise will das Team künftig auf GitHub veröffentlichen.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/OpenWRT-streicht-Support-Zeitraeume-zusammen-11558534.html",
+      "t": "16:12"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "Betatest für neues Android-Auto-Design gestartet",
+      "s": "Google testet ein Redesign von Android Auto im Stil von Material 3 Expressive. Dazu kommen ein heller Modus, eine neu gestaltete Kartenansicht und eine schlankere Leiste. Wann das Update für alle Nutzer kommt, ist nicht bekannt.",
+      "l": "Der Betatest des neuen Designs hat begonnen. Der helle Modus lässt sich je nach Lichtverhältnissen automatisch über den Helligkeitssensor umschalten oder von Hand aktivieren.\n\nDie Kartenansicht füllt künftig mehr Fläche aus, die Leiste unten wird schlanker. Nutzer können am Beta-Programm teilnehmen und das Design vorab ausprobieren. Ob und wann das Update für alle Android-Auto-Nutzer ausgerollt wird, nannte Google zunächst nicht.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/Neues-Design-Betatest-von-Android-Auto-gestartet-11558605.html",
+      "t": "18:12"
+    }
+  ]
+}
