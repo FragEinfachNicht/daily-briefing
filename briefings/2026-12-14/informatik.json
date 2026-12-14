@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Passdaten Prominenter aus Einwanderungssystemen mehrerer Länder abgeflossen",
+      "s": "Der US-Forscher Eaton Zveare gab an, am Freitag in die Online-Einwanderungssysteme von sechs Ländern eingebrochen zu sein. Er veröffentlichte geschwärzte Passdaten und Visumanträge, darunter Angaben zu den Königshäusern von Großbritannien, Dänemark und Schweden, zu Bill Gates und zu den Regierungschefs von Frankreich und Indien. Fidschi bestätigte einen Schwachstellentest an seinem Portal und sagt, die Lücken seien geschlossen.",
+      "l": "Zveare beschrieb die Lücke bei Fidschi in einem Blogbeitrag; demnach ließen sich rund 24.000 Visa- und Aufenthaltsanträge mit umfangreichen privaten Angaben einsehen. Die Nachrichtenagentur AFP konnte die Hack-Angaben nicht unabhängig prüfen.\n\nFidschi bestätigte am Samstag, Zveare habe einen Schwachstellentest durchgeführt und die Ergebnisse den Cyber-Sicherheitsbehörden gemeldet. Die Einwanderungsbehörde habe gemeinsam mit dem Hersteller gearbeitet, sagte Einwanderungsstaatssekretär Aliki Salusalu. Das Land mit rund 900.000 Einwohnern zählt pro Jahr etwa eine Million Besucher.",
+      "src": "Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/13/fiji-says-passport-portal-fixed-after-hacker-test",
+      "t": "09:26"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "Acht WLAN-Lücken: Forscher legt MediaTek-Router-Treiber offen",
+      "s": "Der Sicherheitsforscher Mohammed al-Ramadany hat acht Schwachstellen im geschlossenen WLAN-Treiber mt_wifi von MediaTek veröffentlicht, ohne die Hersteller vorher zu informieren. Die schwerste Lücke erlaubt es einem Angreifer in Funknähe, sich ohne Passwort mit WPA2- oder WPA3-Netzen zu verbinden. Betroffen sind Router von Herstellern wie Asus, TP-Link und Xiaomi.",
+      "l": "Die Befunde erschienen am 12. Dezember auf der Sicherheitsmailingliste Openwall, zusammen mit Exploit-Code und Videodemonstrationen. Im Funktest gegen einen GL.iNet Flint 2 gelangte ein Angreifer ins Netz und erhielt eine IP-Adresse; auch bei deaktiviertem WPS funktionierte der Angriff.\n\nWeitere Lücken erlauben demnach das Wiederherstellen des WPA3-Schlüssels aus abgefangenen Anmeldungen, das Neustarten von Routern per Funkframe und das Trennen verbundener Geräte. MediaTek hat Teile der Fehler im Quellcode inzwischen behoben, die Fixes erreichen die Firmware der geprüften Router aber nicht. Der Forscher empfiehlt, wo möglich auf OpenWrt zu wechseln.",
+      "src": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Wi-Fi-password-may-not-protect-some-MediaTek-powered-Asus-TP-Link-and-Xiaomi-routers.1476091.0.html",
+      "t": "02:17"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "WhatsApp bereitet Foto-Versand in Originalqualität vor, nur mit Plus-Abo",
+      "s": "In den Einstellungen von WhatsApp lässt sich unter Speicher und Daten neben Standard- und HD-Qualität inzwischen die Option Originalqualität als Download-Qualität aktivieren. Das erfordert jedoch das Plus-Abonnement für 2,49 Euro im Monat. Den Upload von Fotos in maximaler Qualität gibt es bislang nur in Beta-Versionen für Android und iOS.",
+      "l": "Seit mehr als drei Jahren erlaubt WhatsApp den Versand von Fotos in HD-Qualität. Dabei werden Bilder auf eine Größe zwischen 9 und 16 Megapixeln reduziert, um Datenverkehr zu sparen. Standard ist weiterhin die stärker komprimierte Qualität.\n\nDie neue Option Originalqualität taucht nun in der aktuellen Version als Download-Einstellung auf, wie der Dienst WABetaInfo berichtet. Zum Hochladen in voller Qualität sind die Beta-Versionen 2.26.48.70 für iOS und 2.26.49.4 für Android nötig. Ob und wann die Funktion für alle Nutzer kommt, ist unklar.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/WhatsApp-erlaubt-Austausch-von-Fotos-in-Originalqualitaet-aber-nur-mit-Plus-Abo-11558871.html",
+      "t": "05:06"
+    },
+    {
+      "sub": "Hardware und Chips",
+      "h": "USA verschärfen Exportkontrollen für Quantencomputer-Technik",
+      "s": "Das US-Handelsministerium will über die Behörde Bureau of Industry and Security den Export zahlreicher Quantentechnologien künftig nur noch mit Lizenz erlauben. Erfasst werden demnach unter anderem Kühlsysteme, Resonatorkammern und Designsoftware. Es handelt sich um eine vorläufige Verordnung.",
+      "l": "Die neuen Regeln zielen auf so ziemlich alles, was für den Bau und Betrieb leistungsfähiger Quantencomputer nötig ist, von der Kryotechnik bis zur Entwurfssoftware. Betroffen sind damit auch Firmen außerhalb der USA, die solche Komponenten beziehen wollen.\n\nHintergrund ist der Wettstreit der Großmächte um die Quantentechnologie, die künftig Kryptografie, Materialforschung und Simulationen verändern könnte. Washington will verhindern, dass strategisch wichtige Technik in konkurrierende Staaten gelangt. Wie die Industrie auf die Lizenzpflichten reagiert, ist abzuwarten.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/Quantencomputer-USA-verschaerfen-Exportbedingungen-11558711.html",
+      "t": "13:38"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Linux 7.4-rc7 erschienen, stabile Version soll vor Weihnachten kommen",
+      "s": "Linus Torvalds hat den siebten Vorkandidaten des Linux-Kernels 7.4 planmäßig veröffentlicht. Die stabile Version soll am Sonntag, 20. Dezember, erscheinen. In den vergangenen Tagen flossen unter anderem ein Fix für eine Scheduler-Leistungseinbuße und Änderungen an FUSE ein.",
+      "l": "Der Entwicklungskreislauf von Linux 7.4 ist in diesem Jahr ungewöhnlich umfangreich, was Beobachter auch mit der steigenden Zahl automatisiert erstellter Beiträge verbinden. Torvalds kommentierte das mit der Aufforderung, in der Weihnachtszeit den KI-Lärm zu ignorieren.\n\nZu den Änderungen von rc7 zählen ein Fix für eine Regression bei der Leistung der LLC-Scheduler sowie FUSE-Korrekturen, an die Torvalds eine Diskussion über einheitliche Namenslängen für Dateien und Verzeichnisse knüpfte. Nach dem Release von 7.4 öffnet sich das Merge-Fenster für Linux 7.5.",
+      "src": "Phoronix",
+      "url": "https://www.phoronix.com/news/Linux-7.4-rc7-Released",
+      "t": "23:45"
+    }
+  ]
+}

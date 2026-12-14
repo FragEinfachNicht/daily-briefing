@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "sub": "Märkte und Konjunktur",
+      "h": "Handelsverband: Weihnachtsgeschäft läuft weiter enttäuschend",
+      "s": "Nach einer Umfrage des Handelsverbandes Deutschland (HDE) unter rund 300 Betrieben sind 72 Prozent der Händler mit dem bisherigen Weihnachtsgeschäft unzufrieden. Auch in der Woche vor dem dritten Advent beklagten die Unternehmen rückläufige Besucherzahlen. Vor allem kleineren Läden fehlen die Kunden, während die Ausgaben der Verbraucher insgesamt wohl stabil bleiben.",
+      "l": "Der HDE befragte rund 300 Handelsunternehmen zu ihrer Lage. Demnach herrschte auch in der Woche vor dem dritten Advent eine eher verhaltene Kauflaune; die Mehrheit der Betriebe zeigte sich unzufrieden.\n\nBesonders kleinere Geschäfte klagen über fehlende Kundschaft. Die Erwartungen für die verbleibenden Einkaufstage bis Weihnachten sind gedämpft. Ob das Geschäft in den letzten Tagen vor dem Fest noch anzieht, hängt nach Verbandseinschätzung auch von der Wetterlage und dem Konsumklima ab.",
+      "src": "ZDFheute",
+      "url": "https://www.zdfheute.de/wirtschaft/handel-weihnachten-weihnachtsgeschaeft-haendler-umsatz-100.html",
+      "t": "16:13"
+    },
+    {
+      "sub": "Märkte und Konjunktur",
+      "h": "Cyberangriff kostet australischen Händler Woolworths 180 Millionen Dollar",
+      "s": "Der australische Einzelhändler Woolworths hat nach einem Cyberangriff Anfang Dezember einen Umsatzverlust von rund 180 Millionen australischen Dollar gemeldet, umgerechnet etwa 117 Millionen US-Dollar. Der Online-Handel ist weiterhin lahmgelegt, für die Wiederinbetriebnahme gibt es keinen Zeitplan. Die Aktie fiel in Sydney um 2,7 Prozent auf ein Zweimonatstief.",
+      "l": "Der Konzern teilte mit, dass das E-Commerce-Geschäft nach dem Angriff weiterhin außer Betrieb sei. Es sei mit weiteren Belastungen bei Umsatz und Ergebnis zu rechnen. Die gesamten finanziellen Auswirkungen hängen von der Dauer und dem Umfang der Störungen ab.\n\nIm Verlauf der vergangenen Woche summierten sich die Kursverluste der Aktie auf rund 10 Prozent. Der Fall zeigt, welche Folgen Cyberangriffe für große Handelsketten haben können, wenn Logistik und Onlineverkauf gleichzeitig ausfallen.",
+      "src": "Investing.com",
+      "url": "https://de.investing.com/news/stock-market-news/cyberangriff-legt-onlinegeschaft-von-woolworths-lahm--wiederaufnahme-ungewiss-3810011",
+      "t": "00:36"
+    },
+    {
+      "sub": "Die 5 weltweit größten Aktien",
+      "h": "Die fünf wertvollsten Konzerne der Welt: Apple führt klar",
+      "s": "Die fünf Unternehmen mit dem höchsten Börsenwert sind Apple, Microsoft, Alphabet, Nvidia und Amazon. Apple liegt mit rund 4,9 Billionen US-Dollar deutlich vor der Konkurrenz. Die Zahlen beziehen sich auf den Börsenschluss am Freitag, 11. Dezember; am Wochenende fanden keine Handelstage statt.",
+      "l": "Platz 1: Apple, Börsenwert rund 4,921 Billionen US-Dollar, plus 0,81 Prozent zum letzten Handelstag.\n\nPlatz 2: Microsoft, rund 3,266 Billionen US-Dollar, plus 0,38 Prozent.\n\nPlatz 3: Alphabet, rund 3,255 Billionen US-Dollar, minus 1,32 Prozent. Microsoft liegt nur noch rund 11 Milliarden US-Dollar vor dem Google-Mutterkonzern.\n\nPlatz 4: Nvidia, rund 3,060 Billionen US-Dollar, plus 1,56 Prozent.\n\nPlatz 5: Amazon, rund 2,729 Billionen US-Dollar, plus 1,00 Prozent.\n\nGegenüber dem Freitag gab es keine Verschiebungen im Ranking.",
+      "src": "CompaniesMarketcap",
+      "url": "https://companiesmarketcap.com/",
+      "t": "06:12"
+    },
+    {
+      "sub": "Goldkurs",
+      "h": "Gold erholt sich leicht und notiert bei rund 3.710 Dollar",
+      "s": "Am Montagmorgen gegen 06:12 Uhr deutscher Zeit lag der Goldpreis bei 3.710,49 US-Dollar je Feinunze, 0,51 Prozent über dem letzten offiziellen Fixing. Zum Börsenschluss am Freitag hatte das Edelmetall bei 3.732,06 US-Dollar notiert. Seit Jahresbeginn hat Gold rund 14,6 Prozent verloren.",
+      "l": "Der Preis notierte am Montagmorgen damit weiter unter dem Freitagschluss, gab aber langsamer nach als in der Vorwoche. Über die Woche hatte Gold rund 1,7 Prozent verloren. Das Allzeithoch von 5.405 US-Dollar stammt vom 29. Januar; derzeit liegt der Kurs rund 31 Prozent darunter.\n\nSilber notierte am Morgen bei 43,37 US-Dollar je Feinunze und gab damit gegenüber dem Freitagschluss von 43,84 Dollar nach. Für die weitere Entwicklung gilt als entscheidend, wie die großen Notenbanken ihre Zinspolitik ausrichten.",
+      "src": "GoldPrice.com",
+      "url": "https://www.goldprice.com/gold-price-today",
+      "t": "06:12"
+    },
+    {
+      "sub": "Bitcoin",
+      "h": "Bitcoin rutscht unter 48.000 Dollar ab",
+      "s": "Der Bitcoin-Kurs lag am Montagmorgen gegen 06:15 Uhr deutscher Zeit bei rund 47.270 US-Dollar, 2,4 Prozent unter dem Stand vom Vortag. Der Marktwert aller im Umlauf befindlichen Bitcoin betrug rund 951 Milliarden US-Dollar. Die Erholung von den kräftigen Verlusten der Vorwoche ist damit vorerst ins Stocken geraten.",
+      "l": "Im Tagesverlauf bewegte sich der Kurs zwischen rund 47.160 und 48.650 US-Dollar. Ein einzelner Auslöser für die Abwertung war zunächst nicht erkennbar.\n\nIn der Vorwoche hatte der Kurs nach der Zinserhöhung der US-Notenbank zeitweise bis auf rund 40.800 Dollar nachgegeben. Anschließend hatte sich der Bitcoin wieder etwas erholt, zuletzt aber erneut nachgegeben. Ob der Kurs sich über 48.000 Dollar stabilisieren kann, ist unter Marktbeobachtern umstritten.",
+      "src": "CoinDesk",
+      "url": "https://www.coindesk.com/price/bitcoin/",
+      "t": "06:15"
+    },
+    {
+      "sub": "Anthropic",
+      "h": "Kanadas Premier Carney trifft KI-Chefs von Anthropic und OpenAI",
+      "s": "Der kanadische Ministerpräsident Mark Carney hat am Rande des G20-Gipfels in Miami Gespräche mit den Chefs der führenden KI-Unternehmen geführt, darunter Anthropic-Chef Dario Amodei, OpenAI-Chef Sam Altman und Apple-Chef Tim Cook. Er wirbt für internationale Zusammenarbeit bei der Sicherheit und Regulierung von KI. Die US-Regierung lehnt die meisten Regulierungsforderungen ab.",
+      "l": "Carney sprach zuvor beim Business Roundtable vor rund 80 Konzernchefs, darunter Tim Cook, über Kanada als Investitionsstandort. Wie sein Büro mitteilte, traf er am Rande der Versammlung Amodei und Altman.\n\nEin Regierungsvertreter sagte, es gebe in den vergangenen 24 Stunden erhebliche Bewegung bei der Frage, wie die KI-Sicherheit in der Abschlusserklärung des Gipfels gestärkt werden könne. Die Erklärung soll am Dienstag verabschiedet werden. Carney verwies auch auf die zahlreichen Cyberangriffe der vergangenen Wochen als Argument für gemeinsame Regeln.",
+      "src": "CTV News",
+      "url": "https://www.ctvnews.ca/canada/article/carney-in-miami-for-g20-summit-hosted-by-trump-pushes-for-ai-safeguards/",
+      "t": "13:28"
+    },
+    {
+      "empty": true,
+      "sub": "Aktien allgemein",
+      "h": "Keine Meldungen zum Aktienhandel",
+      "s": "Die Börsen hatten am Wochenende geschlossen. Im Berichtszeitraum gab es daher keine Meldungen zum Aktienhandel."
+    }
+  ]
+}

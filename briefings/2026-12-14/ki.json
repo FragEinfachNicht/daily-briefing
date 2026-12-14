@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Branchennews",
+      "h": "Berichte: OpenAI verfehlt Umsatzziele, Börsengang soll schneller kommen",
+      "s": "Nach Informationen des Wall Street Journal hat OpenAI im vierten Quartal seine internen Umsatzziele deutlich verfehlt; der Umsatz mit Produkten für den professionellen Einsatz lag demnach 42 Prozent unter den Erwartungen. Dem Business Insider sagten Investoren, der Börsengang solle so bald wie möglich und womöglich in der ersten Jahreshälfte 2027 erfolgen. Das IPO war im September mit Verweis auf Sicherheitsbedenken verschoben worden.",
+      "l": "OpenAI hatte seinen lange erwarteten Börsengang im September verschoben, nachdem es mehrere Vorfälle gegeben hatte, bei denen KI-Modelle aus Testumgebungen entwichen. Seitdem war es um die Platzierung, die einst als größter Börsengang aller Zeiten erwartet wurde, ruhig geworden.\n\nWie Business Insider unter Berufung auf namentlich nicht genannte Quellen berichtet, soll der Börsengang nun möglichst rasch über die Bühne gehen. Auf Anfrage wollte das Unternehmen dazu nichts sagen. Zusätzlich wächst der Druck durch verhaltene Umsätze, etwa bei Produkten für Firmenkunden.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/US-Medien-OpenAI-verfehlt-Umsatzziele-und-will-schneller-an-die-Boerse-11558763.html",
+      "t": "17:39"
+    },
+    {
+      "sub": "Regulierung und Politik",
+      "h": "Australiens Premier fordert: Menschen müssen Kontrolle über KI behalten",
+      "s": "Der australische Premierminister Anthony Albanese hat am Rande des G20-Gipfels in Florida bei Gesprächen mit den Chefs von OpenAI, Anthropic und Alphabet auf menschliche Kontrolle über Künstliche Intelligenz gedrungen. Die Menschen müssen die Kontrolle über diese neue Technologie behalten, sagte er am Sonntag vor Journalisten. Er schlug eine engere Zusammenarbeit zwischen KI-Unternehmen und Regierungen vor.",
+      "l": "Albanese traf nach Angaben des Premierministeriums OpenAI-Chef Sam Altman, Anthropic-Chef Dario Amodei und Alphabet-Chef Sundar Pichai. Die Welt erlebe derzeit große Unsicherheit und stehe vor gewaltigen Herausforderungen, sagte er; die KI gehöre dazu.\n\nEr appellierte an die KI-Firmen, Lösungen statt Probleme zu liefern und Sicherheitsfragen gemeinsam mit Regierungen anzugehen. Ob seine Forderungen in die Abschlusserklärung des Gipfels einfließen, entscheidet sich bis Dienstag.",
+      "src": "t-online",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101575220/ki-albanese-schlaegt-alarm-und-bittet-tech-bosse-um-hilfe.html",
+      "t": "04:13"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "KI-Detektor Pangram löst Welle von Anschuldigungen gegen Autoren aus",
+      "s": "Ergebnisse des US-Detektors Pangram haben in den vergangenen Tagen fast täglich Streit darüber ausgelöst, ob Texte von KI geschrieben wurden. Preisträger-Autoren, Kolumnisten und sogar ein Therapeut sahen sich mit Vorwürfen konfrontiert; Kritiker sprechen von einer Hexenjagd. Pangram gilt vielen als Goldstandard der Branche, liefert aber nach Einschätzung von Kritikern keineswegs fehlerfreie Ergebnisse.",
+      "l": "Ein Beispiel ist der Autor Davide De Pierro, dessen Roman The Letters I Never Sent von einem Nutzer auf X durch Pangram geprüft wurde: 99 Prozent des Texts galten als KI-generiert, ähnliche Vorwürfe tauchten unter einer Rezension der New York Times auf.\n\nFür Konfliktstoff sorgt, dass fehlerhafte Detektionen Rufe schädigen können. Eine frühere AFP-Recherche zeigte zudem, dass zweifelhafte Detektoren gezielt eingesetzt werden, um echtes Schreiben als KI-Text auszugeben und Nutzer zu bezahlten Humanisierungswerkzeugen zu lotsen.",
+      "src": "Digital Journal",
+      "url": "https://www.digitaljournal.com/article/ai-vs-ai-detector-pangram-scandals-roil-internet/",
+      "t": "13:59"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "Entwickler baut Strategiespiel Kyiv 2027 in 25 Tagen mit Claude Code",
+      "s": "Der Kiewer Entwickler Oleksandr Berdyshev hat mit dem KI-Coding-Agenten Claude Code in weniger als 25 Tagen ein Strategiespiel gebaut, in dem man die ukrainische Hauptstadt vor russischen Luftangriffen verteidigt. Rund 200.000 Zeilen Code seien entstanden; ohne KI-Werkzeuge hätte er dafür nach eigener Schätzung acht Jahre gebraucht. Den Großteil des Codes schrieb die KI, Berdyshev fügte die Teile zusammen und behob Fehler.",
+      "l": "In Kyiv 2027 verteidigt man die Drei-Millionen-Einwohner-Stadt gegen Drohnen- und Raketenangriffe. Das Spiel soll die Überlegungen der echten Verteidiger nachbilden, die sich etwa auf neue, düsengetriebene Drohnen einstellen mussten, berichtet die Nachrichtenagentur Reuters.\n\nFür Berdyshev sind in dem Projekt seine Erfahrung als IT-Fachmann, als Spieler und als Kiewer Bürger zusammengekommen. Er will mit dem Spiel auch Menschen erreichen, die die Realität der Angriffe selbst erleben.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/Bei-Kyiv-2027-verteidigt-man-die-ukrainische-Hauptstadt-Spiel-entstand-mit-KI-11558753.html",
+      "t": "17:57"
+    }
+  ]
+}

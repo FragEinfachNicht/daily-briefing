@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Welche Karten müssen umgedreht werden?",
+      "s": "Vier Karten liegen vor Ihnen. Auf der Vorderseite der Karten stehen ein A, ein K, eine 4 und eine 7. Jede Karte trägt auf der Vorderseite einen Buchstaben oder eine Zahl und auf der Rückseite jeweils das andere, also bei einer Buchstabenkarte eine Zahl und umgekehrt. Behauptet wird: Wenn auf der Vorderseite einer Karte ein Vokal steht, dann steht auf ihrer Rückseite eine gerade Zahl. Welche Karten müssen Sie umdrehen, um zu prüfen, ob die Behauptung stimmt?",
+      "sol": "Sie müssen die Karten A und 7 umdrehen. Bei Karte A ist die Behauptung direkt betroffen: Steht auf der Rückseite eine ungerade Zahl, ist sie widerlegt. Bei Karte 7 muss geprüft werden, ob auf der Rückseite kein Vokal steht, denn stünde dort ein Vokal, wäre die Behauptung ebenfalls falsch. Die Karte K braucht man nicht umzudrehen, weil die Behauptung nichts über Konsonanten sagt. Auch Karte 4 nicht, denn die Behauptung sagt nichts darüber, was auf der Rückseite einer Karte mit gerader Zahl steht."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Wie schnell fährt der Radfahrer im Durchschnitt?",
+      "s": "Ein Radfahrer fährt einen Berg hinauf und anschließend auf derselben Strecke wieder hinunter. Bergauf schafft er 10 km/h, bergab 30 km/h, ohne eine Pause einzulegen. Was ist seine Durchschnittsgeschwindigkeit für die gesamte Strecke?",
+      "sol": "Die Durchschnittsgeschwindigkeit beträgt 15 km/h. Viele antworten spontan 20 km/h, das arithmetische Mittel, das hier aber falsch ist. Richtig gerechnet: Der Durchschnitt ergibt sich aus der Gesamtstrecke geteilt durch die Gesamtzeit. Bei der Strecke d braucht er bergauf d/10 Stunden und bergab d/30 Stunden, zusammen also d/10 plus d/30 gleich 4d/30 Stunden. Die Gesamtstrecke ist 2d, damit ergibt sich 2d geteilt durch 4d/30 gleich 15 km/h. Probe mit d gleich 30 km: bergauf 3 Stunden, bergab 1 Stunde, insgesamt 60 Kilometer in 4 Stunden, also ebenfalls 15 km/h."
+    }
+  ]
+}

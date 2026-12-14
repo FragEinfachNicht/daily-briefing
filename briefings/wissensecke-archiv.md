@@ -88,3 +88,7 @@
 2026-12-13 | Schokolade war jahrtausendelang ein Getränk
 2026-12-13 | Russland umfasst elf Zeitzonen
 2026-12-13 | In der Antarktis brodelt in einem Vulkan ein dauerhafter Lavasee
+2026-12-14 | Ein Lichtjahr ist eine Entfernung, keine Zeitangabe
+2026-12-14 | Das Wort Bank stammt vom italienischen Wort banca für Tisch
+2026-12-14 | Der erste Mobilfunkanruf wurde 1973 von Martin Cooper getätigt
+2026-12-14 | Pinguine leben in freier Wildbahn nur auf der Südhalbkugel

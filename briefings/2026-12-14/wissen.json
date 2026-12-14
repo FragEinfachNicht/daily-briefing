@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "sub": "Astronomie",
+      "h": "Ein Lichtjahr ist eine Entfernung, keine Zeitangabe",
+      "s": "Das Lichtjahr bezeichnet die Strecke, die Licht in einem Jahr zurücklegt, rund 9,5 Billionen Kilometer. Astronomen nutzen es, um Entfernungen zu Sternen und Galaxien anzugeben. Trotz des Wortes Jahr ist ein Lichtjahr also keine Zeitspanne, sondern eine Distanz."
+    },
+    {
+      "sub": "Wirtschaft",
+      "h": "Das Wort Bank stammt vom italienischen Wort banca für Tisch",
+      "s": "Das Wort Bank geht auf das italienische banca zurück, das Tisch oder Bank bezeichnet. Im Mittelalter wechselten Geldhändler auf solchen Bänken auf den Märkten italienischer Städte ihre Münzen. Ging ein Geldwechsler pleite, wurde seine Banca der Überlieferung nach zerschlagen, daher stammt auch das Wort Bankrott."
+    },
+    {
+      "sub": "Technik",
+      "h": "Der erste Mobilfunkanruf wurde 1973 von Martin Cooper getätigt",
+      "s": "Am 3. April 1973 rief der Motorola-Ingenieur Martin Cooper mit einem Prototyp des Mobiltelefons DynaTAC sein Gegenüber bei der Konkurrenzfirma Bell an. Das Gerät wog rund ein Kilogramm und erlaubte eine Sprechzeit von etwa 30 Minuten. Das erste kommerzielle Mobilfunknetz startete erst zehn Jahre später."
+    },
+    {
+      "sub": "Natur",
+      "h": "Pinguine leben in freier Wildbahn nur auf der Südhalbkugel",
+      "s": "Keine Pinguinart kommt in der Nordhalbkugel in freier Wildbahn vor. Nur der Galápagos-Pinguin streift bis an den Äquator, bleibt aber auf der Südhalbkugel. Möglich machen das kalte Meeresströmungen, die auch in tropischen Breiten genug Nahrung bieten."
+    }
+  ]
+}
