@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "KI-Agent findet HDCP-Schlüssel: Kopierschutz für HDMI kompromittiert",
+      "s": "Der Sicherheitsforscher Xusheng Li hat mit einem KI-Agenten geheime Schlüssel des HDMI-Kopierschutzes HDCP aus der Firmware handelsüblicher Monitore herausgelesen. Aus 814 Firmware-Dateien von 303 Monitor Modellen, darunter mehr als 30 Marken, sammelte der Agent je 12 geheime HDCP-Schlüssel. Mit ihnen ließen sich geschützte Inhalte entschlüsseln.",
+      "l": "Li, der bei der Firma Vector 35 arbeitet, wollte ursprünglich nur prüfen, ob Monitore heimlich melden, was Nutzer auf ihnen anschauen. Bei der Suche stieß sein KI-Agent stattdessen auf die langfristig gültigen Geräteschlüssel von HDCP, dem Kopierschutz, der Videosignale über HDMI verschlüsselt. Die Hersteller Samsung und LG waren unter den betroffenen Modellen am häufigsten vertreten.\n\nUm die Schlüssel in Aktion zu zeigen, baute der Forscher eine Schaltung auf einem FPGA-Entwicklungsboard nach, die sich wie ein Monitor ausgibt. Damit gelang es, geschützte Streams zu entschlüsseln, darunter Filme von Netflix in 4K-Auflösung. Das Risiko für die Industrie: Werden die kompromittierten Schlüssel gesperrt, trifft es unter Umständen auch unzählige rechtmäßig hergestellte Geräte der Nutzer.",
+      "src": "WinFuture",
+      "url": "https://winfuture.de/news,163304.html",
+      "t": "08:28"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Großbritannien macht russischem Geheimdienst Cyberangriff auf Energiesektor zum Vorwurf",
+      "s": "Die britische Regierung beschuldigt den russischen Geheimdienst FSB, hinter einem Cyberangriff auf den Energiesektor des Landes gesteckt zu haben. Es sei der erste vom russischen Staat initiierte Angriff dieser Art auf britische Energieinfrastruktur gewesen, erklärte Premierminister Burnham am Montag, 14. Dezember. Gegen die für den Angriff verantwortliche Einheit wurden Sanktionen verhängt.",
+      "l": "Ziel des Angriffs im Juni war laut Regierung ein kleineres Unternehmen im Energiesektor, die Folgen blieben begrenzt. Als Verantwortliche nannte London die Cyber-Einheit Center 16 des FSB, gegen die jetzt Sanktionen verhängt wurden. Der Angriff ähnelt nach britischen Angaben einem Angriff auf das polnische Energiesystem im Dezember 2025.\n\nMoskau wies die Vorwürfe zurück und sprach von erfundenen Behauptungen. Staatsminister Dan Jarvis versicherte, die Versorgungssicherheit sei nicht gefährdet gewesen. Die Regierung kündigte an, kritische Infrastruktur weiter gegen staatliche Cyberangriffe zu härten.",
+      "src": "tagesschau.de",
+      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
+      "t": "13:51"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "Störung bei Meta: WhatsApp, Instagram und Facebook zeitweise ausgefallen",
+      "s": "Am Montagmorgen kam es zu einer weltweiten Störung der Meta-Dienste WhatsApp, Instagram und Facebook. Ab kurz vor 6 Uhr deutscher Zeit häuften sich Meldungen ausgefallener Dienste, um 6:45 Uhr waren allein für WhatsApp mehr als 8.000 Störungsmeldungen eingegangen. Bis zum Vormittag waren die Dienste laut Anbieter wieder erreichbar.",
+      "l": "Auf der Plattform Allestörungen.de gingen in der Spitze rund 8.000 Meldungen für WhatsApp und etwa 5.000 für Instagram ein, für Facebook rund 500. Auch in den USA häuften sich die Berichte, dort waren es zeitweise mehr als 32.900 Meldungen für Instagram. Betroffen waren Nutzer in mehreren Ländern.\n\nDie Probleme betrafen vor allem den Versand von Nachrichten und das Aktualisieren des Feeds. Auch Metas KI-Assistent Muse war zeitweise nicht erreichbar. Das Unternehmen selbst äußerte sich zunächst nicht ausführlich zu der Ursache.",
+      "src": "teltarif.de",
+      "url": "https://www.teltarif.de/meta-facebook-instagram-whatsapp-szoerung/news/108519.html",
+      "t": "10:45"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "Azure-Ausfälle in 37 Regionen: Microsoft setzt Software-Auslieferung vorsorglich aus",
+      "s": "Seit dem Sonntagabend laufen in der Microsoft-Cloud Azure weltweit Ausfälle in 37 Regionen, darunter Germany North und Germany West Central. Betroffen sind unter anderem Storage, virtuelle Maschinen, Key Vault und SQL-Dienste. Microsoft führt das Problem auf eine Speicherbeschädigung im Host-Agenten zurück und hat die Bereitstellung neuer Software vorsorglich ausgesetzt.",
+      "l": "Die Störungen begannen am Sonntag gegen 19:00 Uhr deutscher Zeit und betrafen nach Angaben von Microsoft auch alle vier australischen Azure-Regionen. Betroffene Dienste meldeten Fehler bei Speicheroperationen, bei virtuellen Maschinen sowie bei Datenbankdiensten wie SQL und Cosmos DB.\n\nInzwischen sind nach Microsoft-Angaben rund 80 Prozent der betroffenen virtuellen Maschinen wiederhergestellt. Die Ursache liegt demnach in einer Speicherbeschädigung im Agenten RDAgent auf den Hostsystemen. Bis zur vollständigen Bereinigung hält der Konzern die automatische Auslieferung neuer Softwareversionen an, um weitere Ausfälle zu vermeiden.",
+      "src": "Borncity",
+      "url": "https://www.borncity.com/news/azure-stoerung-microsoft-meldet-ausfaelle-in-37-regionen-weltweit/",
+      "t": "04:48"
+    }
+  ]
+}

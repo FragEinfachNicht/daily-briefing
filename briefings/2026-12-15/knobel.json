@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Das Pferderennen des Scheichs",
+      "s": "Ein Scheich verspricht seinen beiden Söhnen sein gesamtes Erbe unter einer Bedingung: Sie sollen ein Rennen zwischen zwei Städten reiten, und den Lohn bekommt derjenige, dessen Pferd als letztes im Ziel ankommt. Die Söhne reiten tagelang langsam, weil keiner von ihnen gewinnen will. Schließlich rät ihnen ein Weiser etwas. Kurz darauf rasen beide mit voller Geschwindigkeit ins Ziel. Was hat der Weise geraten?",
+      "sol": "Der Weise riet ihnen, die Pferde zu tauschen. Jeder Sohn sitzt jetzt auf dem Pferd des anderen. Da das Erbe an das Pferd geht, das zuletzt ankommt, will jeder Sohn, dass das Pferd, auf dem er selbst sitzt, also das fremde Pferd, möglichst schnell ins Ziel reitet. Denn sein eigenes Pferd, das der Bruder reitet, kommt dann automatisch später an. Deshalb rasen beide los, und der Wettbewerb ist entschieden."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Setze Plus und Minus: 123456789 ergibt 100",
+      "s": "Die Ziffern 1 bis 9 stehen in dieser Reihenfolge hintereinander: 123456789. Ohne die Reihenfolge zu ändern, sollen Plus- und Minuszeichen dazwischengesetzt werden, bis herauskommt 100. Mehrstellige Zahlen sind erlaubt, und es muss nicht zwischen jedem Zahlenpaar ein Zeichen stehen. Zum Beispiel ergibt 12+34+56 nur 102, was noch nicht passt. Welche Zeichenkombination ergibt genau 100?",
+      "sol": "Eine Lösung ist 123-45-67+89: 123-45 ergibt 78, 78-67 ergibt 11, und 11+89 ergibt 100. Eine andere Lösung ist 1+2+3-4+5+6+78+9: 1+2+3 ergibt 6, 6-4 ergibt 2, 2+5 ergibt 7, 7+6 ergibt 13, 13+78 ergibt 91, und 91+9 ergibt 100. Beide Wege halten die Reihenfolge der Ziffern 1 bis 9 ein."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "sub": "Natur",
+      "h": "Kein Zebra hat das gleiche Streifenmuster wie ein anderes",
+      "s": "Das Streifenmuster jedes Zebras ist einmalig, wie ein Fingerabdruck. Auch bei direkt verwandten Tieren aus derselben Herde unterscheiden sich die Muster in Anzahl, Breite und Verlauf der Streifen. Forscher nutzen die Muster deshalb, um einzelne Tiere in Herden wiederzuerkennen."
+    },
+    {
+      "sub": "Tiere",
+      "h": "Elefanten können nicht springen",
+      "s": "Elefanten sind die einzigen landgängigen Säugetiere, die grundsätzlich nicht springen können. Ihr Gewicht und die Bauweise ihrer Beine erlauben keine Sprungphase, in der alle vier Beine gleichzeitig vom Boden abheben. Selbst im Schritt lassen sie immer mindestens ein Bein am Boden."
+    },
+    {
+      "sub": "Körper",
+      "h": "Das Gehirn wiegt rund zwei Prozent, verbraucht aber etwa 20 Prozent der Körperenergie",
+      "s": "Das menschliche Gehirn macht nur rund zwei Prozent des Körpergewichts aus, verbraucht aber etwa 20 Prozent des Kalorienbedarfs. Ein großer Teil der Energie fließt in den Unterhalt der Nervenzellen und ihrer Verbindungen. Deshalb arbeitet das Gehirn auch im Schlaf auf hohem Energieniveau weiter."
+    },
+    {
+      "sub": "Geschichte",
+      "h": "Die Freiheitsstatue war ursprünglich kupferfarben und wurde erst durch Oxidation grün",
+      "s": "Die New Yorker Freiheitsstatue glänzte bei ihrer Einweihung im Jahr 1886 kupferfarben. Die Hülle aus rund zweieinhalb Millimeter dünnem Kupferblech oxidierte in den folgenden Jahrzehnten und überzog sich mit der typischen grünen Patina. Diese Schicht schützt das Metall bis heute vor weiterer Korrosion."
+    }
+  ]
+}

@@ -92,3 +92,7 @@
 2026-12-14 | Das Wort Bank stammt vom italienischen Wort banca für Tisch
 2026-12-14 | Der erste Mobilfunkanruf wurde 1973 von Martin Cooper getätigt
 2026-12-14 | Pinguine leben in freier Wildbahn nur auf der Südhalbkugel
+2026-12-15 | Kein Zebra hat das gleiche Streifenmuster wie ein anderes
+2026-12-15 | Elefanten können nicht springen
+2026-12-15 | Das Gehirn wiegt rund zwei Prozent, verbraucht aber etwa 20 Prozent der Körperenergie
+2026-12-15 | Die Freiheitsstatue war ursprünglich kupferfarben und wurde erst durch Oxidation grün

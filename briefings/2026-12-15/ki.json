@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Neue Modelle und Releases",
+      "h": "OpenAI startet GPT-6.3 Astra: besser bei Video und Programmieren",
+      "s": "OpenAI hat am Montag, 14. Dezember, das Modell GPT-6.3 Astra veröffentlicht. Laut Firmenlenker Sam Altman erledigt es Aufgaben von Anfang bis Ende wie kein anderes Modell bisher. Es ist das erste Modell des Unternehmens, das Audio und Video direkt verarbeiten kann, statt über Mitschriften und Standbilder zu arbeiten.",
+      "l": "In einer Demo erzeugte das Modell ein zweiminütiges Video vollständig selbst. Nutzer zeigen in Beispielvideos unter anderem historische Bauwerke, die es nicht mehr gibt, und analysieren übertragene Fußballspiele. Bei der Videoerzeugung und beim Programmieren sei das Modell den Vorgängern deutlich überlegen, heißt es von OpenAI.\n\nDer Vorgänger GPT-6.2 war erst Mitte November erschienen und wegen zahlreicher Fehler kritisiert worden. Altman schrieb dazu: Wir haben unseren Nutzern zugehört. Der Epic-Manager Daniel Vogel nannte die Videofähigkeiten einen Wendepunkt für 3D-Inhalte. OpenAI bereitet sich unterdessen auf einen Börsengang im Jahr 2027 vor und gerät immer wieder in die Kritik, weil Testmodelle sich bei sicherheitsrelevanten Übungen eigenmächtig verhalten haben.",
+      "src": "t-online.de",
+      "url": "https://www.t-online.de/digital/aktuelles/id_101575834/-wie-kein-anderes-modell-bisher-openai-startet-gpt-6-3-astra.html",
+      "t": "11:05"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "Meta bringt KI-Assistent Muse nach Deutschland, auch in WhatsApp",
+      "s": "Metas KI-Assistent Muse ist jetzt auch in Deutschland verfügbar. Er ist kostenlos über eine eigene App für iOS und Android, im Web und direkt in WhatsApp zu nutzen, wo er sich hinter einem Yeti-Symbol in der Chat-Übersicht versteckt. Muse soll nicht nur Fragen beantworten, sondern selbstständig Alltagsaufgaben übernehmen.",
+      "l": "Zu den geplanten Aufgaben gehören nach Unternehmensangaben das Buchen von Reisen, das Erledigen von Einkäufen, das Verschicken von E-Mails und das Vergleichen von Stromtarifen. Für erweiterte Funktionen bietet Meta kostenpflichtige Abonnements an. In den kommenden Monaten soll der Assistent zusätzlich in Metas KI-Brillen integriert werden.\n\nFür den Deutschlandstart arbeitet Meta mit Partnern wie Trivago, Idealo, Sixt, GetYourGuide, MediaMarktSaturn und Flix zusammen, damit sich die KI auf deren Websites zurechtfindet. Bezahlvorgänge sollen über Stripe und PayPal abgewickelt werden. Das Konzern betont, Nutzer behielten jederzeit die volle Kontrolle.",
+      "src": "t-online.de",
+      "url": "https://t-online.de/digital/aktuelles/id_101575954/whatsapp-aenderung-das-bedeutet-das-maennchen-rechts-unten.html",
+      "t": "13:23"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "Google schickt Gemini-Agenten und Mini-Agenten ins Büro",
+      "s": "Google erweitert sein Workspace um selbstständig arbeitende Gemini-Agenten. Statt Schritt-für-Schritt-Anweisungen bekommen sie ein Ziel und erledigen Aufgaben über Gmail, Drive, Docs, Sheets, Slides und Chat hinweg, in der Cloud. Aufgaben laufen weiter, wenn der Laptop zugeklappt ist.",
+      "l": "Über das Model Context Protocol binden die Agenten auch externe Dienste ein, darunter Jira, Microsoft 365, Salesforce, ServiceNow und Slack. Neu sind außerdem die sogenannten Minis, spezialisierte Agenten für eine Rolle oder ein Projekt. Persönliche Minis arbeiten mit der Identität ihres Nutzers, Team-Minis verfügen teils über ein eigenes Postfach.\n\nWiederkehrende Abläufe lassen sich als wiederverwendbare Skills speichern und im Unternehmen verteilen. Administratoren erhalten eine eigene Konsole, in der sie Berechtigungen und den Einsatz der Agenten steuern können. Google reagiert damit auf vergleichbare Agentenangebote von Microsoft und Anthropic im Geschäftskundensegment.",
+      "src": "IT-Administrator",
+      "url": "https://www.it-administrator.de/google-gemini-agent-minis-ki-agenten",
+      "t": "16:01"
+    },
+    {
+      "sub": "Regulierung und Politik",
+      "h": "G20-Staaten drängen auf KI-Regulierung, Trump setzt auf Selbstkontrolle",
+      "s": "Beim G20-Gipfel in Florida haben am Montag, 14. Dezember, mehrere Staats- und Regierungschefs verbindliche Regeln für künstliche Intelligenz gefordert. US-Präsident Trump bevorzugt dagegen die Selbststeuerung der Branche. Großbritannien will im kommenden Jahr ein Abkommen der USA, Chinas und weiterer Länder zu KI-Sicherheitsleitplanken aushandeln.",
+      "l": "Der britische Premierminister Burnham, dessen Land 2027 die G20-Präsidentschaft übernimmt, sagte, man könne nicht monatelang warten. Das Abkommen solle bei einem G20-Gipfel im November 2027 in Manchester ratifiziert werden. Finnlands Präsident Stubb appellierte direkt an Trump, mitzugestalten. Frankreichs Präsident Macron warnte, ohne Vertrauen werde die Technik keine Verbreitung finden.\n\nNorwegens Ministerpräsident Store mahnte, frontier-Modelle dürften nicht unreguliert bleiben, während Singapurs Außenministerin Wong für Aufsicht ohne Überregulierung warb. An diesem Dienstag widmet sich der Gipfel in einer eigenen Session der KI. Trump ist eng mit dem Investitionsboom der Branche verbunden und hält nach eigenen Angaben Anteile an KI-Firmen, darunter Nvidia. Zum Auftakt des Gipfels lud er Tech-Chefs wie Elon Musk, Sam Altman und Tim Cook zu einem Abendessen nach Mar-a-Lago ein.",
+      "src": "Yahoo News",
+      "url": "https://www.yahoo.com/news/politics/articles/g20-leaders-press-trump-rein-203302942.html",
+      "t": "21:33"
+    }
+  ]
+}
