@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Vier Verdächtige, ein Täter: Wer lügt?",
+      "s": "In einem Museum ist nachts ein Medaillon gestohlen worden. Vier Wächter waren im Dienst, die Polizei weiß, dass genau einer von ihnen der Täter ist. Die Wächter sagen aus: Anna: „Es war Ben.“ Ben: „Es war Dora.“ Cem: „Ich war es nicht.“ Dora: „Ben lügt.“ Genau eine dieser vier Aussagen ist wahr. Wer ist der Täter?",
+      "sol": "Angenommen, Ben wäre der Täter, wären Annas Aussage (es war Ben) wahr, Cems Aussage (ich war es nicht) wahr und Doras Aussage (Ben lügt) falsch, das wären zwei wahre Aussagen. Angenommen, Dora wäre die Täterin, wären Bens Aussage wahr und Doras Aussage falsch, ebenfalls mindestens zwei wahre Aussagen mit Annas Aussage. Prüft man Anna als Täterin, wären Bens Aussage falsch, Cems Aussage wahr und Doras Aussage wahr, also zwei wahre. Nur wenn Cem der Täter ist, gilt: Annas Aussage (Ben) ist falsch, Bens Aussage (Dora) ist falsch, Cems Aussage (ich war es nicht) ist falsch und Doras Aussage (Ben lügt) ist wahr. Genau eine Aussage ist wahr, also ist Cem der Täter."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Wie groß ist der Winkel zwischen den Uhrzeigern um 3:40 Uhr?",
+      "s": "Eine ganz normale Analoguhr zeigt 3:40 Uhr. Wie groß ist der kleinere Winkel zwischen Stundenzeiger und Minutenzeiger zu diesem Zeitpunkt?",
+      "sol": "Der Minutenzeiger steht bei der 8, also bei 8 mal 30 Grad gleich 240 Grad. Der Stundenzeiger ist um 3:40 Uhr schon 40 Minuten über die 3 hinaus gewandert: Er steht bei 3 mal 30 Grad plus 40 mal 0,5 Grad gleich 90 plus 20 gleich 110 Grad. Der Abstand beider Zeiger beträgt 240 minus 110 gleich 130 Grad. Da 130 Grad kleiner als 180 Grad ist, ist 130 Grad der kleinere Winkel."
+    }
+  ]
+}

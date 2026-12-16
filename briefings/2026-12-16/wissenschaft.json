@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "sub": "Raumfahrt und Natur",
+      "h": "ESA beschließt Einstieg in eigene bemannte Raumfahrt",
+      "s": "Die Europäische Weltraumorganisation ESA will künftig eigenständig Astronauten ins All bringen. Auf einer Ministerkonferenz in Rom stimmten die Mitgliedstaaten einem ersten Schritt zu, dafür wurden 260 Millionen Euro umgewidmet. Ziel ist ein erster europäischer Astronautenflug bis 2036, das Gesamtprogramm wird auf etwa zehn Milliarden Euro über zehn Jahre geschätzt.",
+      "l": "ESA-Generaldirektor Josef Aschbacher nannte den Beschluss historisch. Europa sei heute Passagier in der Raumfahrt, es müsse auf den Pilotensitz, sagte er. Zunächst fließen 100 Millionen Euro in Studien für Raumkapseln und 100 Millionen in robotische Mondmissionen. Bundesforschungsministerin Dorothee Bär sprach von einer starken Botschaft aus Europa.\n\nHintergrund ist die Neuausrichtung der NASA unter US-Präsident Donald Trump: Washington hat die gemeinsame Mondstation Lunar Gateway gestrichen, womit Verträge über rund 790 Millionen Euro entwertet wurden. Ob und wie das bemannte Programm vollständig finanziert wird, entscheidet die nächste Ministerkonferenz 2028.",
+      "src": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html",
+      "t": "17:32"
+    },
+    {
+      "sub": "Raumfahrt und Natur",
+      "h": "NASA-Sonde IMAP entdeckt unbekannte Struktur am Rand des Sonnensystems",
+      "s": "Die NASA-Sonde IMAP hat in ihrem ersten halben Missionsjahr eine bislang unbekannte Struktur am Rand der Heliosphäre entdeckt. Die dünnen, fadenartigen Formationen tauchen in den ersten Messdaten auf, die die Sonde zur Erde schickt. Die Grenze der Heliosphäre ist demnach deutlich welliger und veränderlicher als gedacht.",
+      "l": "IMAP kartiert die Grenzregion des Sonnensystems über energieneutrale Atome, die bei Wechselwirkungen des Sonnenwinds mit dem interstellaren Medium entstehen. Das Team um David McComas von der Princeton University will in den kommenden Monaten klären, ob die Struktur mit dem Materialfluss wandert. Bliebe sie stabil, wäre das McComas zufolge eine noch größere Entdeckung.\n\nDie Heliosphäre schützt das Sonnensystem vor einem Teil der kosmischen Strahlung. Die ersten Ergebnisse sind noch nicht in einer begutachteten Studie erschienen, sondern auf einer Fachkonferenz vorgestellt worden.",
+      "src": "Engadget",
+      "url": "https://www.engadget.com/science/space/nasa-imap-reveals-heliosphere-filament-2347525.html",
+      "t": "05:43"
+    },
+    {
+      "sub": "Forschung und Entdeckungen",
+      "h": "Astronomen weisen auf Saturnmond Titan erstmals Methanimin nach",
+      "s": "Forschern ist erstmals der Nachweis von Methanimin in der Atmosphäre des Saturnmonds Titan gelungen. Die organische Verbindung gilt als Vorstufe von Aminosäuren und Nukleobasen und damit als Baustein des Lebens. Das Team um Alexander Thelen vom Caltech nutzte Daten des Radioteleskopverbunds ALMA.",
+      "l": "Methanimin war auf Titan bereits seit der Cassini-Mission vermutet worden, entziehen konnte sich der Stoff bislang dem direkten Nachweis. Die Studie ist in der Fachzeitschrift The Astrophysical Journal Letters erschienen.\n\nTitan ist mit rund 5.150 Kilometern Durchmesser der zweitgrößte Mond des Sonnensystems. Unter seiner dichten Stickstoffatmosphäre, in der es minus 179 Grad kalt ist, gibt es Seen aus flüssigem Methan und Ethan. Der Nachweis solcher Verbindungen stützt die Annahme, dass organische Bausteine auch ohne Biologie entstehen können.",
+      "src": "Berliner Zeitung",
+      "url": "https://www.berliner-zeitung.de/article/saturnmond-titan-forscher-entdecken-vorstufe-von-bausteinen-des-lebens-10704349",
+      "t": "13:57"
+    },
+    {
+      "sub": "Umwelt und Klima",
+      "h": "Studie: Schwächerer Golfstrom kühlt Europa bis 2100 kaum ab",
+      "s": "Ein Zusammenbruch der Atlantikströmung AMOC würde Europa bis zum Jahr 2100 nicht in eine neue Eiszeit stürzen. Das schreibt ein Forschungsteam der Universität Hamburg und des Max-Planck-Instituts für Meteorologie in der Fachzeitschrift Nature. Merklich kälter würde es demnach nur in Irland, Großbritannien und Island, für Deutschland ändert sich wenig.",
+      "l": "Die Atlantische Umwälzzirkulation, kurz AMOC, transportiert Wärme in den Norden. In Klimadebatten taucht immer wieder die Befürchtung auf, ihr Versagen könnte Europa trotz der globalen Erwärmung abkühlen, wie im Spielfilm The Day After Tomorrow.\n\nDie Studie kommt zu dem Ergebnis, dass die abkühlende Wirkung einer schwächeren AMOC regional begrenzt bleibt und den Klimawandel in Mitteleuropa nicht ausbremsen kann. Auch wenn sich der Strömungswandel messbar verstärkt, bleibt Europa bis 2100 ein vom Klimawandel geprägter Kontinent.",
+      "src": "Berliner Zeitung",
+      "url": "https://www.berliner-zeitung.de/article/golfstrom-bricht-ein-forscher-nennen-drei-laender-in-europa-denen-trotz-klimawandel-echte-kaelte-droht-10705340",
+      "t": "16:12"
+    },
+    {
+      "sub": "Umwelt und Klima",
+      "h": "Hohe Tropenwolken heizen die Erde zusätzlich auf",
+      "s": "Hohe Wolken in den Tropen verstärken die globale Erwärmung noch zusätzlich. Das berichtet ein Team der Universität Hamburg in der Fachzeitschrift Nature Geoscience. Steigen die Temperaturen, bedecken dichte hohe Wolken tagsüber eine kleinere Fläche und kühlen die Erde dort weniger, als bislang in Klimamodellen angenommen.",
+      "l": "Hohe Wolken mit Gipfeln bis rund zwölf Kilometern Höhe reflektieren tagsüber viel Sonnenlicht nach oben, strahlen nachts aber auch Wärme zurück Richtung Boden. Ob sie insgesamt kühlen oder erwärmen, hängt stark davon ab, wie viel Fläche sie tagsüber bedecken.\n\nDas Forschungsteam um Jakob Deutloff nutzte hochauflösende Klimamodelle, die einzelne Wolken von fünf bis 15 Kilometern Größe auflösen können, und verglich sie mit Satellitendaten. Beide zeigen: In wärmerer Umgebung verdichten sich die hohen Wolken nachts, tagsüber schrumpft ihre Fläche. Das führt zu einer zusätzlichen Erwärmung der Erdoberfläche.",
+      "src": "scinexx",
+      "url": "https://www.scinexx.de/news/geowissen/hohe-tropenwolken-heizen-die-erde-zusaetzlich-auf/",
+      "t": "11:19"
+    },
+    {
+      "sub": "Medizin und Gesundheit",
+      "h": "Erster mRNA-Grippeimpfstoff steht vor Zulassung in der EU",
+      "s": "In der Europäischen Union könnte erstmals ein Grippeimpfstoff auf mRNA-Basis zugelassen werden. Der Ausschuss für Humanarzneimittel der EMA hat dem Präparat mRNA-1010 am 10. Dezember eine Empfehlung erteilt. Zulassung vorgeschlagen ist für Personen ab 50 Jahren, in den USA ist der Impfstoff bereits seit August 2026 zugelassen.",
+      "l": "mRNA-1010 ist ein dreifacher Impfstoff gegen die Grippevarianten H1N1, H3N2 und B/Victoria. Die mRNA enthält Bauanleitungen für das Hüllprotein Hämagglutinin der Viren, das das Immunsystem zur Abwehr anregt.\n\nDie Wirksamkeit wurde in einer Phase-III-Studie mit mehr als 40.000 Erwachsenen geprüft. mRNA-Impfstoffe lassen sich schneller an neue Virusvarianten anpassen als klassische Impfstoffe, die in Hühnereiern produziert werden. Ein endgültiges Okay der EU-Kommission gilt als Formsache.",
+      "src": "Gesund.at",
+      "url": "https://www.gesund.at/daily-doc-news/erster-m-rna-grippeimpfstoff-vor-eu-zulassung/2738",
+      "t": "09:29"
+    }
+  ]
+}

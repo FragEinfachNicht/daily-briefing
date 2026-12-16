@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "KI-Angriffe auf Microsoft-Lücke: Dutzende US-Regierungsseiten kompromittiert",
+      "s": "Ein Angriff, der von einer künstlichen Intelligenz gesteuert wird, hat Dutzende Server von US-Behörden kompromittiert. Ausgenutzt wurde eine im Dezember geschlossene Lücke in Microsofts ASP.NET-Framework, die eine Fernausführung von Code ohne Anmeldung erlaubt. Sicherheitsfirmen sprechen von einem neuartigen, hochautomatisierten Angriffsmuster.",
+      "l": "Die Angreifer nutzten laut dem Sicherheitsunternehmen Infrawatch ein KI-Framework namens ARTEX, das binnen 13 Stunden 928 Aufgaben ausführte und Exploits für mehrere Schwachstellen erzeugte. Auf mehr als 80 Webseiten von US-Behörden installierten die Täter Web-Shells, 31 Server standen laut Infrawatch zeitweise vollständig unter ihrer Kontrolle. Das Unternehmen SOCRadar zählte 50 Web-Shells auf 92 Servern von 78 Organisationen.\n\nDie Lücke mit der Kennung CVE-2026-142748 war im Dezember-Patchday geschlossen worden und erreicht auf der CVSS-Skala 9,8 von 10 Punkten. Nach Angaben der US-Regierung waren keine militärischen Systeme betroffen.",
+      "src": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/",
+      "t": "08:53"
+    },
+    {
+      "sub": "Hardware und Chips",
+      "h": "Nvidia stoppt Lieferungen von KI-Chips nach China trotz Exporterlaubnis",
+      "s": "Nvidia hat nach Angaben von Reuters die Lieferungen mehrerer KI-Chips nach China ausgesetzt, obwohl sie den US-Exportregeln entsprechen. Betroffen sind unter anderem die Modelle L20, RTX Pro 5000 und RTX Pro 6000D, zusätzlich stornierte das Unternehmen Auslieferungen des RTX Pro 5500. Der Schritt fällt in eine Phase, in der US-Behörden wegen mutmaßlich umgeleiteter Chips gegen den Konzern ermitteln.",
+      "l": "Die Kehrtwende kommt überraschend: Erst vor zwei Wochen hatte Firmenchef Jensen Huang den Verkauf nach China verteidigt. Ende November hatten die USA zudem neue Kontrollen für Chip-Exporte eingeführt, die unter anderem Standortdaten verlangen.\n\nNvidia betonte, es habe alle geltenden Gesetze eingehalten. Die USA hatten frühere Spitzenchips wie die H20-Serie gar nicht erst nach China gelassen, die nun ausgesetzten Modelle waren bewusst abgeschwächte Versionen für den chinesischen Markt.",
+      "src": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "t": "16:11"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "Autoindustrie veröffentlicht Eclipse S-CORE 1.0 als Open-Source-Plattform",
+      "s": "Mehr als 30 Automobilhersteller und Zulieferer haben die Version 1.0 der Open-Source-Plattform Eclipse S-CORE veröffentlicht. Die Middleware soll als gemeinsame Basis für Software in Fahrzeugen dienen und ist auf Sicherheitszertifizierung ausgelegt. Zu den Mitgründern des Projekts gehören BMW, Mercedes-Benz und ETAS.",
+      "l": "Das 2024 gestartete Projekt wird von der Eclipse Foundation koordiniert. Ziel ist, dass die Branche die teure Grundlagensoftware für moderne, softwarezentrierte Fahrzeuge nicht mehr alleine entwickelt, sondern gemeinschaftlich pflegt.\n\nS-CORE umfasst Kommunikations- und Laufzeitdienste, auf denen Hersteller eigene Funktionen aufbauen können. Die beteiligten Unternehmen versprechen sich geringere Kosten und schnellere Entwicklungszyklen.",
+      "src": "GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421379/0/en/automotive-industry-delivers-landmark-open-source-software-platform-with-eclipse-s-core-1-0.html",
+      "t": "12:00"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "FreeBSD 15.2 erschienen: pkgbase wird Standard, SSH mit Quanten-Signaturen",
+      "s": "Das FreeBSD-Projekt hat Version 15.2 seines Betriebssystems veröffentlicht. Die Paketinstallation über pkgbase ist nun die empfohlene Methode, klassische Installationsmedien bleiben aber verfügbar. OpenSSH wurde auf 10.6p2 gehoben und signiert standardmäßig mit dem quantenresistenten Verfahren ML-DSA-44 kombiniert mit Ed25519.",
+      "l": "Der Kernel-Werkzeugkette wurde ein zusätzlicher Stapelschutz hinzugefügt, der die Zahl der verwertbaren Speicherfehler verringern soll. Neu ist ein ntsync-Treiber, der die Windows-Synchronisationsfunktionen nachbildet und Windows-Programme über Wine und Proton spürbar beschleunigen kann.\n\nFreeBSD 15.2 wird bis September 2027 unterstützt. Die Version bringt zudem WLAN-Korrekturen im Suspend-Betrieb und einen wiederhergestellten TPM-Support mit.",
+      "src": "Linuxiac",
+      "url": "https://linuxiac.com/freebsd-15-2-makes-package-based-installation-the-recommended-method/",
+      "t": "11:13"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "Großbritannien zwingt Meta, KI-Agenten von Rivalen auf WhatsApp zuzulassen",
+      "s": "Die britische Wettbewerbsbehörde CMA hat Meta per vorläufiger Anordnung verpflichtet, KI-Agenten von Drittanbietern auf WhatsApp zuzulassen. Hintergrund ist eine Untersuchung, die am 9. Dezember begann und klären soll, ob Meta den eigenen Agenten Muse bevorzugt. Meta muss die Bedingungen seiner Geschäftsplattform binnen fünf Arbeitstagen anpassen.",
+      "l": "Die CMA hatte die Untersuchung am 9. Dezember eröffnet, weil Meta die eigenen KI-Agenten als erste auf WhatsApp eingeführt hatte und Rivalen vom Zugang ausgeschlossen blieben. Behördenchefin Sarah Cardell begründete die Eile damit, dass ein Ausschluss drohte, noch bevor die Prüfung abgeschlossen ist.\n\nMeta wies die Vorwürfe zurück und erklärte, es gebe keinen Grund für ein Eingreifen der Behörde. Verletzt Meta die Anordnung, drohen Bußgelder von bis zu fünf Prozent des weltweiten Umsatzes. Die vorläufige Anordnung kann maximal drei Jahre gelten.",
+      "src": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/world/british-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-article-14104491.html",
+      "t": "11:15"
+    }
+  ]
+}

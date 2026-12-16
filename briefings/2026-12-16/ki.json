@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "sub": "Regulierung und Politik",
+      "h": "EU-Kommission will Kündigungen durch KI verbieten",
+      "s": "Die EU-Kommission hat am Dienstag einen Vorschlag vorgelegt, der Kündigungen durch künstliche Intelligenz verbieten soll. Algorithmen dürfen danach nicht über Entlassungen oder schwere Disziplinarmaßnahmen entscheiden, Beschäftigte können eine menschliche Überprüfung verlangen. Nach Angaben der Kommission stehen rund 48 Millionen Arbeitnehmer in der EU, etwa 22 Prozent, unter intensivem Algorithmus-Management.",
+      "l": "Ausdrücklich erlaubt bleibt die KI-Unterstützung bei Routineentscheidungen wie Urlaubsanträgen oder Schichtplänen, sofern ein Mensch die Letztentscheidung trifft. Keine Rolle spielt laut Kommission, ob die Software in der EU entwickelt wurde oder als Cloud-Dienst aus dem Ausland kommt.\n\nZudem soll die Verarbeitung von Gehirndaten verboten werden, um Gedanken und Emotionen von Arbeitnehmern zu schützen. Der Vorschlag wird nun im EU-Parlament und im Rat beraten.",
+      "src": "finanzen.net",
+      "url": "https://www.finanzen.net/nachricht/aktien/eu-kommission-keine-kuendigung-durch-ki-erlauben-16119219",
+      "t": "18:45"
+    },
+    {
+      "sub": "Regulierung und Politik",
+      "h": "Trump offen für KI-Leitplanken mit China, lehnt globale Regulierung ab",
+      "s": "US-Präsident Donald Trump hat sich am Rande des G20-Gipfels offen gezeigt, mit China über Leitplanken für künstliche Intelligenz zu sprechen. Ein breites globales Regulierungsregime lehnt er weiter ab. Washington und Peking als größte Akteure sollten die Entwicklung steuern, sagte Trump am Dienstag.",
+      "l": "Beim Gipfel in Florida war das Thema KI immer wieder aufgegriffen worden. Mehrere Staats- und Regierungschefs drängten auf internationale Sicherheitsstandards und warnten vor Risiken der Technologie, Trump hielt dem seine ablehnende Haltung gegenüber einer weltweiten Regulierung entgegen.\n\nTrump hatte KI und Energie zum Schwerpunkt des zweiten Gipfeltags gemacht. Befürworter von Leitplanken verweisen auf die Risiken der Technologie, Regulierungsgegner fürchten eine Bremse für die Branche. Ob es konkrete Gespräche mit China gibt, war zunächst offen.",
+      "src": "Euronews",
+      "url": "https://www.euronews.com/2026/12/16/trump-expresses-openness-to-holding-ai-guardrail-talks-but-denies-urgency-for-overregulati",
+      "t": "05:29"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "KI-Konzerne decken erstmals gemeinsam Rekrutierungsbetrug aus Russland auf",
+      "s": "Anthropic, OpenAI und Meta haben erstmals gemeinsam einen Täuschungsversuch aufgedeckt, bei dem offene Stellenangebote in sozialen Medien dazu dienten, Menschen für die russische Armee zu werben. Eine in Moskau registrierte Softwarefirma agierte als Tarnung. Getarnt als gut bezahlte Auslandsjobs wurden Bewerbungen aus Simbabwe, der Demokratischen Republik Kongo und Ecuador ins Visier genommen.",
+      "l": "Die KI-Konzerne hatten einen verdächtigen Account im September 2026 entdeckt und gesperrt. Laut Anthropic steckte dahinter ein Team von mindestens 52 Personen und mindestens zwölf Konten auf seinen Plattformen. Den Rekruten wurde eine einmalige Zahlung von rund 15.000 Dollar und ein Monatsgehalt von etwa 2.500 Dollar versprochen, das nach Ankunft an der Front nie ausgezahlt werden sollte.\n\nDie Firmen wollen ihre Erkenntnisse nun mit anderen Plattformen teilen, um ähnliche Tarnungen schneller zu erkennen. Es ist das erste Mal, dass die drei Wettbewerber gemeinsam an die Öffentlichkeit gehen.",
+      "src": "AFP",
+      "url": "https://www.afp.com/en/ai-labs-take-down-russian-military-recruiting-scam",
+      "t": "18:09"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "New York Times erlaubt Google die KI-Nutzung seiner Inhalte",
+      "s": "Die New York Times und Google haben ein mehrjähriges Abkommen über die KI-Nutzung der Verlagsinhalte geschlossen. Google darf Echtzeit-Zusammenfassungen und kurze Auszüge in KI-Produkten zeigen und seine Foundation-Modelle mit den Texten trainieren. Konditionen wurden nicht genannt, es ist die zweite große KI-Lizenzvereinbarung der Zeitung nach einem Deal mit Amazon.",
+      "l": "Die New York Times verfolgt damit eine doppelte Strategie: Sie lässt sich die Nutzung ihrer Inhalte bezahlen und klagt gleichzeitig gegen andere Tech-Konzerne wegen angeblich unrechtmäßiger Nutzung. Gegen OpenAI läuft ein Verfahren um Urheberrechtsverletzungen.\n\nGoogle verwies darauf, dass sein KI-News-Programm bereits mit mehr als 400 Verlagen zusammenarbeitet. Für Medienhäuser werden Lizenzverträge zum wichtigen Einnahmezweig, während Suchmaschinen und Chatbots ihre Nutzer zunehmend direkt mit Antworten versorgen.",
+      "src": "TheWrap",
+      "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/",
+      "t": "14:56"
+    },
+    {
+      "sub": "Neue Modelle und Releases",
+      "h": "DeepSeeks neues V4.1 Flash setzt Startrekord bei bezahlten Tokens",
+      "s": "Der chinesische KI-Anbieter DeepSeek hat mit V4.1 Flash ein Upgrade seines Modells veröffentlicht. Am ersten Tag liefen darüber mehr als fünf Billionen bezahlte Tokens über die Plattform OpenRouter, allein in den ersten zwölf Stunden waren es zwei Billionen. Das Modell ist mit offenen Gewichten verfügbar und deutlich günstiger als die Konkurrenz.",
+      "l": "DeepSeek nennt das Release ein Zwischenupgrade und deutete an, an recursive self-improvement zu arbeiten, also einer Verbesserung, die Modelle teilweise selbst vorantreiben. Entwickler berichten von starken Fortschritten beim Programmieren und bei autonomen Aufgaben.\n\nUnabhängige Tests stehen noch aus. In den USA bestehen weiterhin Sicherheitsbedenken gegenüber chinesischen KI-Modellen, etwa für Behörden und kritische Infrastruktur.",
+      "src": "Cybernews",
+      "url": "https://cybernews.com/ai-news/deepseek-flash-release-breaking-records/",
+      "t": "13:55"
+    }
+  ]
+}

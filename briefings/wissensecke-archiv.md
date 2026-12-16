@@ -96,3 +96,7 @@
 2026-12-15 | Elefanten können nicht springen
 2026-12-15 | Das Gehirn wiegt rund zwei Prozent, verbraucht aber etwa 20 Prozent der Körperenergie
 2026-12-15 | Die Freiheitsstatue war ursprünglich kupferfarben und wurde erst durch Oxidation grün
+2026-12-16 | Heringe verständigen sich nachts mit Blasen aus
+2026-12-16 | Das Sonnensystem braucht rund 225 Millionen Jahre für eine Runde um das Milchstraßenzentrum
+2026-12-16 | In Japan standen schon im 18. Jahrhundert Automaten, die Tee servierten
+2026-12-16 | Rund 60 Prozent des menschlichen Körpers bestehen aus Wasser
