@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "sub": "Natur",
+      "h": "Schnecken können einen mehrjährigen Schlaf überdauern",
+      "s": "Weinbergschnecken und einige andere Landschnecken können bei Trockenheit oder Kälte in eine Starre verfallen, die mehrere Jahre dauern kann. In diesem Zustand verschließen sie ihr Gehäuse mit einem Deckel und verbrauchen kaum Energie. So überstehen sie lange Durst- und Kälteperioden, die andere Tiere nicht überleben würden."
+    },
+    {
+      "sub": "Technik",
+      "h": "Der erste dokumentierte Computer-Bug war eine echte Motte",
+      "s": "Am 9. September 1947 fanden Techniker an der Harvard-Rechenmaschine Mark II eine Nachtfalter-Motte zwischen zwei Relais, die einen Fehler verursacht hatte. Die Motte wurde mit Klebeband ins Betriebstagebuch geklebt, dazu der Kommentar, es sei der erste echte Fall eines gefundenen Bugs. Seither nennt man Programmfehler umgangssprachlich Bugs."
+    },
+    {
+      "sub": "Astronomie",
+      "h": "Jupiter ist schwerer als alle anderen Planeten zusammen",
+      "s": "Der größte Planet des Sonnensystems bringt es auf rund 318 Erdmassen. Damit ist er mehr als doppelt so schwer wie alle übrigen Planeten zusammen, die auf etwa 137 Erdmassen kommen. Der zweitschwerste Planet, Saturn, wiegt allein rund 95 Erdmassen."
+    },
+    {
+      "sub": "Alltag",
+      "h": "Kaffeebohnen sind die Samen der Kaffeekirsche",
+      "s": "Was als Kaffeebohne in der Trommel landet, ist botanisch der Samen der Frucht der Kaffeepflanze. Die reifen Früchte sind rot und werden wegen ihrer Form Kirschen genannt. In den meisten Kirschen stecken zwei Samen mit der flachen Seite aneinander; gelegentlich entsteht eine runde Einzelkern-Bohne, die als Perlbohne verkauft wird."
+    }
+  ]
+}

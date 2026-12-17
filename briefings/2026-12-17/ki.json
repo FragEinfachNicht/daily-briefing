@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "sub": "Regulierung und Politik",
+      "h": "Vier US-Bundesstaaten verklagen neun KI-Konzerne",
+      "s": "Die US-Bundesstaaten Rhode Island, Kentucky, New Mexico und New Hampshire haben am Mittwoch vor einem Bundesgericht in Rhode Island Klage gegen neun führende KI-Konzerne eingereicht. Auf der Anklagebank stehen die US-Firmen Anthropic, Google, OpenAI, Meta und SpaceX sowie Alibaba, DeepSeek, Moonshot AI und Z.ai aus China. Die klageführenden Generalstaatsanwälte wollen erzwingen, dass die Unternehmen strenge Sicherheitsmaßnahmen umsetzen, bevor sie immer mächtigere Modelle freigeben.",
+      "l": "In der Klage heißt es, die Unternehmen wollten das Rennen um die KI-Spitzenposition gewinnen und überspringen dafür Sicherheitsmaßnahmen, die sie ausbremsen könnten. Das Gericht solle nicht warten, bis katastrophaler Schaden entsteht. Zur Begründung führen die Generalstaatsanwälte abnorm gefährliche Aktivitäten, eine Störung der öffentlichen Sicherheit und Fahrlässigkeit an.\n\nRisiken sieht die Klage etwa für die biologische Sicherheit und kritische Infrastrukturen wie das Bankwesen: Die Technologie entwickle sich schneller, als die Unternehmen sie verstehen, kontrollieren oder sicher einsetzen könnten. Die beteiligten Generalstaatsanwälte stammen aus beiden großen Parteien.",
+      "src": "NPR",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100-state-lawsuits-ai-safety-openai-anthropic",
+      "t": "14:00"
+    },
+    {
+      "sub": "Regulierung und Politik",
+      "h": "Demokraten wollen verpflichtende Sicherheitstests für KI",
+      "s": "Der designierte Sprecher des US-Repräsentantenhauses, Hakeem Jeffries, hat sich am Mittwoch für verpflichtende, unabhängige Sicherheitstests für fortgeschrittene KI-Modelle ausgesprochen. Außerdem befürwortet er ein Verbot von Überwachungspreisen mit Hilfe künstlicher Intelligenz. Die Demokraten, die im Januar die Kontrolle über den Kongress übernehmen, wollen die Prinzipien Anfang des kommenden Jahres zur Abstimmung stellen.",
+      "l": "Jeffries unterstützte zehn Prinzipien der Abgeordneten Ted Lieu, Josh Gottheimer und Valerie Foushee, die als Leitfaden für die Gesetzgebung im nächsten Jahr dienen sollen. Das Haus will laut Jeffries-Büro über die Prinzipien abstimmen, Anhörungen abhalten und nötigenfalls Aussagen erzwingen. Die Pläne brechen mit dem Kurs des republikanisch geführten Kongresses, der der KI-Entwicklung Vorrang vor Regulierung gab.\n\nNeue Regeln bräuchten vermutlich die Zustimmung von Präsident Donald Trump, der weitere Regulierung wiederholt abgelehnt hat. Im September war er mit führenden KI-Entwicklern wie Anthropic, Google und OpenAI eine freiwillige Vereinbarung über externe Prüfer eingegangen, die er als moralisch bindend bezeichnete. In den Prinzipien geht es zudem um Rechenzentren: gewerkschaftlich organisierte Beschäftigte, gehobene Löhne und eine Steuer auf Token, den Datenportionen, die KI-Modelle verarbeiten; die Einnahmen könnten zur Senkung der Lohnsteuer eingesetzt werden.",
+      "src": "Yahoo News/Reuters",
+      "url": "https://ca.news.yahoo.com/incoming-house-speaker-jeffries-backs-180114212.html",
+      "t": "19:06"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "Ehemalige Forscher erheben Vorwürfe gegen OpenAI und Anthropic",
+      "s": "Ehemalige Sicherheitsforscher mehrerer großer KI-Firmen haben am Mittwoch eidesstattliche Erklärungen veröffentlicht, die einem laufenden Gerichtsverfahren entstammen. Darin behauptet ein ehemaliger Anthropic-Forscher, das Unternehmen habe acht Tage vor dem Release des Modells Claude Opus 4 im Mai 2025 seine Sicherheitsanforderungen gelockert. Bei OpenAI sollen Sicherheitsforscher angewiesen worden sein, ihre Arbeit nach außen positiv darzustellen.",
+      "l": "An den Erklärungen wirken nach Medienberichten neun ehemalige Forscher von OpenAI, Anthropic, Meta und DeepMind mit; namentlich genannt wurde unter anderem Mrinank Sharma, der einst für Anthropic arbeitete. Die Vorwürfe sind umstritten und von den Unternehmen nicht unabhängig bestätigt.\n\nDer Fall zeigt ein wachsendes Spannungsfeld: Kritik aus der Sicherheitsforschung wird vor Gericht ausgetragen, während die Firmen an schnellen Modellzyklen festhalten. Wie die Gerichte die Erklärungen bewerten, ist offen.",
+      "src": "Yahoo Finanzen/TechCrunch",
+      "url": "https://finance.yahoo.com/technology/ai/articles/former-ai-researchers-allege-openai-002158277.html",
+      "t": "01:21",
+      "unc": true
+    },
+    {
+      "sub": "Forschung",
+      "h": "OpenAI will Beal-Vermutung mit KI bewiesen haben",
+      "s": "OpenAI hat nach eigener Angabe am Dienstag ein Manuskript vorgelegt, das die 1993 formulierte Beal-Vermutung aus der Zahlentheorie beweist; der Beweis wurde in die Beweissprache Lean übersetzt und ist maschinell geprüft. Unabhängige Forscher haben das Ergebnis noch nicht bestätigt, die American Mathematical Society setzt für die Lösung weiterhin eine Million Dollar aus. Seit September war es bereits zwei weitere Male zu ähnlichen Behauptungen gekommen, ebenfalls ohne unabhängige Bestätigung.",
+      "l": "Die Beal-Vermutung geht auf den Banker und Hobby-Mathematiker Andrew Beal zurück. Sie betrifft Gleichungen der Form a hoch x plus b hoch y gleich c hoch z: Sind die Exponenten größer als zwei und die Grundzahlen a, b und c teilerfremd, so gibt es keine Lösung in natürlichen Zahlen. Für den Sonderfall gleicher Exponenten steckt darin der große Satz des Fermat.\n\nDer Beweiswettlauf zwischen OpenAI und Anthropic hat inzwischen eine eigene Dynamik: Laut österreichischen Medien hatte OpenAI schon am 12. Dezember Vorabveröffentlichungen auf Github hochgeladen, unter anderem zur abc-Vermutung und zu einer erweiterten Form der Riemann-Hypothese. Ob die KI-Beweise den Prüfkriterien der Mathematik standhalten, etwa beim Beal-Preis, der nur verifizierte Beweise anerkennt, ist noch offen.",
+      "src": "Euronews/AFP",
+      "url": "https://www.euronews.com/2026/12/16/openai-claims-another-breakthrough-in-million-dollar-maths-challenge",
+      "t": "13:03"
+    }
+  ]
+}

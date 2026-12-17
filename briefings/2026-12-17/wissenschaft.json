@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "sub": "Forschung und Entdeckungen",
+      "h": "Drei Teams berichten von Supraleitung bei Minus 3 Grad",
+      "s": "Drei Forschungsgruppen haben am Mittwoch in der Fachzeitschrift Nature von Supraleitern berichtet, die bis zu etwa 270 Kelvin arbeiten, also rund minus 3 Grad Celsius. Die Materialien aus Lanthan, Scandium und Wasserstoff funktionieren nur unter extremem Druck in Diamantzellen. Der bisherige Rekord für Lanthan-Wasserstoff-Verbindungen lag bei 250 Kelvin, also minus 23 Grad.",
+      "l": "Die Vorhersage für die neue Materialklasse stammt aus dem Jahr 2024 von einem Team um Russell Hemley von der University of Illinois Chicago. Dass gleich drei Gruppen zu ähnlichen Werten kamen, gilt als gutes Zeichen für die Verlässlichkeit; die Chemikerin Eva Zurek bewertete die Reproduzierbarkeit als seriös.\n\nEin Supraleiter leitet Strom völlig verlustfrei. Supraleitung nahe Raumtemperatur wäre ein Meilenstein, etwa für Magnete, Stromnetze und Computer. Die Branche war zuvor durch Skandale um nicht reproduzierbare Ergebnisse beschädigt; wegen der extremen Drücke ist ein praktischer Einsatz vorerst dennoch nicht in Sicht.",
+      "src": "Science News",
+      "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius",
+      "t": "17:35"
+    },
+    {
+      "sub": "Medizin und Gesundheit",
+      "h": "USA genehmigen ersten Bluttest für viele Krebsarten",
+      "s": "Die US-Arzneimittelbehörde FDA hat den Bluttest Galleri des Unternehmens Grail zugelassen, den ersten Test, der Hinweise auf viele Krebsarten gleichzeitig liefern soll. Empfohlen ist er für Menschen ab 50 Jahren. Er weist veränderte Erbgutfragmente nach und kann auf die Körperregion hinweisen, in der sich ein Tumor möglicherweise befindet.",
+      "l": "Die Nachweisquote ist jedoch begrenzt: In einer US-kanadischen Studie mit rund 35.000 Teilnehmern wurden nur etwa 35 Prozent der vorhandenen Krebserkrankungen erkannt, in einer britischen Studie mit 140.000 Teilnehmern 31,6 Prozent. Falsch positive Ergebnisse traten in 0,15 beziehungsweise 0,26 Prozent der Fälle auf.\n\nDer Hamburger Krebsforscher Klaus Pantel warnte, der Test sei kein Früherkennungssystem, das alle Tumore findet. Eine Zulassung in der EU ist nach derzeitigem Stand so bald nicht zu erwarten. Ein negatives Ergebnis schließt eine Krebserkrankung zudem nicht aus.",
+      "src": "GEO",
+      "url": "https://www.geo.de/wissen/krebsdiagnostik--us-zulassung-fuer-krebs-bluttest-trotz-luecken-bei-erkennung-38708192.html",
+      "t": "16:53"
+    },
+    {
+      "sub": "Medizin und Gesundheit",
+      "h": "Forscher klären, wie Immunzellen die Antikörperqualität sichern",
+      "s": "Ein internationales Team unter Leitung der Universität Jena und des Jenaer Uniklinikums hat aufgeklärt, wie Immunzellen verhindern, dass sie von ihrer eigenen Antikörperproduktion überlastet werden. Eine einzelne Plasmazelle stößt dabei Hunderte bis Tausende Antikörpermoleküle pro Sekunde aus. Der Rezeptor RETREG1, auch FAM134B genannt, leitet den gezielten Abbau unfertiger Antikörper ein; die Studie erschien in der Fachzeitschrift Autophagy.",
+      "l": "In den Plasmazellen werden die Bausteine der Antikörper im Endoplasmatischen Retikulum gefaltet und zusammengebaut. Das Membrannetzwerk wächst dafür stark, unfertige Moleküle müssen aber entfernt werden. RETREG1 steuert diesen als ER-Phagie bezeichneten Abbau und schützt die Zellen so vor Überlastung.\n\nDie Ergebnisse erklären auch, warum Menschen mit einer bestimmten seltenen Erbkrankheit besonders anfällig für Infektionen sind. Leiter der Studie waren Christian Hübner vom Institut für Humangenetik des Jenaer Uniklinikums und Christian Kosan vom Institut für Biochemie und Biophysik der Universität Jena.",
+      "src": "Universität Jena",
+      "url": "https://www.uni-jena.de/en/460031/how-immune-cells-safeguard-the-quality-of-their-antibodies",
+      "t": "10:00"
+    },
+    {
+      "sub": "Raumfahrt und Natur",
+      "h": "Größter Supermond seit neun Jahren steigt am Heiligabend auf",
+      "s": "In der Nacht zum Heiligabend ist der Vollmond der Erde besonders nah: Am 24. Dezember um 2:28 Uhr erreicht er mit rund 356.740 Kilometern Abstand seinen Vollmondstand, um 9:32 Uhr durchläuft er mit etwa 356.650 Kilometern den erdnächsten Punkt seiner Bahn. Der Supermond ist der größte und hellste seit rund neun Jahren; einen Supermond an Weihnachten gab es zuletzt 1787. In Berlin geht er um 16:03 Uhr auf, in München um 16:39 Uhr und in Köln um 16:41 Uhr.",
+      "l": "Ein Supermond entsteht, wenn Vollmond und Erdnächster Punkt der Mondumlaufbahn zusammenfallen. Weil die Mondbahn elliptisch ist, schwankt der Abstand zur Erde zwischen gut 356.000 und rund 406.000 Kilometern. Je nach Erdnähe unterscheiden sich Größe und Helligkeit des Vollmonds spürbar.\n\nBeobachten lässt sich der Mond schon zum Aufgang in der Dämmerung, wenn er am Horizont besonders imposant wirkt. Gutes Wetter vorausgesetzt, ist der Anblick auch ohne Fernglas möglich.",
+      "src": "n-tv",
+      "url": "https://www.n-tv.de/wissen/Seltener-Supermond-erhellt-die-Weihnachtsnacht-id31651179.html",
+      "t": "15:43"
+    },
+    {
+      "sub": "Raumfahrt und Natur",
+      "h": "Hubble fotografiert Galaxie mit explodiertem Stern",
+      "s": "Das Hubble-Weltraumteleskop hat die Galaxie ESO 480-G11 abgelichtet, in der die Supernova 2023ONO explodierte. Der Stern vom Typ Ia gehört zu einer Studie, in der Hubble das Licht von rund 100 Supernovae auswertet, um die Ausdehnungsgeschwindigkeit des Universums, die Hubble-Konstante, genauer zu bestimmen. Aufgenommen wurde die Galaxie erst nach dem Verklingen der Explosion, um das Umfeld ohne das helle Blitzlicht zu vermessen.",
+      "l": "Supernovae vom Typ Ia gelten als Standardkerzen: Weil ihre maximale Helligkeit bekannt ist, lässt sich aus ihrer scheinbaren Helligkeit die Entfernung ihrer Galaxie berechnen. Solche Messungen führten Ende der 1990er Jahre zur Entdeckung der beschleunigten Expansion des Universums.\n\nFür die aktuelle Studie besucht Hubble die Galaxien nach dem Erlöschen der Supernovae erneut. So entstehen Referenzaufnahmen, aus denen sich das Licht des Sterns präzise abziehen und seine Farbe genau messen lässt.",
+      "src": "NASA",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+      "t": "14:06"
+    },
+    {
+      "sub": "Raumfahrt und Natur",
+      "h": "NASA: SkyFall-Mission besteht erste Windkanaltests",
+      "s": "Die NASA hat die ersten Windkanaltests der Rotoren ihrer SkyFall-Mission abgeschlossen. Das Projekt zielt auf die autonome Erkundung des Mars aus der Luft. Nach dem bestandenen ersten Testdurchgang geht die Mission in die nächste Phase.",
+      "src": "NASA",
+      "url": "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/",
+      "t": "20:15"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Das Wasser- und Weinglas-Rätsel",
+      "s": "Ein Wasserglas und ein Weinglas sind jeweils halb voll. Du entnimmst dem Wasserglas einen Löffel Wasser und gibst ihn in den Wein, dann rührst du gut um. Anschließend entnimmst du dem Weinglas einen Löffel der Mischung und gibst ihn ins Wasserglas zurück. Enthält jetzt das Weinglas mehr Wasser oder das Wasserglas mehr Wein?",
+      "sol": "Genau gleich viel. Kein Tropfen verlässt das System, und beide Gläser sind am Ende wieder genauso voll wie am Anfang. Steckt im Wasserglas eine Weinmenge W, so fehlen ihm W an Wasser. Diese W an Wasser müssen dann im Weinglas sein, denn dort ist kein Platz für mehr Flüssigkeit als am Anfang. Also enthält das Weinglas genau so viel Wasser, wie das Wasserglas Wein enthält, ganz egal wie gut umgerührt wurde."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Der Ziegelstein und das Kilogramm",
+      "s": "Ein Ziegelstein wiegt ein Kilogramm plus einen halben Ziegelstein. Wie viel wiegt der ganze Ziegelstein?",
+      "sol": "Der Ziegelstein wiegt 2 Kilogramm. Sei x das Gewicht des Ziegelsteins. Nach Aufgabenstellung gilt x = 1 kg + x/2. Subtrahiert man auf beiden Seiten x/2, bleibt x/2 = 1 kg, also x = 2 kg. Probe: Die Hälfte von 2 kg sind 1 kg, und 1 kg plus ein halber Ziegelstein (1 kg) ergibt 2 kg. Die Rechnung geht auf."
+    }
+  ]
+}

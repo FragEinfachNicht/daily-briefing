@@ -100,3 +100,7 @@
 2026-12-16 | Das Sonnensystem braucht rund 225 Millionen Jahre für eine Runde um das Milchstraßenzentrum
 2026-12-16 | In Japan standen schon im 18. Jahrhundert Automaten, die Tee servierten
 2026-12-16 | Rund 60 Prozent des menschlichen Körpers bestehen aus Wasser
+2026-12-17 | Schnecken können einen mehrjährigen Schlaf überdauern
+2026-12-17 | Der erste dokumentierte Computer-Bug war eine echte Motte
+2026-12-17 | Jupiter ist schwerer als alle anderen Planeten zusammen
+2026-12-17 | Kaffeebohnen sind die Samen der Kaffeekirsche

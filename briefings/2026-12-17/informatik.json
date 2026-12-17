@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Kritische SAP-Lücke mit Höchstwert 10,0 wird aktiv ausgenutzt",
+      "s": "Angreifer nutzen eine kritische Sicherheitslücke in SAP NetWeaver aus, deren Schadensbewertung mit 10,0 von 10 den Höchstwert erreicht. Das berichtet das Sicherheitsunternehmen Onapsis, das die Angriffe in der zweiten Dezemberwoche beobachtete. Die Lücke mit der Kennung CVE-2026-120017 betrifft die fehlende Signaturprüfung im SAML-2.0-Modul des SAP NetWeaver Application Server ABAP. SAP hat sie bereits im November geschlossen; Unternehmen, die nicht aktualisiert haben, sind gefährdet.",
+      "l": "Über die Lücke können Angreifer gefälschte SAML-Antworten einschleusen und sich als hochprivilegierte Nutzer wie DDIC oder SAP* ausgeben. Die Angreifer arbeiteten dem Bericht zufolge automatisiert und setzten spezialisierte Benutzerkennungen ein, was auf ein gezieltes Vorgehen hindeutet.\n\nSAP und Onapsis empfehlen dringend, die November-Updates einzuspielen und verdächtige Anmeldungen zu prüfen. Wer die Patches nicht zeitnah installieren kann, sollte die betroffenen Systeme zumindest über Netzwerkkontrollen absichern.",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "t": "00:42"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Linux-Lücke Dirty Wrap gibt normalen Nutzern Root-Rechte",
+      "s": "Sicherheitsforscher haben die Linux-Schwachstelle CVE-2026-145930 mit dem Namen Dirty Wrap veröffentlicht: Sie erlaubt jedem unprivilegierten Nutzer, Root-Rechte zu erlangen. Betroffen ist das TLS-Modul des Kernels (kTLS) in Versionen von 4.20 aus dem Jahr 2018 bis 7.4-rc6; korrigierte stabile Versionen wurden am 14. Dezember veröffentlicht. Der zugehörige Exploit wurde auf sechs gängigen Distributionen mit unveränderter Standardkonfiguration getestet und funktionierte überall.",
+      "l": "Der Fehler entsteht durch ein Buchhaltungsproblem im kTLS-Modul: Nach einem splice-Aufruf kann ein anschließender send-Aufruf Daten in den Seitencache einer Datei schreiben, die der Nutzer nur lesen darf. Der im Fehlerbericht beschriebene Exploit überschreibt so das Programm su und erlangt damit Root-Rechte. Ab Kernel 6.5 läuft er deterministisch.\n\nBetroffen sind auch Container: Auf Ubuntu 22.04 und 24.04 sowie SLES 16.1 bei Amazon Web Services wird das Modul automatisch geladen, wodurch ein Ausbruch aus einem Container bis hin zum Host-Root möglich ist. Auch RHEL 8.10 mit zurückportiertem Code ist verwundbar. Bis zum eingespielten Fix empfiehlt der Bericht, das tls-Modul per Modprobe-Regel am Laden zu hindern.",
+      "src": "oss-sec-Mailingliste",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "t": "18:22"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "Angreifer stehlen CI-Zugangsdaten der Sprache Julia",
+      "s": "Angreifer haben laufende Zugangsdaten aus den Continuous-Integration-Systemen der Programmiersprache Julia gestohlen, darunter vier AWS-Schlüssel und zwei PyPI-Token. Das schreiben die Projektbetreuer in einem Sicherheitsadvisory. Es gibt laut Projekt keine Hinweise auf manipulierte Pakete oder Veröffentlichungen; Nutzer müssen nichts unternehmen.",
+      "l": "Auffällig wurde der Vorfall, als das Sicherheitsteam der Suchfirma turbopuffer meldete, ein AWS-Nutzer des Projekts habe Zugriff auf ihre Systeme versucht. Bei der Aufklärung fand das Team eine versehentlich eingecheckte Kopie eines Schlüssels, der die CI-Geheimnisse des Projekts verschlüsselt. Derselbe Schlüssel war schon im Mai kompromittiert worden und wurde für die Geheimnisse des gesamten Julia-Ökosystems wiederverwendet.\n\nLaut CloudTrail-Protokollen gab es pro gestohlenem AWS-Schlüssel 154 bis 205 Zugriffsversuche, vor allem auf den KI-Moduldienst Bedrock, die fast alle an den Berechtigungen scheiterten. Die Projektbetreuer sprechen von einem KI-unterstützten Angreifer. Ein Risiko bleibt: Da verschiedene Codesignatur-Schlüssel widerrufen wurden, könnten Betriebssysteme je nach Einstellungen ältere Julia-Versionen nicht mehr starten.",
+      "src": "Julia-Sicherheitsadvisory",
+      "url": "https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871",
+      "t": "03:15"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "ISC veröffentlicht Wartungsversionen des DNS-Servers BIND",
+      "s": "Das Internet Systems Consortium hat die Wartungsversionen BIND 9.20.32 und 9.21.29 veröffentlicht. Beide enthalten Fehlerbehebungen und Wartungsänderungen, schließen aber keine neuen Sicherheitslücken. Administratoren können die Updates im Rahmen der regulären Pflege einspielen.",
+      "src": "LinuxCompatible",
+      "url": "https://www.linuxcompatible.org/story/isc-releases-bind-92032-and-92129-with-no-new-cves",
+      "t": "12:40"
+    }
+  ]
+}
