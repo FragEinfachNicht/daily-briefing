@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Tausende Windows-Server durch Lücke in .NET gekapert",
+      "s": "Eine schwere Sicherheitslücke im .NET-Framework und im Microsoft-Internet Information Server hat Angreifern die Übernahme Tausender Windows-Server ermöglicht. Die Sicherheitsfirma Huntress registrierte 1.579 kompromittierte Server in 1.437 Organisationen, darunter nach eigenen Angaben mehr als 80 Server von US-Behörden wie der NASA. Das BSI hatte bereits vor einer Woche gewarnt.",
+      "l": "Unter der Bezeichnung NemesIIS wird eine Malware-Kampagne zusammengefasst, die die Schwachstelle CVE-2026-142748 ausnutzt. Über eine manipulierte Bibliothek im Webserver IIS lassen sich Anfragen auf Webseiten umleiten, ohne dass eine Anmeldung nötig ist.\n\nDie Angreifer installierten eine Komponente namens Autohunt, die es ihnen erlaubt, weitere Rechner im Netzwerk zu übernehmen und Daten abzugreifen. Beobachter vermuten hinter einem Teil der Angriffe eine chinesischsprachige Hackergruppe.\n\nDas Bundesamt für Sicherheit in der Informationstechnik hatte die Schwachstelle in seiner Warnliste gelistet und Administratoren zu Updates und Härtungsmaßnahmen aufgerufen. Wer die Schritte verpasst hat, sollte die Systeme umgehend auf Kompromittierungen prüfen.",
+      "src": "Golem",
+      "url": "https://www.golem.de/news/massenausnutzung-einer-net-schwachstelle-tausende-server-gekapert-2512-216217.html",
+      "t": "10:58"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "Bundestag beschließt Reform für schnelleren Glasfaserausbau",
+      "s": "Der Bundestag hat am Donnerstag eine Reform des Telekommunikationsgesetzes beschlossen, die den Ausbau von Glasfaser und Mobilfunk beschleunigen soll. Genehmigungsverfahren sollen verkürzt und Bürokratie abgebaut werden. Davon verspricht sich die Bundesregierung schnelleres Internet in Deutschland.",
+      "l": "Die Neuregelungen sehen unter anderem vor, dass Genehmigungsverfahren für den Netzausbau verkürzt werden. Zudem soll Bürokratie abgebaut werden, die den Aufbau der Netze bislang ausbremst.\n\nNach dem Gesetz erhalten Funkmasten, Bahn und Glasfaser bei der Mitnutzung von Infrastruktur Vorrang. Das soll Doppelbauten vermeiden und den Ausbau der Netze beschleunigen.\n\nDer Ausbau von Glasfaser und Mobilfunk gilt in Deutschland als schleppend. Die Bundesregierung verspricht sich von der Reform messbare Fortschritte bei den Anschlüssen.",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/glasfaserausbau-internet-mobilfunk-reform-100.html",
+      "t": "13:48"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "Starlink zählt in 114 Ländern zu den fünf größten Internetprovidern",
+      "s": "Laut dem Jahresrückblick von Cloudflare Radar zählt der Satelliteninternetdienst Starlink in 114 Ländern zu den fünf größten Internetprovidern. Im Vorjahr waren es noch 84 Länder. In 14 Ländern ist Starlink demnach inzwischen sogar der größte Anbieter.",
+      "l": "Cloudflare Radar wertet aus, wie viel Datenverkehr über das Netzwerk des Anbieters läuft. Der Bericht zum Jahr 2026 erschien diese Woche.\n\nDemnach ist Starlink vor allem in abgelegenen Regionen auf dem Vormarsch, wo klassische Breitbandanschlüsse fehlen. Insgesamt verzeichnete der Satellitendienst in diesem Jahr ein starkes Wachstum bei Nutzung und Abdeckung.\n\nKritisch bleibt der Einfluss eines einzelnen Anbieters: In Ländern, in denen Starlink der größte Provider ist, hängt die Internetversorgung vieler Menschen an einem Unternehmen.",
+      "src": "Drive Tesla Canada",
+      "url": "https://driveteslacanada.ca/news/starlink-cloudflare-top-five-internet-providers-114-countries/",
+      "t": "17:17"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "FritzOS 8.55 schließt kritische Sicherheitslücke bei neun FritzBoxen",
+      "s": "Der Routerhersteller AVM hat das Update FritzOS 8.55 für neun FritzBox-Modelle veröffentlicht. Es schließt unter anderem eine als kritisch eingestufte Sicherheitslücke in einer Linux-Komponente. Nutzer sollten das Update zeitnah einspielen.",
+      "l": "AVM nennt in der Mitteilung vom 17. Dezember neun Modelle, für die das Update bereitsteht. Die Lücke steckt in einer Komponente des Betriebssystems Linux, über die sich Rechte auf dem Gerät erweitern lassen können.\n\nFachleute stufen die Schwachstelle als kritisch ein, weil Router oft dauerhaft mit dem Internet verbunden sind. AVM verteilt das Update über die Oberfläche der Geräte.\n\nWer eine der betroffenen FritzBoxen nutzt, sollte die Firmware über das Menü aktualisieren.",
+      "src": "Windows-Faq",
+      "url": "https://www.windows-faq.de/2026/12/17/fritzos-8-55-fritzbox-sicherheitsupdate/",
+      "t": "16:06"
+    }
+  ]
+}

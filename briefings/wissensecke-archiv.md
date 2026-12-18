@@ -104,3 +104,7 @@
 2026-12-17 | Der erste dokumentierte Computer-Bug war eine echte Motte
 2026-12-17 | Jupiter ist schwerer als alle anderen Planeten zusammen
 2026-12-17 | Kaffeebohnen sind die Samen der Kaffeekirsche
+2026-12-18 | Die erste Computermaus hatte nur einen Knopf
+2026-12-18 | Der Saturn würde in Wasser schwimmen
+2026-12-18 | Der Baikalsee ist der tiefste See der Erde
+2026-12-18 | Jede Zunge hat einen einzigartigen Abdruck

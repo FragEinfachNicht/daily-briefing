@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "sub": "Branchennews",
+      "h": "Anthropic startet Claude Conjectures mit 100 Millionen Dollar für Biologie",
+      "s": "Anthropic hat einen offenen Katalog mit mehreren hundert von Claude-Agenten gefundenen, noch unbestätigten biologischen Entdeckungen veröffentlicht. Für die Überprüfung stellt das Unternehmen bis zu 100 Millionen Dollar an Forschungsgeldern bereit.",
+      "l": "Claude Conjectures ist ein Katalog mit Kandidaten für biologische Entdeckungen, den Teams aus Claude-Agenten zusammengetragen haben. Es sind Vermutungen, die bislang nicht experimentell bestätigt sind.\n\nAnthropic will die Überprüfung mit Forschungsgeldern fördern, die insgesamt bis zu 100 Millionen Dollar umfassen. Der Katalog ist öffentlich zugänglich.\n\nOb sich die Kandidaten bewähren, wird sich erst in Experimenten zeigen.",
+      "src": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+      "t": "23:29"
+    },
+    {
+      "sub": "Regulierung und Politik",
+      "h": "Schweizer Cybersicherheitsamt warnt vor KI-gesteuerten Cyberangriffen",
+      "s": "Das schweizerische Bundesamt für Cybersicherheit warnt vor einer neuen Qualität von Cyberangriffen, bei denen Angreifer KI-Agenten einsetzen. Das Amt ruft zu drastischen Maßnahmen auf. Betroffen sind laut Bericht neben kritischen Infrastrukturen wie Post und SBB auch kleine und mittlere Unternehmen.",
+      "l": "Laut dem Bericht können KI-Agenten Angriffe weitgehend selbstständig planen und ausführen. Das senkt die Hürde für Angreifer und erhöht das Tempo, mit dem Schwachstellen ausgenutzt werden.\n\nDas Bundesamt für Cybersicherheit ruft zu drastischen Maßnahmen auf. Zu den kritischen Infrastrukturen der Schweiz gehören etwa die Post, die Eisenbahngesellschaft SBB und die Flugsicherung Skyguide.\n\nAusdrücklich gewarnt werden auch kleine und mittlere Unternehmen. Der Bericht ist eine Bestandsaufnahme der wachsenden Gefahr durch automatisierte Angriffe.",
+      "src": "Watson",
+      "url": "https://www.watson.ch/wirtschaft/schweiz/399727997-ki-agenten-ueberrollen-cyberabwehr-warum-der-bund-jetzt-alarm-schlaegt",
+      "t": "16:56"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "KI-gesteuerte Ampeln passen ihre Grünphasen selbst an",
+      "s": "In Wels in Oberösterreich sind drei neue Ampelanlagen mit künstlicher Intelligenz im Einsatz. Sie passen ihre Grünphasen automatisch an das jeweilige Verkehrsaufkommen an. Laut Stadt zeigen erste Erfahrungen, dass das System auch bei hohem Verkehrsaufkommen funktioniert.",
+      "l": "Die Ampeln berechnen ihre Schaltzeiten selbstständig und richten sich nach dem Verkehrsaufkommen. Statt fester Pläne steuert die KI die Phasen jeweils neu.\n\nDie Stadt Wels sieht in den ersten Erfahrungen eine Bestätigung des Konzepts, auch bei hohem Verkehrsaufkommen.\n\nSolche Systeme sollen Stau und Wartezeiten verringern.",
+      "src": "ORF Oberösterreich",
+      "url": "https://ooe.orf.at/stories/3384112/",
+      "t": "12:36"
+    }
+  ]
+}

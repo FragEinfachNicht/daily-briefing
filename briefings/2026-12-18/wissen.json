@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "sub": "Technik",
+      "h": "Die erste Computermaus hatte nur einen Knopf",
+      "s": "Die erste Computermaus, die Douglas Engelbart 1968 vorstellte, hatte nur einen einzigen Knopf. Erst spätere Modelle bekamen weitere Tasten. Das Konzept mit zwei und drei Knöpfen setzte sich erst in den 1980er Jahren breit durch."
+    },
+    {
+      "sub": "Astronomie",
+      "h": "Der Saturn würde in Wasser schwimmen",
+      "s": "Die mittlere Dichte des Saturn ist geringer als die von Wasser. Theoretisch würde der Planet daher in einem ausreichend großen Ozean schwimmen. Einen solchen Ozean gibt es in der Realität nicht, das Bild dient nur zur Veranschaulichung der geringen Dichte."
+    },
+    {
+      "sub": "Natur",
+      "h": "Der Baikalsee ist der tiefste See der Erde",
+      "s": "Der Baikalsee in Sibirien ist mit rund 1.642 Metern Tiefe der tiefste See der Erde. Er enthält zugleich rund ein Fünftel des flüssigen Süßwassers der Erde. Kein anderer See kommt an diese Menge heran."
+    },
+    {
+      "sub": "Körper",
+      "h": "Jede Zunge hat einen einzigartigen Abdruck",
+      "s": "Wie der Fingerabdruck ist auch der Abdruck der menschlichen Zunge für jeden Menschen einzigartig. Die Form und die Verteilung der Papillen auf der Zunge unterscheiden sich von Person zu Person."
+    }
+  ]
+}

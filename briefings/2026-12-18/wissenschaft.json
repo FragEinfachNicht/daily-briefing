@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "sub": "Umwelt und Klima",
+      "h": "Fossile CO2-Emissionen gehen erstmals seit Corona leicht zurück",
+      "s": "Die fossilen CO2-Emissionen sinken in diesem Jahr erstmals wieder leicht, auf 38,2 Milliarden Tonnen, rund 0,4 Prozent weniger als 2025. Das zeigt der Global Carbon Budget 2026. Ein echter Wendepunkt ist das laut Wissenschaftlern aber nicht, weil die Emissionen aus Landnutzung gleichzeitig deutlich steigen.",
+      "l": "Im globalen CO2-Budget des Global Carbon Project wird für 2026 ein Rückgang der fossilen Emissionen auf 38,2 Milliarden Tonnen ausgewiesen, nach einem leichten Anstieg im Vorjahr. Für China ist ein Rückgang um 0,9 Prozent zu verzeichnen.\n\nDie Emissionen aus Landnutzung, also vor allem aus Entwaldung und Brandrodung, steigen dagegen deutlich. In der Gesamtsumme verläuft der weltweite CO2-Ausstoß laut den Forschern deshalb weiter auf einem hohen Niveau.\n\nEin endgültiger Wendepunkt ist das demnach nicht. Die Wissenschaftler verweisen darauf, dass ein dauerhafter Rückgang nötig wäre, um die Pariser Klimaziele zu erreichen.",
+      "src": "Focus",
+      "url": "https://www.focus.de/earth/der-historische-klima-wendepunkt-der-keiner-ist_9863375a-d2de-489b-976d-28dcd48d921c.html",
+      "t": "12:19"
+    },
+    {
+      "sub": "Umwelt und Klima",
+      "h": "Waldbrände stoßen 2026 so wenig CO2 aus wie seit 24 Jahren nicht",
+      "s": "Trotz schwerer Brände in Europa und Indonesien sind die globalen Feueremissionen in diesem Jahr auf den niedrigsten Stand seit 24 Jahren gesunken. Das meldet der Copernicus Atmosphärenüberwachungsdienst auf Basis der Daten bis 12. Dezember. Insgesamt kamen rund 1.320 Megatonnen Kohlenstoff zusammen.",
+      "l": "Der Copernicus-Dienst CAMS bilanziert die Feueremissionen weltweit. Mit rund 1.320 Megatonnen Kohlenstoff liegt das Jahr 2026 demnach unter allen Vorjahren seit 2002, noch mit offenem Jahresende.\n\nDas ist kein Widerspruch zu den schweren Bränden des Jahres: In Indonesien wurden im Juli infolge von El-Niño-Bränden nahezu sechsmal so viele Emissionen verzeichnet wie im bisherigen Höchstwert des Landes. Auch Europa verzeichnete wiederholt Brände.\n\nDer Rückgang erklärt sich vor allem damit, dass es in den traditionell brandstarken Regionen wie Zentralafrika und Südamerika vergleichsweise ruhige Jahre gab. Die dortigen Savannen- und Regenwaldbrände setzen normalerweise den Großteil der globalen Feueremissionen frei.",
+      "src": "Utopia",
+      "url": "https://utopia.de/news/waldbraende-2026-weltweite-emissionen-so-niedrig-wie-nie-seit-beginn-der-messung_1005112/",
+      "t": "12:47"
+    },
+    {
+      "sub": "Raumfahrt und Natur",
+      "h": "NASA-Sonde erkennt die Ozeane der Erde aus 17 Millionen Kilometern",
+      "s": "Die NASA-Sonde OSIRIS-APEX hat mit einem Spektrometer aus rund 17 Millionen Kilometern Entfernung Wasser auf der Erde nachgewiesen und die Ozeane vermessen. Das Team um Amy Simon vom Goddard Space Flight Center zeigt damit eine Methode, mit der künftig Ozeane auf fernen Planeten aufgespürt werden könnten. Aus diesen Distanzen ist eine solche Messung für Teleskope noch nicht möglich.",
+      "unc": true,
+      "l": "Die Sonde blickte im August und September 2025 von ihrem Kurs Richtung Asteroid Apophis aus auf die Erde zurück. Ihr Spektrometer zerlegte das Licht der Erde in seine Farben und wies die Signatur von Wasserdampf in der Atmosphäre nach.\n\nAus den Daten errechnete das Team, wie viel Fläche der Planet von Wasser bedeckt. Solche Messungen gelten als Schlüssel zur Suche nach bewohnbaren Welten: Für ferne Exoplaneten sind die Distanzen noch viel größer.\n\nDie Methode wird damit zur Blaupause für künftige Teleskope, die erdähnliche Planeten untersuchen sollen. Die Ergebnisse stammen noch aus dem Vorjahr, werden aber erst seit Kurzem ausgewertet.",
+      "src": "Forschung und Wissen",
+      "url": "https://science.forschung-und-wissen.de/artikel/nasa-sonde-erkennt-die-ozeane-der-erde-aus-17-millionen-kilometern-133717510",
+      "t": "10:40"
+    },
+    {
+      "sub": "Raumfahrt und Natur",
+      "h": "Nachbarstern in 11,5 Lichtjahren sendet ein ungeklärtes Radiosignal",
+      "s": "Vom Roten Zwergstern GJ 725A, rund 11,5 Lichtjahre von der Erde entfernt, wurde ein ungeklärtes Radiosignal empfangen. Mit rund 45 Megahertz war es so niedrig frequentiert wie nie zuvor außerhalb des Sonnensystems. Nach drei Tagen war das Signal verschwunden.",
+      "l": "Der niederländische LOFAR-Radioteleskop-Verbund zeichnete das Signal auf. Solche niedrigen Frequenzen sind vom Boden aus schwer zu beobachten, weil die Erdatmosphäre sie normalerweise schluckt.\n\nAls Erklärung gelten Wechselwirkungen zwischen dem Stern und einem möglichen Planeten mit starkem Magnetfeld, wie sie in Form von Polarlichtern auch im Sonnensystem vorkommen. Zwar sind um den Stern bereits zwei Planeten bekannt, die aber nach heutigem Wissen keine solchen Signale erklären können.\n\nAußerirdische Technik gilt unter Forschern als unwahrscheinliche Erklärung. Das Signal bleibt ein Rätsel, das künftige Beobachtungen klären müssen.",
+      "src": "Forschung und Wissen",
+      "url": "https://science.forschung-und-wissen.de/artikel/nachbarstern-in-115-lichtjahren-sendet-ein-ungeklaertes-radiosignal-133717555",
+      "t": "20:45"
+    }
+  ]
+}

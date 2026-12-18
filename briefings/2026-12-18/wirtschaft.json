@@ -1,0 +1,65 @@
+{
+  "items": [
+    {
+      "sub": "Märkte und Konjunktur",
+      "h": "EZB erhöht Leitzins zum dritten Mal in diesem Jahr",
+      "s": "Die Europäische Zentralbank hat am Donnerstag die drei Leitzinssätze um jeweils 0,25 Prozentpunkte angehoben. Der Einlagensatz steigt auf 2,75 Prozent, die neuen Sätze gelten ab dem 23. Dezember. Grund ist die weiterhin hohe Inflation durch den Energieschock, der im März begonnen hatte.",
+      "l": "Nach Erhöhungen im Juni und September ist es die dritte Zinsanhebung des Jahres 2026. Die Teuerung lag im November bei 3,7 Prozent nach 4,0 Prozent im Oktober und damit klar über dem Zielwert von zwei Prozent.\n\nZur Begründung verwies die EZB auf den Energieschock seit März, ausgelöst vom Iran-Krieg und Störungen des Schiffsverkehrs durch die Straße von Hormus. Für 2027 erwartet die Notenbank eine Inflation von 3,1 Prozent.\n\nEZB-Präsidentin Christine Lagarde ließ offen, wie die Geldpolitik weiter verläuft. Die Finanzmärkte reagierten erleichtert: Der Dax schloss deutlich fester.",
+      "src": "EZB",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.de.html",
+      "t": "14:15"
+    },
+    {
+      "sub": "Märkte und Konjunktur",
+      "h": "Micron meldet Rekordumsatz von 63,6 Milliarden Dollar",
+      "s": "Der Speicherchiphersteller Micron hat nach US-Börsenschluss ein Rekordquartal vorgelegt: Der Umsatz stieg auf 63,61 Milliarden Dollar, der bereinigte Gewinn je Aktie auf 39,93 Dollar und lag damit über den Erwartungen. Die Aktie gab nachbörslich trotzdem nach.",
+      "l": "Micron legte die Zahlen zum ersten Quartal des Geschäftsjahres 2027 am Donnerstagabend um 22:01 Uhr deutscher Zeit vor. Analysten hatten im Schnitt Umsätze zwischen 61,8 und 62,0 Milliarden Dollar erwartet.\n\nFür das laufende Quartal stellte das Unternehmen einen Umsatz von 68 Milliarden Dollar in Aussicht. Das Geschäft läuft vor allem wegen der riesigen Nachfrage nach Speicherchips für Rechenzentren und die KI-Industrie.\n\nAn der Börse sorgte das starke Quartal trotzdem nicht für Jubel: Die Aktie drehte nachbörslich ins Minus, zeitweise um rund fünf Prozent. Die Erwartungen an den Sektor waren zuletzt so hoch gestiegen, dass selbst Rekordwerte als nicht ausreichend galten.",
+      "src": "Investing.com",
+      "url": "https://de.investing.com/news/stock-market-news/earnings-call-micron-technology-q1-fy2027-sees-record-revenue-epc-boost-in-outlook-4021650",
+      "t": "23:48"
+    },
+    {
+      "sub": "Aktien allgemein",
+      "h": "Dax erholt sich und schließt 1,42 Prozent fester",
+      "s": "Der Dax hat am Donnerstag seine Verluste der Vortage weitgehend wettgemacht und schloss mit 25.175,51 Punkten, 1,42 Prozent höher. Der Index kehrte damit über die Marke von 25.000 Punkten zurück. Getragen wurde die Erholung vom EZB-Entscheid und der starken Tech-Branche.",
+      "l": "Am Mittwoch hatte der Dax noch 1,27 Prozent verloren und unter 25.000 Punkte gerutscht. Am Donnerstag überwog wieder die Zuversicht: Anleger werteten den EZB-Zinsschritt als planbar, und die Aussicht auf die Micron-Zahlen sowie die Rally an der Wall Street sorgten für Rückenwind.\n\nDer Dax schloss im Xetra-Handel bei 25.175,51 Punkten, ein Plus von 352,14 Punkten. Beobachter schauen am Freitag unter anderem auf die Zinsentscheidung der japanischen Notenbank.",
+      "src": "finanzen.at",
+      "url": "https://www.finanzen.at/nachrichten/aktien/optimismus-in-frankfurt-dax-schlussendlich-in-gruen-1036846252",
+      "t": "17:58"
+    },
+    {
+      "sub": "Die 5 weltweit größten Aktien",
+      "h": "Apple verteidigt Platz eins, Nvidia holt Microsoft wieder ein",
+      "s": "Stand: Handelsschluss am 17. Dezember (US-Börse).\n\nPlatz 1: Apple, rund 4,8 Billionen Dollar, plus 0,7 Prozent\n\nPlatz 2: Alphabet, rund 3,4 Billionen Dollar, plus 5 Prozent\n\nPlatz 3: Nvidia, rund 3,31 Billionen Dollar, plus 11 Prozent\n\nPlatz 4: Microsoft, rund 3,26 Billionen Dollar, plus 4 Prozent\n\nPlatz 5: Amazon, rund 2,8 Billionen Dollar",
+      "l": "Nvidia hat Microsoft am Donnerstag wieder überholt und liegt mit rund 48 Milliarden Dollar Vorsprung auf Platz drei. Der Chipkonzern profitierte von einem Kurssprung von etwa elf Prozent nach der Anhörung des US-Handelsministers Lutnick.\n\nAm Vortag lag die Reihenfolge noch anders: Apple, Alphabet, Microsoft, Nvidia, Amazon. Der Abstand zwischen Nvidia und Microsoft ist so gering, dass schon ein schwächerer Handelstag die Reihenfolge wieder drehen kann.\n\nApple verteidigt Platz eins mit deutlichem Abstand. Alphabet folgt auf Platz zwei und hat den Rückstand auf den Spitzenreiter zuletzt etwas verringert.",
+      "unc": true,
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/apples-lead-over-no-2-alphabet-hits-a-record-17-trillion-171340538.html",
+      "t": "16:13"
+    },
+    {
+      "empty": true,
+      "sub": "Anthropic",
+      "h": "Keine Meldungen zu Anthropic",
+      "s": "Im Berichtszeitraum gab es keine Unternehmensmeldungen zu Anthropic."
+    },
+    {
+      "sub": "Goldkurs",
+      "h": "Goldpreis gibt am Freitagmorgen leicht nach",
+      "s": "Der Goldpreis notierte am Freitagmorgen um 04:23 Uhr deutscher Zeit bei 3.678,38 US-Dollar je Feinunze, 0,41 Prozent unter dem Stand des Vortags. Belastend waren ein festerer Dollar und Sorgen vor weiteren Zinserhöhungen der US-Notenbank. Am Donnerstag hatte sich der Preis zuvor noch von einem Zweiwochentief erholt.",
+      "l": "Am Donnerstag hatte sich der Preis von einem Zweiwochentief erholt. Am Freitagmorgen drückten dann ein festerer Dollar und Sorgen vor weiteren Zinserhöhungen der US-Notenbank den Kurs.\n\nGold gilt in unsicheren Zeiten als krisensichere Anlage. Der Preis reagiert zuletzt stark auf Zinserwartungen und Währungsbewegungen.",
+      "src": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/personal-finance/gold-silver-rate-in-india-live-updates-gold-and-silver-prices-today-on-18-december-2026-14106653.html",
+      "t": "04:23"
+    },
+    {
+      "sub": "Bitcoin",
+      "h": "Bitcoin hält sich über 44.500 Dollar, Stimmung bleibt extrem ängstlich",
+      "s": "Der Bitcoin notierte am Freitagmorgen bei rund 45.100 US-Dollar und hielt sich damit über der Marke von 44.500 Dollar. Der Markt ist weiter von Abflüssen aus den US-Bitcoin-ETFs belastet, die Stimmung laut Marktindikator im Bereich extreme Angst. Im Fokus steht die Zinsentscheidung der japanischen Notenbank an diesem Freitag.",
+      "l": "Seit Tagen stehen die US-Bitcoin-ETFs unter Abflussdruck: Anleger ziehen Geld aus den Fonds ab, was den Kurs belastet. Der Angst-und-Gier-Index lag zuletzt im Bereich der extremen Angst.\n\nDie Kursentwicklung ist stark mit der Tech-Branche verknüpft: Am Donnerstag hatte die Rally an der Wall Street dem Bitcoin zunächst Auftrieb gegeben.\n\nAn diesem Freitag entscheidet die Bank of Japan über eine mögliche Zinserhöhung. Höhere Zinsen in Japan gelten als Belastung für riskante Anlagen wie Kryptowährungen.",
+      "src": "KuCoin News",
+      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026",
+      "t": "02:34"
+    }
+  ]
+}

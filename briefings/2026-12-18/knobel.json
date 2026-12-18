@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Die drei Schubladen",
+      "s": "In einer Kommode gibt es drei Schubladen. In der ersten liegen nur Socken, in der zweiten nur Hemden, in der dritten liegen Socken und Hemden gemischt. Auf jeder Schublade klebt ein Etikett. Alle drei Etiketten stimmen nicht. Du darfst aus genau einer Schublade genau ein Teil ziehen, ohne hineinzuschauen. Wie findest du heraus, welche Schublade welche ist?",
+      "sol": "Du ziehst aus der Schublade mit dem Etikett „Socken und Hemden“. Da alle Etiketten falsch sind, liegt dort nur eine einzige Sorte.\n\nAngenommen, du ziehst eine Socke: Dann ist das die Sockenschublade. Die Schublade mit dem Etikett „Hemden“ kann keine Hemden enthalten und auch nicht die Sockenschublade sein, also enthält sie die Mischung. Die Schublade mit dem Etikett „Socken“ enthält folglich nur Hemden.\n\nZiehst du stattdessen ein Hemd, ist es genau umgekehrt: Das Etikett „Socken und Hemden“ ist die Hemdenschublade, das Etikett „Socken“ enthält die Mischung und das Etikett „Hemden“ nur Socken. So sind alle drei Schubladen eindeutig bestimmt."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Der Uhrmacher und die Wartefrist",
+      "s": "Ein Uhrmacher arbeitet jeden Tag genau 8 Stunden. An einem Monat mit 22 Arbeitstagen fallen pro Arbeitstag im Schnitt 12 Reparaturen an, wobei jede Reparatur im Schnitt 30 Minuten dauert. Wie viel Prozent seiner Arbeitszeit bleiben dem Uhrmacher in diesem Monat insgesamt für andere Arbeiten übrig?",
+      "sol": "Die Gesamtarbeitszeit im Monat beträgt 22 Tage mal 8 Stunden, also 176 Stunden. Für Reparaturen fallen 22 mal 12, also 264 Reparaturen an, jede dauert im Schnitt 0,5 Stunden, zusammen also 132 Stunden.\n\nFür andere Arbeiten bleiben damit 176 minus 132, also 44 Stunden übrig. Auf die Gesamtarbeitszeit bezogen sind das 44 von 176 Stunden, also exakt ein Viertel.\n\nDem Uhrmacher bleiben demnach 25 Prozent seiner Arbeitszeit für andere Arbeiten."
+    }
+  ]
+}
