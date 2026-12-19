@@ -123,8 +123,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 /* ---------- Spiegel-Modus (Firefox): eine Kopie des Seiteninhalts wird im Glas verzerrt ---------- */
 .mirror{position:absolute;inset:0;border-radius:inherit;overflow:hidden;z-index:0;background:var(--bg);pointer-events:none}
 .mirror .mclone{position:absolute;left:0;top:0;margin:0;pointer-events:none;will-change:transform}
-.mirror .mrow{position:absolute;left:0;top:0;display:flex;gap:2px;padding:5px;will-change:transform}
-.mirror .mrow span{font:600 14px var(--ui);padding:8px 15px;white-space:nowrap;color:var(--ink);text-shadow:0 1px 6px rgba(0,0,0,.45)}
+.mirror .mclip{position:absolute;inset:0;overflow:hidden;filter:blur(2.5px)}
+.mirror .mrow{position:absolute;left:0;top:0;will-change:transform}
+.mirror .mrow span{position:absolute;display:flex;align-items:center;justify-content:center;font:600 14px var(--ui);white-space:nowrap;color:var(--ink);text-shadow:0 1px 6px rgba(0,0,0,.45)}
 .glass.mir{background:none;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 10px 28px rgba(0,0,0,.30),0 2px 6px rgba(0,0,0,.2)}
 .glass.mir::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:3;
   background:radial-gradient(130% 150% at 12% -12%,rgba(255,255,255,0.220) 0.0%,rgba(255,255,255,0.212) 6.9%,rgba(255,255,255,0.192) 13.8%,rgba(255,255,255,0.163) 20.7%,rgba(255,255,255,0.128) 27.6%,rgba(255,255,255,0.092) 34.4%,rgba(255,255,255,0.057) 41.3%,rgba(255,255,255,0.028) 48.2%,rgba(255,255,255,0.008) 55.1%,rgba(255,255,255,0.000) 62.0%),radial-gradient(120% 140% at 96% 122%,rgba(255,255,255,0.120) 0.0%,rgba(255,255,255,0.116) 6.7%,rgba(255,255,255,0.105) 13.3%,rgba(255,255,255,0.089) 20.0%,rgba(255,255,255,0.070) 26.7%,rgba(255,255,255,0.050) 33.3%,rgba(255,255,255,0.031) 40.0%,rgba(255,255,255,0.015) 46.7%,rgba(255,255,255,0.004) 53.3%,rgba(255,255,255,0.000) 60.0%),rgba(255,255,255,.025);
@@ -331,10 +332,13 @@ function fillMirror(m){
   pg.removeAttribute('id');pg.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));
   pg.querySelectorAll('button,a').forEach(e=>{e.tabIndex=-1});
   pg.classList.add('mclone');pg.setAttribute('aria-hidden','true');pg.style.width=view.offsetWidth+'px';
-  m.page=pg;m.wrap.append(pg);m.lab=null;
+  m.page=pg;m.lab=null;
+  if(m.kind==='lens'){const clip=document.createElement('div');clip.className='mclip';clip.append(pg);m.wrap.append(clip)} // Seite unter der Linse unscharf wie unter der Leiste, Beschriftung bleibt scharf
+  else m.wrap.append(pg);
   if(m.kind==='lens'){
     const row=document.createElement('div');row.className='mrow';
-    row.innerHTML=[...tabsIn.querySelectorAll(':scope > button')].map(b=>`<span>${esc(b.textContent)}</span>`).join('');
+    // jede Beschriftung exakt an der gemessenen Position des echten Reiters (sonst summieren sich Abweichungen)
+    tabsIn.querySelectorAll(':scope > button').forEach(b=>{const sp=document.createElement('span');sp.textContent=b.textContent;sp.style.cssText=`left:${b.offsetLeft}px;top:${b.offsetTop}px;width:${b.offsetWidth}px;height:${b.offsetHeight}px`;row.append(sp)});
     m.lab=row;m.wrap.append(row);
   }
   updateMirror(m);
@@ -622,7 +626,7 @@ addEventListener('keydown',e=>{
 });
 
 addEventListener('resize',()=>{measure();spy();syncMirrors();kickMirror()});
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{measure();spy()});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{measure();spy();syncMirrors()});
 
 /* ---------- Start ---------- */
 async function init(){
