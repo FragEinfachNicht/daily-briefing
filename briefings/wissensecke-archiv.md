@@ -108,3 +108,8 @@
 2026-12-18 | Der Saturn würde in Wasser schwimmen
 2026-12-18 | Der Baikalsee ist der tiefste See der Erde
 2026-12-18 | Jede Zunge hat einen einzigartigen Abdruck
+2026-12-19 | Eine Glühbirne in Kalifornien leuchtet seit 1901 ununterbrochen
+2026-12-19 | Ohne Relativitätstheorie würden GPS-Uhren täglich um 38 Mikrosekunden falsch gehen
+2026-12-19 | In der Schweiz dürfen Meerschweinchen nicht einzeln gehalten werden
+2026-12-19 | Der kürzeste Linienflug der Welt dauert rund 90 Sekunden
+2026-12-19 | Das Nike-Swoosh-Logo kostete 1971 nur 35 US-Dollar

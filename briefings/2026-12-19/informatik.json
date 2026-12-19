@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Microsoft beschleunigt Umstellung auf quantensichere Verschlüsselung",
+      "s": "Microsoft zieht die Umstellung seiner kritischen Produkte und Dienste auf Post-Quanten-Verschlüsselung vor: Statt 2029 soll sie nun bis Ende 2027 abgeschlossen sein. Auslöser ist eine Warnung der US-Geheimdienstagentur NSA, dass Durchbrüche bei der KI die heutige Kryptografie gefährden könnten. Microsoft ist zudem dem Post-Quanten-Kryptografie-Bündnis der Linux Foundation beigetreten.",
+      "l": "Die Sorge hinter der Entscheidung: Wer heute verschlüsselte Daten abfängt und speichert, könnte sie später mit Quantencomputern entschlüsseln. KI-Systeme beschleunigen nach Einschätzung der NSA zudem die Entwicklung solcher Rechner.\n\nPost-Quanten-Verfahren sind Verschlüsselungsmethoden, die auch gegen Angriffe mit Quantencomputern bestehen sollen. Microsoft will sie bis Ende 2027 in kritischen Produkten und Diensten etabliert haben, zwei Jahre früher als ursprünglich geplant.\n\nZudem arbeitet das Unternehmen in der Post-Quantum Cryptography Alliance der Linux Foundation an Standards mit. Neue Sicherheitstools für Entwickler sollen Anfang 2027 erscheinen.",
+      "src": "CNA",
+      "url": "https://www.channelnewsasia.com/business/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-threats-6726101",
+      "t": "18:01"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "Bundestag beschließt dreimonatige Speicherpflicht für IP-Adressen",
+      "s": "Der Bundestag hat am Freitag, 18. Dezember, eine anlasslose Speicherung von IP-Adressen für drei Monate beschlossen. Für das Gesetz stimmten die Fraktionen von Union und SPD, dagegen stimmten Grüne, Linke und AfD. Damit endet vorerst ein jahrzehntelanger Streit über die sogenannte Vorratsdatenspeicherung.",
+      "l": "Die Speicherpflicht soll helfen, Straftaten aufzuklären, die im Netz begangen werden oder bei denen Messenger und digitale Dienste eine Rolle spielen. Die IP-Adresse ist die Anschrift eines Geräts im Internet; weil Anbieter sie laufend neu vergeben, ließ sich bislang oft nicht nachvollziehen, wer wann eine Adresse nutzte.\n\nAusgenommen sind Berufsgeheimnisträger wie Anwälte, Ärzte und Journalisten. Bei konkretem Verdacht sollen zudem anlassbezogen Verkehrsdaten gesichert werden können.\n\nDer Europäische Gerichtshof hatte 2022 eine flächendeckende anlasslose Vorratsdatenspeicherung für unvereinbar mit EU-Recht erklärt, aber engere Regelungen ausdrücklich offen gelassen. Datenschützer bewerten das nun beschlossene Gesetz weiterhin als tiefen Eingriff in das Kommunikationsgeheimnis.",
+      "src": "Tagesschau",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html",
+      "t": "13:21"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Linux Mint 27 „Adrien“ ist da - LTS-Release mit voller Wayland-Unterstützung",
+      "s": "Das Linux-Mint-Team hat Version 27 des beliebten Linux-Systems veröffentlicht. „Adrien“ ist ein Langzeit-Support-Release mit Updates bis 2031, basiert auf Ubuntu 26.04 LTS und bringt Kernel 7.0 sowie Cinnamon 6.8 mit, dessen Wayland-Sitzung nun vollständig unterstützt wird. Künftig erscheint Mint jährlich statt alle sechs Monate.",
+      "l": "Die Wayland-Sitzung von Cinnamon ist aus dem Experimentierstadium heraus und deckt unter anderem 3D-Beschleunigung, HiDPI-Displays, fraktionale Skalierung, Tastaturlayouts, Eingabemethoden und Touchpads ab. Hinzu kommen ein neuer Installer und viele eigene neue Anwendungen.\n\nDer Sprung von Mint 22.3 direkt auf 27 erklärt sich aus einem neuen Nummernschema: Die Distribution wechselte von halbjährlichen auf jährliche Releases, die Nummern folgen künftig dem Kalenderjahr. Version 28 wird also 2027 erwartet.\n\nProjektleiter Clement Lefebvre sagte, in über zwei Jahrzehnten habe er kaum eine Version mit so vielen Änderungen erlebt. Mint 27 erscheint in den Editionen Cinnamon, Xfce und MATE.",
+      "src": "Linuxiac",
+      "url": "https://linuxiac.com/linux-mint-27-officially-released-with-full-wayland-support/",
+      "t": "13:34"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Tails 7.19.1 schließt die Linux-Lücke „Dirty Wrap“",
+      "s": "Das anonymisierende Linux-System Tails ist in der Version 7.19.1 erschienen. Das Zwischen-Update schließt unter anderem die Schwachstelle „Dirty Wrap“ (CVE-2026-145930), die Angreifern lokal Root-Rechte verschaffen kann, und hebt den Linux-Kernel auf 6.12.122 an. Zudem behebt die Version Boot-Probleme bei mit Rufus geschriebenen Installationsmedien.",
+      "l": "Die Lücke Dirty Wrap erhält in der Bewertung einen CVSS-Score von 7,8 und erlaubt lokalen Angreifern nach Analysen, sich Root-Rechte auf betroffenen Linux-Systemen zu verschaffen. Wer ein System physisch oder über ein kompromittiertes Konto erreicht, kann so vollständige Kontrolle übernehmen.\n\nTails ist ein von einem USB-Stick startendes System, das Internetverbindungen über das Anonymisierungsnetzwerk Tor leitet und keine Spuren auf dem Rechner hinterlässt. Es wird unter anderem von Journalisten und Aktivisten genutzt, weshalb Sicherheitsupdates dort besonders wichtig sind.\n\nNutzerinnen und Nutzern wird empfohlen, zeitnah auf 7.19.1 zu aktualisieren. Das Update behebt außerdem ein Problem, das beim Booten von mit dem Werkzeug Rufus erstellten Sticks auftrat.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/Anonymisierendes-Linux-Tails-7-19-1-schliesst-Sicherheitsluecken-11566079.html",
+      "t": "13:46"
+    }
+  ]
+}

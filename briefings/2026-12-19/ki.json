@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Neue Modelle und Releases",
+      "h": "OpenAI stellt GPT-Live-1.2 vor: ChatGPT sieht und hört gleichzeitig",
+      "s": "OpenAI hat mit GPT-Live-1.2 ein neues Sprach- und Videomodell für ChatGPT vorgestellt, das gleichzeitig hören und sprechen sowie über die Smartphone-Kamera sehen kann. Damit versteht das Modell, was die Kamera zeigt, und kann auch geteilte Bildschirminhalte einbeziehen. Für kostenpflichtige Tarife wird es zum Standard im Sprachmodus, in der API ist es ebenfalls verfügbar.",
+      "l": "Das Modell arbeitet vollduplex: Es kann zuhören, während es selbst spricht, sodass sich Gespräche ähnlich natürlich unterbrechen lassen wie beim Telefonieren. Neu ist vor allem der Sehsinn: Nutzerinnen und Nutzer können die Kamera auf ein Dokument, ein Gerät oder eine Szene richten und dazu Fragen stellen, auch der geteilte Bildschirm fließt ein.\n\nFür die Tarife Plus, Pro, Business und Enterprise wird GPT-Live-1.2 die Standardoption im Sprachmodus. Für die kostenlosen und günstigen Tarife gibt es eine abgespeckte Variante. Insgesamt sind 15 neue Stimmen dazu gekommen.\n\nMit dem Schritt baut OpenAI den Alltagseinsatz aus: Wer ChatGPT live mitsehen lässt, kann es zum Beispiel beim Kochen, Reparieren oder Lernen begleiten lassen.",
+      "src": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "t": "17:00"
+    },
+    {
+      "sub": "Neue Modelle und Releases",
+      "h": "Google startet Gemini Helium - schneller Nachfolger von Hydrogen",
+      "s": "Google hat mit Gemini Helium ein neues, schnelles und günstiges KI-Modell gestartet, das den erst vor gut einem Monat eingeführten Vorgänger Hydrogen ersetzt. Es ist für umfangreiche Standard-Workloads, parallele Teil-Agenten und komplexe Alltagsaufgaben gedacht. In der API kostet es 1,50 US-Dollar pro Million Eingabe- und 7,50 US-Dollar pro Million Ausgabe-Tokens.",
+      "l": "Laut Google verarbeitet Helium 251 Tokens pro Sekunde. Das Unternehmen nennt als Zielgruppen vor allem Dienste mit sehr hohem Anfragevolumen, etwa Chat-Assistenten, Übersetzung oder Massenverarbeitung von Dokumenten.\n\nDie Preisstrategie fällt auf: Der Wettbewerb um KI-Nutzer verlagert sich zunehmend auf den Preis pro Aufgabe. Google rechnet vor, dass Programmieraufgaben mit Helium 20 bis 30 Prozent günstiger werden als mit dem Vorgänger.\n\nDas Modell verzichtet bewusst auf die Generationenzahl vor dem Namen und ist weltweit in der Gemini-App, in der API, in Workspace und im KI-Modus der Suche verfügbar. Hydrogen war erst im November gestartet.",
+      "src": "9to5Google",
+      "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+      "t": "17:00"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "ChatGPT-Agenten Dots ziehen auf die Apple Watch",
+      "s": "OpenAI bringt seine persönlichen Agenten „Dots“ auf die Apple Watch. Voraussetzung sind WatchOS 26 und ein kostenpflichtiges OpenAI-Konto. Die Agenten können demnach auf Home, Kontakte, Erinnerungen und Slack zugreifen und vom Handgelenk aus Aufgaben übernehmen.",
+      "l": "Dots sind personalisierte Agenten, die Routineaufgaben eigenständig erledigen sollen, von Erinnerungen bis zu Nachrichten in Teams. Auf der Uhr sind die Einsätze kompakter: kurze Mitteilungen, Bestätigungen und schnelle Nachfragen gehören zum Bild.\n\nDie Beschränkung auf Bezahlkonten zeigt, wie OpenAI sein Agenten-Angebot stufenweise ausrollt. Zuerst kamen die Dots auf iPhone und Desktop, jetzt folgt das Handgelenk als dritter Ort.\n\nFür Beobachter ist der Schritt ein weiteres Zeichen, dass KI-Anbieter die Bedienoberflächen neu ordnen: Statt Apps zu öffnen, sollen Agenten Aufgaben direkt erledigen, wo der Nutzer gerade ist.",
+      "src": "Engadget",
+      "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+      "t": "10:02"
+    },
+    {
+      "sub": "Forschung",
+      "h": "Wiener KI-Modell verbessert Vorhersagen zu Krankheitsrisiken",
+      "s": "Ein Modell des Wiener Complexity Science Hub kann Gesundheitsrisiken genauer vorhersagen, weil es nicht nur die Zahl der Vorerkrankungen zählt, sondern auch deren Reihenfolge und zeitliche Abstände berücksichtigt. Die Forschenden werteten dafür österreichweite Krankenhausdaten von 7,4 Millionen Menschen aus. Die Studie erschien im Fachmagazin npj Digital.",
+      "l": "Bislang wird die Krankheitslast eines Menschen meist als sogenannter Komorbiditätsindex berechnet, der nur Diagnosen zusammenzählt. Das Modell von Katharina Ledebur und Kollegen vom Complexity Science Hub nimmt zusätzlich in den Blick, wann welche Erkrankung auftrat und wie schnell die Aufenthalte folgten.\n\nDas verändert Einschätzungen spürbar: Bei Menschen mit ähnlichem klassischem Index stufte das Modell einen Teil als deutlich gefährdeter ein. In der als risikoreicher eingestuften Gruppe traten bei 61 Prozent innerhalb von fünf Jahren eine bisher nicht dokumentierte Krankheit oder der Tod ein, in der Vergleichsgruppe nur bei 49 Prozent.\n\n„Dies kann helfen, die medizinische Versorgung gezielter auszurichten“, erklärte Ledebur. Denkbar sind künftig gezieltere Vorsorgeuntersuchungen für besonders gefährdete Patientinnen und Patienten.",
+      "src": "ORF Wien",
+      "url": "https://wien.orf.at/stories/3384246/",
+      "t": "10:02"
+    }
+  ]
+}

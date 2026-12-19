@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "sub": "Technik",
+      "h": "Eine Glühbirne in Kalifornien leuchtet seit 1901 ununterbrochen",
+      "s": "In der kalifornischen Stadt Livermore hängt eine Glühbirne, die seit 1901 fast ununterbrochen leuchtet. Die nur rund vier Watt starke Birne gilt als eine der langlebigsten der Welt und hat mehrere Umzüge überstanden. Sie hängt heute in einer Feuerwache und ist rund um die Uhr über eine Webcam zu verfolgen."
+    },
+    {
+      "sub": "Astronomie",
+      "h": "Ohne Relativitätstheorie würden GPS-Uhren täglich um 38 Mikrosekunden falsch gehen",
+      "s": "Die Uhren der GPS-Satelliten müssten ohne Korrekturen rund 38 Mikrosekunden pro Tag falsch gehen. Ursache ist die Relativitätstheorie: Die geringere Gravitation in der Umlaufbahn lässt die Uhren schneller laufen, die hohe Fluggeschwindigkeit bremst sie wieder aus. Ohne Korrektur würde die Positionsbestimmung täglich um rund zehn Kilometer abweichen."
+    },
+    {
+      "sub": "Alltag",
+      "h": "In der Schweiz dürfen Meerschweinchen nicht einzeln gehalten werden",
+      "s": "Die schweizerische Tierschutzgesetzgebung stuft Meerschweinchen als gesellige Tiere ein: Sie müssen mindestens paarweise gehalten werden. Hintergrund ist, dass die Tiere in der Natur in Gruppen leben und einzeln leiden würden. Stirbt ein Partner, helfen mancherorts Vermittlungsdienste, die nachfolgende Meerschweinchen vermitteln."
+    },
+    {
+      "sub": "Rekord",
+      "h": "Der kürzeste Linienflug der Welt dauert rund 90 Sekunden",
+      "s": "Zwischen den schottischen Orkney-Inseln Westray und Papa Westray verkehrt der kürzeste planmäßige Linienflug der Welt. Die Strecke ist rund 2,7 Kilometer lang, die offizielle Flugzeit liegt bei etwa 90 Sekunden, mit Rückenwind geht es noch schneller. Betrieben wird die Verbindung von der Fluggesellschaft Loganair."
+    },
+    {
+      "sub": "Wirtschaft",
+      "h": "Das Nike-Swoosh-Logo kostete 1971 nur 35 US-Dollar",
+      "s": "Das weltbekannte Nike-Logo, der Swoosh, wurde 1971 von der Grafikstudentin Carolyn Davidson entworfen. Für den Entwurf erhielt sie damals 35 US-Dollar. Als das Unternehmen später an die Börse ging, stattete man sie zur Würdigung ihres Designs mit Aktien aus."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Bauer, Wolf, Ziege und Kohl müssen über den Fluss",
+      "s": "Ein Bauer muss mit seinem Boot einen Fluss überqueren und nimmt Wolf, Ziege und einen Korb Kohl mit. Das Boot fasst außer ihm immer nur eine der drei Sachen. Bleiben Wolf und Ziege allein, frisst der Wolf die Ziege. Bleiben Ziege und Kohl allein, frisst die Ziege den Kohl. Wie schafft der Bauer alles unversehrt ans andere Ufer?",
+      "sol": "Er fährt zuerst die Ziege über und lässt Wolf und Kohl zurück, die sich nichts antun können. Dann fährt er leer zurück, nimmt den Wolf mit und bringt die Ziege sofort wieder mit zurück ans Startufer. Dort lässt er die Ziege und nimmt den Kohl mit zum Wolf hinüber. Zuletzt holt er die Ziege. In sieben Fahrten sind alle drei sicher drüben, und Wolf oder Kohl standen nie allein neben der Ziege."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Welche Zahl folgt in dieser Reihe?",
+      "s": "Eine Zahlenreihe beginnt so: 1, 11, 21, 1211, 111221. Welche Zahl kommt als nächste?",
+      "sol": "Jede Zeile beschreibt laut die vorherige: „eins“ ergibt 11 (eine 1), dann 21 (zwei Einsen), dann 1211 (eine 2, eine 1), dann 111221 (eine 1, eine 2, zwei Einsen). 111221 gelesen ergibt drei Einsen, zwei Zweien und eine Eins - die nächste Zahl lautet also 312211."
+    }
+  ]
+}
