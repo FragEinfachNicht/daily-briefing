@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Forschung",
+      "h": "Science kürt KI-Mathematik zum Durchbruch des Jahres",
+      "s": "Das Fachmagazin Science hat den Einzug der künstlichen Intelligenz in die Mathematik zum Durchbruch des Jahres 2026 gekürt. Binnen weniger Monate haben KI-Systeme danach Beweise für einige der bekanntesten ungelösten Probleme vorgelegt: OpenAI veröffentlichte im September eine Lösung für das Navier-Stokes-Problem, im November folgte laut ORF-Bericht ein Beweis der Riemannschen Vermutung durch Anthropic.",
+      "l": "Die Millennium-Probleme gelten als die wichtigsten offenen mathematischen Fragestellungen. Das Clay-Institut schreibt seit dem Jahr 2000 für jede Lösung eine Million Dollar aus, gelöst war bis vor Kurzem nur eines der sieben Probleme. Dass Modelle hier liefern könnten, hielten viele noch vor wenigen Monaten für ausgeschlossen.\n\nDie britische Wissenschaftszeitschrift New Scientist spricht von einem „Tsunami“ an Beweisen durch die KI, an manchen hätten Menschen seit Jahrzehnten oder Jahrhunderten gearbeitet. Noch im Herbst hatte der Fields-Medaillenträger Terence Tao betont, KI sei vor allem ein mächtiges Werkzeug, und im Oktober einen Riemann-Beweis für das Jahr 2050 erwartet.\n\nWie schnell sich das Blatt gewendet hat, zeigt ein Rückblick: 2024 galt es noch als kleine Sensation, dass ein OpenAI-Modell sich unter den besten 500 Studierenden der US-Mathe-Olympiade qualifizierte. Die Auszeichnung durch Science macht deutlich, dass die Fachwelt den Wandel inzwischen als epochal bewertet.",
+      "src": "science.ORF.at",
+      "url": "https://science.orf.at/stories/3238681/",
+      "t": "07:00"
+    },
+    {
+      "sub": "Forschung",
+      "h": "OpenAI veröffentlicht Manuskript zur Birch-und-Swinnerton-Dyer-Vermutung",
+      "s": "OpenAI hat am Samstag, 19. Dezember, ein rund 900-seitiges Manuskript veröffentlicht, das einen Beweis der Rang-Vermutung von Birch und Swinnerton-Dyer für elliptische Kurven über den rationalen Zahlen beansprucht. Es wäre eine der größten Leistungen der Mathematik. Geprüft hat das Werk aber noch niemand.",
+      "l": "Die Vermutung gehört zu den sieben Millennium-Problemen, für deren Lösung das Clay-Institut je eine Million Dollar ausgesetzt hat. OpenAI stellte das Manuskript in seinem Mathe-Repository bereit, zusammen mit drei weiteren Vorabdrucken vom selben Tag. Ein zentraler Teil der Behauptung, der führende Koeffizient, bleibt laut Bericht offen, und ein fachliches Gutachten gibt es nicht.\n\nDas Werk reiht sich in eine Serie ein: Im September veröffentlichte OpenAI eine Lösung des Navier-Stokes-Problems, im November folgte laut ORF-Bericht ein Riemann-Beweis von Anthropic. Science hat die KI-Mathematik inzwischen zum Durchbruch des Jahres gekürt.\n\nSolange kein unabhängiges Gutachten vorliegt, gilt die Behauptung als ungeprüft. Zugleich zeigt der Fall, dass KI-Systeme nun Forschungsdokumente von einer Größe produzieren, deren Überprüfung selbst zu einer enormen Aufgabe wird.",
+      "src": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/openai-proof-birch-swinnerton-dyer/",
+      "t": "05:35"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "US-Luftfahrtbehörde will Aufgaben von Fluglotsen teils an KI übertragen",
+      "s": "Die US-Luftfahrtbehörde FAA treibt laut einem Bericht der New York Times den Einsatz von KI in der Flugsicherung trotz Kritik mit hohem Tempo voran. KI-Programme sollen Flugzeuge in großen Höhen selbstständig dirigieren, Menschen sollen die Abläufe nur noch in Ausnahmefällen kontrollieren. Demokratische Abgeordnete und eigene Fachleute warnen vor dem Tempo.",
+      "l": "Die FAA nutzt seit September im Großraum Washington das KI-System SMART, das Flugpläne, Wetterdaten, Flughafenkapazitäten und den Zustand des Luftraums analysiert, um den Verkehrsfluss vorherzusagen und Konflikte zu erkennen. Am 10. November wurde das System landesweit eingeführt.\n\nDer stellvertretende Leiter der FAA-Flugverkehrsabteilung, Chris Wilbanks, erklärte Bericht zufolge Mitarbeitenden bei einer Sitzung im November, die Behörde wolle über die Testphase hinausgehen. Das Vorhaben befinde sich in einem frühen Stadium, ein genauer Zeitplan fehle.\n\nDer Bericht erwähnt, dass zwei erfahrene Beamte von ihren Posten entbunden wurden, nachdem sie sich über das Tempo der KI-Einführung besorgt gezeigt hatten. Zwei Dutzend demokratische Abgeordnete im Repräsentantenhaus äußerten ernsthafte Bedenken. Eine vergleichbare Automatisierung der Flugsicherung gibt es in Europa bislang nicht.",
+      "src": "ORF",
+      "url": "https://orf.at/stories/3451477",
+      "t": "08:23"
+    },
+    {
+      "sub": "Forschung",
+      "h": "KI lernt das Verstehen von Hundegebell, Wildtiere als nächstes Ziel",
+      "s": "Forscher der University of Michigan und des mexikanischen Instituts INAOE haben KI-Modelle mit Aufnahmen von 74 Hunden trainiert, um aus dem Gebell vier verschiedene Reaktionen zu unterscheiden. Ein Modell, das zuvor auch 960 Stunden menschliche Sprache gehört hatte, lag in rund 62 Prozent der Fälle richtig. Für die Verständigung mit Wildtieren winkt ein Millionenpreis.",
+      "l": "Für die 2024 vorgestellte Studie klingelten und klopften die Forscher wiederholt an Haustüren in den mexikanischen Städten Tepic und Puebla und zeichneten das Gebell auf. Im Test mussten die Modelle bei Hunden, die sie noch nie gehört hatten, vier Reaktionen auf Fremde unterscheiden, darunter gewöhnliches und besonders aggressives Bellen.\n\nDas Modell, das nur an Hundelauten gelernt hatte, lag in gut 58 Prozent der Fälle richtig, das sprachvorbereitete Modell in rund 62 Prozent. Ob der Hund den Postboten vertreiben oder seinen Menschen rufen wollte, bleibt allerdings offen. Die Übertragung menschlicher Sprachmodelle auf Tierlaute zeigt aber, wie viel Struktur solche Signale enthalten.\n\nBerliner Zeitung zufolge hat KI unter anderem geholfen herauszufinden, dass sich Elefanten möglicherweise gegenseitig Namen geben. Für Fortschritte bei der Verständigung mit Wildtieren winkt ein Millionenpreis, einzelne KI-Forscher sehen in der Entwicklung zugleich Risiken.",
+      "src": "Berliner Zeitung",
+      "url": "https://www.berliner-zeitung.de/article/ki-lernt-die-sprache-der-tiere-doch-eine-entdeckung-bereitet-forschern-sorgen-10719423",
+      "t": "17:54"
+    }
+  ]
+}

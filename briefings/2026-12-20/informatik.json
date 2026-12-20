@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Ein GitHub-Konto stahl Code-Schlüssel aus neun Open-Source-Projekten",
+      "s": "Ein einzelnes GitHub-Konto hat nach Untersuchungen des Sicherheitsunternehmens SafeDep am 18. und 19. Dezember in neun Open-Source-Projekten schädlichen Code zur Ausführung gebracht, indem es ganz normale Pull-Requests stellte. In zwei Projekten, darunter die Gemini CLI, gelangten dabei tatsächlich Geheimdaten nach außen. Die Test- und Vorschau-Builds der Projekte führten den Code jeweils binnen Sekunden aus.",
+      "l": "Der Ablauf ist ein Lehrstück über die Risiken automatisierter Builds: Am 18. Dezember um 19:31 Uhr UTC lief in der Gemini CLI ein Workflow, der den Gemini-API-Schlüssel verschlüsselt als öffentliches Artefakt veröffentlichte. Am 19. Dezember um 13:25 Uhr gab das Projekt Genesis Details zu einem privaten Repository und den Namen seiner CI-Schlüssel preis. Zwischen 15:07 und 17:51 Uhr luden sieben Web-Projekte, darunter Supabase, Excalidraw, MUI, Chakra UI und nodejs.org, verschlüsselte Daten aus Vercel- und Netlify-Vorschau-Builds an einen externen Dienst hoch. Ob dabei Geheimnisse abflossen, ist ungeklärt, nodejs.org meldete, keine Schlüssel seien verloren gegangen.\n\nAlle Angriffe stammten vom selben Konto mit derselben Commit-Adresse und folgten demselben Muster: Ein automatisch laufender Befehl wird verändert, das Ergebnis mit einem RSA-Schlüssel verschlüsselt und nach außen geschickt. Zwei weitere Versuche scheiterten. Projektbetreiber prüfen, wie sie Vorschau-Builds externer Beiträge künftig besser absichern können.",
+      "src": "SafeDep",
+      "url": "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase",
+      "t": "13:00"
+    },
+    {
+      "sub": "Hardware und Chips",
+      "h": "Micron, Samsung und TSMC investieren zusammen über 143 Milliarden Dollar in US-Chipfabriken",
+      "s": "Micron, Samsung und TSMC haben zusätzliche Investitionen von zusammen mehr als 143 Milliarden US-Dollar (rund 134 Milliarden Euro) in Chipfertigung in den USA angekündigt. Micron baut für rund 25 Milliarden Dollar eine Fabrik für die Endmontage von HBM-Speicherchips im Bundesstaat New York, Samsung stockt sein Texas-Engagement von 37 auf 133 Milliarden Dollar auf. Der US-Halbleiterverband spricht von einem Wiederaufschwung der amerikanischen Chipindustrie.",
+      "l": "Die Produktion von HBM-Speicherchips ist auf Jahre ausgebucht, weil die Nachfrage aus dem KI-Sektor hoch ist. Genau darum geht es bei Micron: In Marcy im Bundesstaat New York entsteht die erste US-Anlage für fortschrittliche Verpackungstechnologien von High-Bandwidth Memory. Damit holt der Konzern das personalintensive Backend, also die letzten Fertigungsschritte der Schaltkreise, nach Jahrzehnten der Verlagerung nach Asien zurück in die USA.\n\nSamsung erhöht seine Investitionen in Texas von 37 auf 133 Milliarden Dollar, TSMC plant einen neuen Fertigungscampus im texanischen Brazos County für 22,6 Milliarden Dollar. Die Semiconductor Industry Association sprach von einem Wiederaufschwung, Verbandspräsident Michael Robbins sagte, das Projekt schaffe Zehntausende amerikanische Arbeitsplätze.\n\nIndustriepolitisch zeichnen sich zwei Ansätze ab: Die frühere Regierung Biden setzte vor allem auf Subventionen aus dem CHIPS Act, die Regierung Trump setzt verstärkt auf Protektionismus und politischen Druck auf die Konzerne.",
+      "src": "Oiger",
+      "url": "https://oiger.de/2026/12/19/micron-samsung-und-tsmc-stecken-143-milliarden-dollar-in-neue-us-chipfabriken/199517",
+      "t": "16:18"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "Photoshop und Lightroom bekommen Schalter zum Deaktivieren der KI-Funktionen",
+      "s": "Adobe hat in Photoshop und Lightroom eine Option eingeführt, mit der sich die generativen KI-Funktionen vollständig abschalten lassen. Verfügbar ist der Schalter in Photoshop 28.1, Lightroom Classic 16.1 und Lightroom 10.1. Ausgelöst wurde der Schritt unter anderem durch die Kritik der New York Times und Beschwerden über falsche KI-Kennzeichnungen.",
+      "l": "Genügt ein Klick: In den Einstellungen lässt sich die Option „Generative KI-Funktionen aktivieren“ abwählen, schon arbeiten die Programme ohne die KI-Werkzeuge. Weil Adobe die neuen Versionen im Laufe der Woche stufenweise ausrollt, fehlt der Schalter bei manchen Nutzern zunächst. Auf dem Mac liegt die Option unter Photoshop, Einstellungen, Generative KI, unter Windows entsprechend im Bearbeiten-Menü.\n\nDer Schritt geschah nicht freiwillig: Die New York Times hatte ihren Fotografen im vergangenen Monat die Nutzung der neuesten Photoshop-Version untersagt, weil unklar war, welche Werkzeuge auf generativer KI beruhen. Zudem markierten Facebook und Instagram mehrfach leicht bearbeitete Fotos fälschlich als KI-generiert.\n\nAuch der Wettbewerb wirkte mit: Der Hersteller Capture One wirbt damit, dass KI dort optional ist, und die Nachrichtenagentur Associated Press hat ihre Bildbearbeitung inzwischen auf Capture One umgestellt. Die Times erklärte, sie warte auf weitere Verbesserungen, bevor sie zurückkehre.",
+      "src": "heise online",
+      "url": "https://www.heise.de/en/news/Adobe-s-AI-kill-switch-and-Fujifilm-s-hacker-warning-Photo-News-Week-51-2026-11566655.html",
+      "t": "05:55"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Linux-Kernel: Fünf Stable-Versionen erscheinen gemeinsam, von 7.3.10 bis 6.1.196",
+      "s": "Die Kernel-Entwickler haben am Samstag, 19. Dezember, fünf Stable-Versionen des Linux-Kernels veröffentlicht: 7.3.10, 6.18.69, 6.12.123, 6.6.166 und 6.1.196. Es handelt sich um reine Korrektur-Updates ohne neue Funktionen. Nutzer erhalten die neuen Versionen über die üblichen Update-Kanäle ihrer Distribution.",
+      "l": "Der Sammel-Update umfasst alle gerade gepflegten Zweige: die aktuelle Linie 7.3, den Zweig 6.18 und die langlebigen Versionen 6.12, 6.6 und 6.1, die viele Distributionen und eingebettete Geräte weiterhin einsetzen. Alle fünf Versionen erschienen am selben Tag, was zeigt, dass das Stable-Team die Prüfung und Freigabe der Woche gebündelt hat.\n\nStable-Regeln schreiben vor, dass nur wichtige Fehlerbehebungen in solche Updates kommen, keine neuen Funktionen und keine Umstrukturierungen. Für Anwender bedeutet das: Wer auf einer dieser Linien arbeitet, bekommt Korrekturen, ohne dass sich Konfigurationen oder Schnittstellen ändern.\n\nBesonders die Langzeit-Versionen sind wichtig, weil Unternehmen und Embedded-Hersteller auf ihnen aufbauen. Distributionen übernehmen die Versionen in ihre Paketquellen, ein manuelles Eingreifen ist in der Regel nicht nötig.",
+      "src": "FOSSWire",
+      "url": "https://fosswire.org/news/linux-stable-kernels-7310-61869-612123-66166-and-61196-relea",
+      "t": "21:04"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Cybervorfall bei Shelly Cloud: Nutzer müssen Passwörter ändern",
+      "s": "Nach unbefugten Zugriffen auf seine Cloud-Infrastruktur zwingt der Smart-Home-Hersteller Shelly alle Nutzer zum Zurücksetzen ihrer Zugangsdaten. Angreifer hatten Zugriff auf Backup-Kopien der Kontendatenbank mit E-Mail- und IP-Adressen. Nach dem Update auf die Firmware-Version 4.1.15 müssen zudem Verknüpfungen zu Alexa, Google Home oder SmartThings neu eingerichtet werden.",
+      "l": "Der Zugriff wurde dem Unternehmen zufolge am Donnerstag, 17. Dezember, entdeckt und noch am selben Tag beendet. In einem vorausgegangenen Beitrag hieß es, Angriffsversuche seien bereits seit Mittwoch beobachtet worden. Die Untersuchungen laufen noch.\n\nShelly erklärt, die Angreifer hätten auf Backup-Kopien der Shelly-Cloud-Kontendatenbank zugegriffen. Diese enthalten E-Mail-Adressen und IP-Adressen von Geräten. Im Update-System sei keine bösartige Firmware entdeckt worden, Sicherheitslücken in Firmware oder Cloud habe man ebenfalls nicht gefunden.\n\nAls mögliche Folge nennt das Unternehmen, dass Angreifer versuchen könnten, die gespeicherten, gehashten Passwörter zu knacken. Besonders gefährdet sind kurze oder gängige Passwörter, etwa wenn Nutzer dieselben Zugangsdaten auch für andere Dienste verwenden. Zudem warnen die Betreiber vor glaubwürdigeren Phishing-Mails, die sich auf den Vorfall beziehen könnten.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html",
+      "t": "05:52"
+    }
+  ]
+}

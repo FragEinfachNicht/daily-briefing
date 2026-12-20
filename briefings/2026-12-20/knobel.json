@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Socken im dunklen Schrank: Wie viele Greifversuche nötig?",
+      "s": "In einem dunklen Schrank liegen zehn schwarze und zehn weiße Socken, ordentlich durcheinander. Das Licht ist defekt, du kannst keine Farben unterscheiden. Wie viele Socken musst du mindestens herausgreifen, um sicher ein farbgleichen Paar zu haben?",
+      "sol": "Drei Socken genügen. Es gibt nur zwei Farben, also können drei gezogene Socken unmöglich alle drei verschiedene Farben haben: Nach dem Schubfachprinzip sind immer mindestens zwei davon gleichfarbig. Mit nur zwei Socken wäre es möglich, eine schwarze und eine weiße zu erwischen, deshalb reichen zwei nicht. Die Gesamtzahl der Socken spielt dabei keine Rolle, entscheidend ist nur die Zahl der Farben."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Anna und Ben sind zusammen 40 Jahre alt: wie alt ist jeder?",
+      "s": "Anna und Ben sind zusammen 40 Jahre alt. Vor genau zehn Jahren war Ben nur ein Drittel so alt wie Anna. Wie alt sind die beiden heute?",
+      "sol": "Ansatz: A + B = 40 und vor zehn Jahren galt 3 mal (B − 10) = A − 10. Die zweite Gleichung aufgelöst ergibt A = 3B − 20. Eingesetzt in die erste Gleichung: 3B − 20 + B = 40, also 4B = 60, B = 15 und A = 25. Probe: Anna und Ben sind zusammen 25 + 15 = 40 Jahre alt. Vor zehn Jahren waren sie 15 und 5, und 15 ist tatsächlich dreimal so alt wie 5. Anna ist also 25, Ben 15."
+    }
+  ]
+}

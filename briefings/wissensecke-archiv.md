@@ -113,3 +113,7 @@
 2026-12-19 | In der Schweiz dürfen Meerschweinchen nicht einzeln gehalten werden
 2026-12-19 | Der kürzeste Linienflug der Welt dauert rund 90 Sekunden
 2026-12-19 | Das Nike-Swoosh-Logo kostete 1971 nur 35 US-Dollar
+2026-12-20 | Der Jupitermond Europa birgt vermutlich mehr flüssiges Wasser als die Erde
+2026-12-20 | Fußabdrücke auf dem Mond bleiben Millionen Jahre erhalten
+2026-12-20 | Schmetterlinge schmecken mit ihren Füßen
+2026-12-20 | Fingernägel wachsen etwa doppelt so schnell wie Fußnägel
