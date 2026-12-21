@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Cyberangriff trifft australisches Innenministerium",
+      "s": "In Australien ist eine Welle von Cyberangriffen auch das Innenministerium getroffen. Das Ministerium bestätigte einen Cybervorfall und nahm einige Online-Formulare und Portale vom Netz. Zuvor waren bereits der Handelskonzern Woolworths und andere große Unternehmen angegriffen worden.",
+      "l": "Der Vorfall beim Innenministerium ist der bisher prominenteste in einer Serie von Angriffen. Zuvor hatte der Handelsriese Woolworths einen Angriff gemeldet, der nach Unternehmensangaben einen Schaden von mehr als 100 Millionen Euro verursachte und Daten von rund 14 Millionen Kunden betraf. Die Online-Bestellung und die Lieferdienste sollen erst 2027 wieder vollständig laufen. Auch Aldi und Kmart waren betroffen, insgesamt zählen die Behörden mehr als 60 angegriffene Organisationen.\n\nZu Umfang und Urhebern des Angriffs auf das Ministerium machte es zunächst keine Angaben.",
+      "src": "tagesschau",
+      "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
+      "t": "09:17"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Nadella warnt: KI lässt Angreifern kaum noch Zeit zum Patchen",
+      "s": "Microsoft-Chef Satya Nadella warnt vor einer Verschiebung in der Cybersicherheit: KI mache Angriffe so schnell, dass Firmen für kritische Updates manchmal nur noch Minuten statt Wochen hätten. Seinen Angaben zufolge liegt zwischen dem Ausnutzen einer Schwachstelle und ihrer Waffenisierung im Median weniger als ein Tag.",
+      "l": "Nadella legt seine Warnung in einem Essay mit dem Titel The asymmetry of fire dar. Ein Angreifer müsse nur eine einzige Schwachstelle finden, Verteidiger müssten dagegen jede Schwachstelle und deren Varianten finden und schließen. Ein Unternehmen, das früher eine Woche Zeit zum Testen eines kritischen Patches hatte, habe heute manchmal nur noch Minuten, weil Angreifer die Lücke bereits ausnutzten.\n\nDer Microsoft-Bericht Digital Defense Report 2026 beziffert die Zeitspanne zwischen dem erstmaligen Ausnutzen einer Schwachstelle in der Wildnis und ihrer Waffenisierung auf im Median weniger als 24 Stunden. Für kritische Lücken in öffentlich erreichbaren Systemen brauchten Unternehmen laut Bericht aber 30 bis 60 Tage. Nadella fordert unter anderem, dass KI-Entwickler Verteidigern frühzeitig vertrauenswürdigen Zugang zu fortgeschrittenen Fähigkeiten geben und Regierungen diplomatische Druckmittel nutzen.",
+      "src": "The Tribune (ANI)",
+      "url": "https://www.tribuneindia.com/news/business/businesses-may-have-only-minutes-to-patch-vulnerabilities-as-ai-accelerates-cyberattacks-nadella",
+      "t": "03:37"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Linux 7.4: Letzte große Kernel-Version des Jahres ist da",
+      "s": "Die Linux-Gemeinde hat die Kernel-Version 7.4 freigegeben, die letzte große Version in diesem Jahr. Wichtigste Neuerung ist die Standardunterstützung für HDMI 2.1 mit Fixed Rate Link im AMD-Grafiktreiber. Außerdem ersetzt eine Rust-Implementierung den bisherigen C-Treiber für Androids Binder.",
+      "l": "Der AMD-Grafiktreiber AMDGPU setzt HDMI 2.1 mit Fixed Rate Link nun standardmäßig ein, damit kommen Variable Refresh Rate, Auto Low Latency Mode und FreeSync mit passenden Monitoren ohne Zusatzeinstellungen. Der Treiber für Androids Interprozesskommunikation Binder ist nun in Rust geschrieben und ersetzt die bisherige C-Implementierung.\n\nIm Dateisystembereich bringt 7.4 für ext4 die neue Mountoption buffered_iomap, NTFS unterstützt nun benannte Datenströme. Neue Hardware-Unterstützung gibt es unter anderem für Apples M4 und A18 Pro sowie Googles Tensor G5.",
+      "src": "Linuxiac",
+      "url": "https://linuxiac.com/linux-kernel-7-4-released/",
+      "t": "22:40"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "Telekom macht Glasfaser für 2,5 Millionen weitere Anschlüsse buchbar",
+      "s": "Die Deutsche Telekom hat 2026 Glasfaseranschlüsse für 2,5 Millionen weitere Haushalte und Firmen buchbar gemacht. Damit erreicht das Netz bundesweit 15 Millionen Anschlüsse. Für 2027 plant der Konzern erneut rund 2,5 Millionen zusätzliche Anschlüsse.",
+      "l": "Im Schnitt machte die Telekom 2026 rund 10.000 Glasfaseranschlüsse pro Arbeitstag verfügbar, im November waren es mit 281.000 so viele wie in keinem anderen Monat. Nach Konzernangaben entfallen zwei von drei neuen Glasfaseranschlüssen in Deutschland auf die Telekom, ausgebaut wurde auch in mehr als 1.800 kleinen Gemeinden.\n\nRund jeder dritte Anschluss entsteht mit Partnern. Eine Kooperation mit e.discom und WEMACOM soll rund 220.000 Haushalten in Brandenburg und Mecklenburg-Vorpommern Zugang zu Glasfaser bringen.",
+      "src": "Retail-News",
+      "url": "https://retail-news.de/telekom-glasfaser-ausbau-bilanz-2026/",
+      "t": "12:03"
+    }
+  ]
+}

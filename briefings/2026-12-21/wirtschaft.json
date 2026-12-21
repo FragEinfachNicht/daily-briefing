@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "sub": "Märkte und Konjunktur",
+      "h": "Unternehmen am Wochenende: Vinci senkt Ausblick, Tesla plant Jobs",
+      "s": "Der Bautenkonzern Vinci senkt seinen Gewinnausblick 2026 wegen einer neuen französischen Sonderabgabe um rund 460 Millionen Euro. Das Tesla-Werk Grünheide will laut Werksleitung eine substanzielle vierstellige Zahl neuer Mitarbeiter einstellen. Außerdem planen die Techniker Krankenkasse und die Hamburger Ersatzkasse HEK eine Fusion.",
+      "l": "Die französische Sonderabgabe auf Fernverkehrsinfrastrukturen belastet Vinci, das unter anderem Autobahnen und Flughäfen betreibt: Der Gewinnausblick für 2026 wird um rund 460 Millionen Euro gesenkt.\n\nDas Tesla-Werk Grünheide beschäftigt derzeit rund 13.000 Menschen. „Eine substanzielle vierstellige Anzahl“ neuer Mitarbeiter plane das Werk, sagte Werksleiter André Thierig.\n\nBei den Krankenkassen planen die Techniker Krankenkasse und die Hamburger Ersatzkasse HEK eine Fusion. Details zu Namen und Zeitplan wurden zunächst nicht genannt.",
+      "src": "Ariva.de",
+      "url": "https://www.ariva.de/news/dpa-afx-ueberblick-unternehmen-die-wichtigsten-meldungen-12247581",
+      "t": "20:35"
+    },
+    {
+      "sub": "Märkte und Konjunktur",
+      "h": "Ölpreis auf Wochenhoch: Tankerangriffe schüren Lieferängste",
+      "s": "Der Ölpreis hat nach einer Reihe von Angriffen auf Tanker im Nahen Osten deutlich zugelegt. Die Brent-Sorte aus der Nordsee kostete am Freitag 90,15 US-Dollar je Barrel, rund 0,6 Prozent mehr als am Vortag. Auslöser sind die höchsten täglichen Angriffszahlen seit Beginn des Iran-Kriegs.",
+      "l": "Die Brent-Sorte hatte am Donnerstag bereits um 2,8 Prozent auf 88,60 US-Dollar zugelegt, am Freitag stieg sie um 0,56 Prozent auf 90,15 US-Dollar. Anfang der Woche hatte der Preis noch bei 82,89 US-Dollar gelegen, seitdem gewann er gut acht Prozent.\n\nAuslöser sind Angriffe auf Handelsschiffe: Die britische Seeorganisation UKMTO meldete am Donnerstag fünf Angriffe auf Tanker, die höchste Zahl an einem Tag seit Beginn des Iran-Kriegs Ende Februar. Innerhalb einer Woche gab es zwölf Vorfälle in der Straße von Hormus, durch die normalerweise rund 23 Millionen Barrel Rohöl am Tag fließen. Ein Tanker im Golf von Aden wurde versenkt. Händler fürchten Störungen der Lieferungen aus der Region.",
+      "src": "Wallstreet-Online",
+      "url": "https://www.wallstreet-online.de/nachricht/21865095-oelpreis-an-tanker-angriffe-schueren-lieferaengste",
+      "t": "07:41"
+    },
+    {
+      "sub": "Aktien allgemein",
+      "h": "Kurze Börsenwoche: Zinsentscheide und Datenflut bis Mittwoch",
+      "s": "An den deutschen Börsen läuft nur eine kurze Handelswoche: Wegen der Feiertage ist Xetra nur von Montag bis Mittwoch geöffnet. Am Mittwoch stehen mit dem US-Preisindex PCE und der dritten Schätzung zum US-Wachstum wichtige Daten an. Am Montag legt das DIW sein Konjunkturbarometer und die Bundesbank ihren Monatsbericht vor.",
+      "l": "Am Dienstag stehen außerdem Geschäftszahlen von Hornbach und Baywa auf dem Programm. Höhepunkt ist der Mittwoch: Dann erscheint der US-Preisindex PCE, der von der Notenbank Fed als wichtigster Inflationsindikator betrachtet wird, dazu die dritte Schätzung zum US-Wirtschaftswachstum.\n\nWegen der Feiertage bleibt der Handel am 24. und 25. Dezember geschlossen, in den USA gilt ähnliches. Investoren rechnen in den Feiertagen mit geringen Umsätzen.",
+      "src": "Wallstreet-Online",
+      "url": "https://www.wallstreet-online.de/nachricht/21865185-zinsentscheide-datenflut-kurze-boersenwoche",
+      "t": "07:47"
+    },
+    {
+      "sub": "Die 5 weltweit größten Aktien",
+      "h": "Apple bleibt wertvollstes Unternehmen der Welt",
+      "s": "Apple führt die Liste der wertvollsten Unternehmen mit einem Börsenwert von rund 4,91 Billionen US-Dollar an, Stand ist der Handelsschluss am Freitag, 18. Dezember. Es folgen Alphabet, Nvidia, Microsoft und Amazon. Die Rangfolge hat sich gegenüber dem Vortag nicht verschoben.",
+      "l": "Platz 1: Apple, rund 4,91 Billionen US-Dollar, plus 2,75 Prozent.\n\nPlatz 2: Alphabet, rund 3,47 Billionen US-Dollar, plus 0,92 Prozent.\n\nPlatz 3: Nvidia, rund 3,40 Billionen US-Dollar, plus 2,50 Prozent.\n\nPlatz 4: Microsoft, rund 3,36 Billionen US-Dollar, plus 2,95 Prozent.\n\nPlatz 5: Amazon, rund 2,86 Billionen US-Dollar, plus 1,91 Prozent.\n\nDie US-Börsen waren über das Wochenende geschlossen, die Zahlen beziehen sich daher auf den letzten Handelstag, Freitag, den 18. Dezember. Gegenüber dem Vortag gab es keine Verschiebungen in den Top 5.",
+      "src": "StockAnalysis",
+      "url": "https://stockanalysis.com/list/biggest-companies/",
+      "t": "22:00"
+    },
+    {
+      "sub": "Anthropic",
+      "h": "Kritik an Anthropic: Nvidia und Musk missbilligen Vortraining-Sperre",
+      "s": "Anthropic will ab seinem nächsten Opus-Modell keine Hilfe mehr beim Pretraining fremder Sprachmodelle geben, am Wochenende nahm die Kritik daran Fahrt auf. Der offizielle KI-Account von Nvidia nannte die Beschränkung verwirrend, Elon Musk stimmte zu. Eine Entwicklergruppe reagiert mit einer Lizenz, die Anthropic ausschließt.",
+      "l": "Anthropics Mitgründer Sam McCandlish hatte am Freitag in einem Blogbeitrag angekündigt, dass das nächste Claude-Opus-Modell Anfragen zu Pretraining-Forschung ablehnen wird, etwa zu Trainingsdaten, Tokenizern, Architekturen und Skalierung. Die interne Forschung des Unternehmens bleibt ausgenommen.\n\nAm Samstagabend US-Zeit schaltete sich Nvidias offizieller KI-Account auf X ein: „Trying to restrict research confuses us“, schrieb er und verlinkte ein Video von Chef Jensen Huang, in dem er für offene KI wirbt. Elon Musk antwortete knapp: „Good point“. Nvidia ist zugleich Investor bei Anthropic, in der Frage von Chip-Exportbeschränkungen Richtung China hatten beide zuletzt unterschiedliche Positionen.\n\nIn der Entwicklergemeinde reagieren einige mit eigenen Mitteln: Eine Gruppe namens The Shop veröffentlichte die Lizenz MIT plus NO CLAUDE, die allen Nutzern übliche Rechte gibt, nicht aber Anthropic. Bis Sonntagnachmittag sammelte das Repository rund 9.900 Sterne.",
+      "src": "The Next Web",
+      "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
+      "t": "17:51"
+    },
+    {
+      "sub": "Goldkurs",
+      "h": "Goldkurs: Zweiter Wochenverlust in Folge",
+      "s": "Der Goldpreis lag am Samstagvormittag bei 3.656,90 US-Dollar je Feinunze, 36,60 US-Dollar unter dem Schlussstand vom Freitag. Über die Woche verlor Gold damit rund zwei Prozent, nach bereits einem Minus in der Vorwoche. Belastend wirkten Erwartungen weiterer Zinserhöhungen der US-Notenbank und ein starker Dollar.",
+      "l": "Der Dezember-Future an der Comex schloss den Freitag bei 3.659,10 US-Dollar, ein Minus von 55,20 US-Dollar oder 1,49 Prozent. Der Februarkontrakt gab über die Woche 65,80 US-Dollar nach. Am Freitag hatte der Kurs zeitweise bis auf 3.630 US-Dollar nachgegeben. Auch Silber verlor 1,26 Prozent auf 43,13 US-Dollar.\n\nAls Gründe galten Erwartungen weiterer Zinserhöhungen der US-Notenbank Fed und ein Dollar auf dem höchsten Stand seit mehr als anderthalb Jahren. Höhere Zinsen und Renditen machen das zinslose Edelmetall für Anleger unattraktiver. Der Kursstand stammt laut dem Ticker von Kitco vom Samstag, 11:18 Uhr deutscher Zeit.",
+      "src": "Eastern Herald",
+      "url": "https://easternherald.com/market/gold-price-today-december-20-2026/",
+      "t": "11:18"
+    },
+    {
+      "sub": "Bitcoin",
+      "h": "Bitcoin bei rund 45.650 US-Dollar: Spekulationen über Satoshi-Coins",
+      "s": "Der Bitcoin notierte am Montagmorgen kurz vor 6 Uhr bei rund 45.650 US-Dollar, gut 1,7 Prozent unter dem Stand von Sonntagfrüh. Am Samstag hatte die Währung noch kurz über 47.000 US-Dollar gelegen. Diskutiert wurde am Wochenende eine Prognose von Adam Back, der zufolge Satoshi Nakamoto seine Coins eines Tages bewegen wird.",
+      "l": "Auslöser der Debatte war ein Beitrag von Adam Back, dem Erfinder von Hashcash, der im Bitcoin-Whitepaper erwähnt wird. Er schrieb, er gehe davon aus, dass Satoshi Nakamoto seine rund 1,1 Millionen Bitcoin im Wert von etwa 50 Milliarden US-Dollar eines Tages bewegen werde. Die frühesten Coins gelten seit über 15 Jahren als unberührt.\n\nIn der Community wird seit Wochen diskutiert, ob zur Abwehr künftiger Quantencomputer alte Coins eingefroren werden sollten. Kritiker wenden ein, ein solcher Eingriff würde zentrale Versprechen von Bitcoin brechen. Kurslich reagierte der Markt am Wochenende kaum: Am Samstag kletterte die Währung über 47.000 US-Dollar, am Montagmorgen lag sie wieder bei rund 45.650.",
+      "src": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+      "t": "06:15"
+    }
+  ]
+}

@@ -117,3 +117,7 @@
 2026-12-20 | Fußabdrücke auf dem Mond bleiben Millionen Jahre erhalten
 2026-12-20 | Schmetterlinge schmecken mit ihren Füßen
 2026-12-20 | Fingernägel wachsen etwa doppelt so schnell wie Fußnägel
+2026-12-21 | Die Mikrowelle verdankt ihre Erfindung einer geschmolzenen Schokotafel
+2026-12-21 | Die berühmte Londoner U-Bahn-Karte folgt einem Stromlaufplan
+2026-12-21 | Das Möbiusband hat nur eine Seite und nur einen Rand
+2026-12-21 | Der Papierflieger-Weltrekord liegt bei gut 77 Metern

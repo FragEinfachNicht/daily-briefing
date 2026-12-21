@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "sub": "Raumfahrt",
+      "h": "SpaceX verschiebt Starship-Start wegen Leck im Bodensystem",
+      "s": "SpaceX hat den Start von Starship Flight 16 rund 21 Minuten vor dem Abheben abgebrochen. Grund war ein Leck im bodenseitigen System zum Betanken. Elon Musk kündigte einen neuen Versuch für Montag an, frühestens 22:00 Uhr deutscher Zeit.",
+      "l": "Der Startabbruch wurde am Sonntag um 21:05 Uhr deutscher Zeit verkündet. Musk schrieb auf der Plattform X: „Postponing Starship launch to tomorrow“. Als Reserve gilt der Dienstag, danach wäre wegen der Bahnfenster der 4. Januar 2027 der früheste neue Termin.\n\nFlight 16 sollte erstmals beide Stufen des Raketensystems zurückholen, auch die Oberstufe per Fang mit dem Startturm. Flight 15 hatte am 13. November den ersten Fang einer Oberstufe geschafft.",
+      "src": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+      "t": "22:05"
+    },
+    {
+      "sub": "Umwelt und Klima",
+      "h": "Sturm Diane wütet in Nordspanien, Mann nach Sturz in Fluss vermisst",
+      "s": "Der Sturm Diane hat Nordspanien am Sonntag mit schweren Böen und hohem Wellengang getroffen. Für Teile der Region galt bis zum Abend die höchste Warnstufe. Im Baskenland fiel ein Mann in den Fluss Urumea und wird vermisst, die Suche musste wegen des Wetters unterbrochen werden.",
+      "l": "Die Behörden hatten für Teile Nordspaniens die Rotwarnstufe ausgerufen, sie galt bis zum Sonntagabend. Gemeldet wurden Böen über 100 Stundenkilometern und Wellen von mehreren Metern Höhe. In Barcelona gab es nahe der Sagrada Família einen Verletzten.\n\nIm Baskenland stürzte ein Mann in den Fluss Urumea, er wird seitdem vermisst. Die Suchaktion musste nach Angaben der Behörden wegen der Wetterbedingungen ausgesetzt werden, wann sie fortgesetzt werden kann, war zunächst offen.",
+      "src": "The Local",
+      "url": "https://www.thelocal.es/20261220/one-missing-as-storm-batters-northern-spain",
+      "t": "19:45"
+    },
+    {
+      "sub": "Forschung und Entdeckungen",
+      "h": "Forscher beobachten Zwischenschritte beim Abbau von Ewigkeitschemikalien",
+      "s": "Forschern des New Jersey Institute of Technology und der University of Missouri gelang es, flüchtige Zwischenprodukte beim thermischen Abbau von PFAS zu beobachten. Die Chemikalien gelten wegen ihrer stabilen Kohlenstoff-Fluor-Bindungen als schwer zerstörbar. Die Ergebnisse erscheinen in Nature Communications.",
+      "l": "Mit einer Flammen-Massenspektrometrie in Echtzeit, Isotopenmarkierung und chemischem Abfangen zeigten die Forscher, wie die Kohlenstoffketten der PFAS-Moleküle unter großer Hitze kürzer werden und Bindungen zwischen Kohlenstoff und Fluor oder Schwefel gespalten werden. Offen bleibt laut der Studie, was am Ende mit dem Fluor geschieht und wie vollständig die Zerstörung gelingt.\n\nPFAS stecken in vielen Produkten, etwa in antihaftbeschichtetem Geschirr, wasserabweisenden Stoffen und Löschschäumen. Die Autoren hoffen, dass die Erkenntnisse helfen, belastete Materialien wirksamer zu behandeln und dabei schädliche Nebenprodukte, Energieverbrauch und Kosten zu senken.",
+      "src": "Phys.org",
+      "url": "https://phys.org/news/2026-12-uncovers-hidden-chemicals.html",
+      "t": "14:00"
+    },
+    {
+      "sub": "Natur",
+      "h": "Waldhund: Kamerafallen belegen, wie selten die Raubtierart zu sehen ist",
+      "s": "Der Waldhund aus Südamerika gehört zu den am seltensten gesichteten Raubtieren der Welt. Forscher der Wildlife Conservation Society werteten dafür Wildkamera-Aufnahmen aus sieben Ländern aus: In mehr als 600.000 Kamera-Nächten gab es nur zwölf Nachweise von 14 Tieren. Die Art gilt als potenziell gefährdet.",
+      "l": "Die Auswertung umfasste Aufnahmen von 97 Standorten zwischen 2001 und 2025. Von den zwölf Nachweisen stammen die Tiere aus Bolivien, Brasilien, Kolumbien und Ecuador, in den übrigen Ländern blieben die Kameras ohne Fund.\n\nDie Weltnaturschutzunion IUCN listet den Waldhund, wissenschaftlich Speothos venaticus, als potenziell gefährdet. Der WCS-Forscher Robert Wallace hält angesichts der dünnen Datenlage eine Neubewertung für möglich.",
+      "src": "Tierwelt",
+      "url": "https://www.tierwelt.ch/artikel/hunde/waldhund-auf-kamerafallen-warum-die-art-so-selten-zu-sehen-ist",
+      "t": "14:03"
+    },
+    {
+      "sub": "Umwelt und Klima",
+      "h": "Grünes Weihnachten: Kein Schnee bis in mittlere Lagen",
+      "s": "Wer in Deutschland ein weißes Weihnachten erwartet, wird weitgehend enttäuscht: Bis in mittlere Lagen bleibt es nach aktueller Prognose grün. Kräftige Windböen gibt es nur an der Küste und auf den Gipfeln. Für Schnee reicht die Luft in den kommenden Tagen nicht aus.",
+      "l": "Nach der Prognose bleibt es bis in mittlere Lagen winterlich grün, für ein weißes Fest reicht die Luft nicht. Eine Ausnahme bilden höhere Lagen der Mittelgebirge und der Alpen. Kräftige Windböen sind derweil nur an der See und auf den Gipfeln zu erwarten.",
+      "src": "wetter.net",
+      "url": "https://www.wetter.net/wetter-news/gruene-weihnachten-in-deutschland-sturmboeen-nur-auf-den-bergen",
+      "t": "06:48"
+    }
+  ]
+}

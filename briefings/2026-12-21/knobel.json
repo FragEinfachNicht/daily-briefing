@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Wer hat welches Haustier?",
+      "s": "Anna, Ben und Clara wohnen nebeneinander. Jeder von ihnen hält genau eines von drei Haustieren: einen Hund, eine Katze oder einen Vogel. Weder Anna noch Clara besitzen den Hund. Clara hält keine Vögel, weil sie allergisch auf sie reagiert. Wer hält welches Tier?",
+      "sol": "Clara hält weder den Hund noch einen Vogel, also die Katze. Anna besitzt nicht den Hund, also den Vogel. Bleibt für Ben der Hund. Probe: Jeder hat genau ein Tier, und keine der Bedingungen wird verletzt."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Wie viele Nullen hat 100 Fakultät?",
+      "s": "Wie viele Nullen stehen am Ende der Zahl 100 Fakultät, also beim Produkt 1 mal 2 mal 3 bis 100?",
+      "sol": "Jede Null am Ende entsteht durch den Faktor 10, also 2 mal 5. Zweien gibt es mehr als genug, deshalb zählt man die Fünfen in den Faktoren: 100 geteilt durch 5 ergibt 20, 100 geteilt durch 25 ergibt 4, zusammen 24. Die Zahl 100 Fakultät endet also auf 24 Nullen."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "sub": "Alltag",
+      "h": "Die Mikrowelle verdankt ihre Erfindung einer geschmolzenen Schokotafel",
+      "s": "Der Raytheon-Ingenieur Percy Spencer bemerkte 1945, dass eine Schokoladentafel in seiner Jackentasche schmolz, als er vor einem Radar-Magnetron stand. Er probierte danach unter anderem Popcorn aus und meldete das Prinzip zum Patent an. 1947 kam das erste Gerät namens Radarange auf den Markt."
+    },
+    {
+      "sub": "Geschichte",
+      "h": "Die berühmte Londoner U-Bahn-Karte folgt einem Stromlaufplan",
+      "s": "1933 entwarf der technische Zeichner Harry Beck den Plan des Londoner Schienennetzes nicht mehr geografisch, sondern nach dem Schema eines elektrischen Schaltplans: nur waagerechte, senkrechte und diagonale Linien unter 45 Grad. Das Prinzip wurde zum Vorbild für Nahverkehrspläne weltweit."
+    },
+    {
+      "sub": "Mathematik",
+      "h": "Das Möbiusband hat nur eine Seite und nur einen Rand",
+      "s": "Klebt man einen Papierstreifen mit einer halben Drehung zum Ring, erhält man eine Fläche mit nur einer Seite und einer einzigen Kante. Schneidet man das Band längs in der Mitte auf, entsteht kein zweites Band, sondern ein einzelnes, längeres Band."
+    },
+    {
+      "sub": "Technik",
+      "h": "Der Papierflieger-Weltrekord liegt bei gut 77 Metern",
+      "s": "2022 flog ein Papierflieger des US-Teams um Dillon Ruble, Garrett Jensen und Nathan Erickson 77,13 Meter weit und stellte damit einen neuen Rekord auf. Die drei waren Ingenieure bei Boeing und ließen sich beim Entwurf von schnellen Flugzeugen inspirieren."
+    }
+  ]
+}
