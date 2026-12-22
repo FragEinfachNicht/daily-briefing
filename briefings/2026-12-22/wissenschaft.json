@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "sub": "Raumfahrt und Natur",
+      "h": "SpaceX startet Starship zum 16. Testflug und fängt Booster am Turm",
+      "s": "Rund einen Tag nach einem Startabbruch wegen eines Lecks in der Bodeninfrastruktur hat SpaceX Starship am Montagabend um 22:13 Uhr deutscher Zeit gestartet. Etwa sechs Minuten später fing das Unternehmen die erste Stufe erneut am Startturm ein, erstmals einen Booster der neuen dritten Version. Die Oberstufe soll rund 22 Stunden später ebenfalls eingefangen werden.",
+      "l": "Der sogenannte Flight 16 war am Sonntag kurz vor dem Start abgebrochen worden, weil die Betankungsanlage undicht war. Beim zweiten Anlauf hob der Verbund aus Booster und Oberstufe planmäßig ab; beide Stufen stammen erstmals komplett aus der neuen Block-3-Generation. Als Nutzlast beförderte Starship 24 Starlink-Satelliten.\n\nDer Fang der Oberstufe ist für Dienstagabend geplant. Gelingt er, hätte SpaceX erstmals beide Stufen eines Flugs zurückgeholt, ein entscheidender Schritt zum Ziel der vollständigen Wiederverwendbarkeit. Beim letzten Flug im November war die Oberstufe nach dem Orbitumlauf erstmals eingefangen worden, der Booster ging damals im Golf von Mexiko in Stücke.",
+      "src": "Raumfahrer.net",
+      "url": "https://www.raumfahrer.net/mo-21-12-2026-starship-testflug-16-erfolgreich-gestartet/",
+      "t": "05:26"
+    },
+    {
+      "sub": "Forschung und Entdeckungen",
+      "h": "Asteroid Bennu liefert fehlenden Baustein der Energiechemie des Lebens",
+      "s": "In Proben des Asteroiden Bennu haben Forscher erstmals Triphosphat nachgewiesen. Zuvor waren auf dem Asteroiden bereits Adenin und Ribose gefunden worden, zwei weitere Bausteine der energiereichen Moleküle, die in allen Zellen Energie speichern und transportieren. ATP selbst fehlt weiterhin, alle Zutaten dafür sind aber nun nachgewiesen.",
+      "l": "Das Team um Hiroshi Naraoka von der japanischen Raumfahrtagentur JAXA berichtet in der Fachzeitschrift Nature Astronomy zudem über Phosphatketten mit zwei bis sieben Einheiten sowie über Phosphoester, eine weitere Stoffklasse. Die Proben stammen aus der Mission Osiris-Rex der US-Raumfahrtbehörde NASA, die im September 2023 gut 121 Gramm Material von Bennu zur Erde brachte.\n\nBereits früher waren auf Bennu Ammoniak, alle fünf Nukleobasen, 14 der 20 natürlichen Aminosäuren sowie Ribose und Glucose gefunden worden. Nachgewiesen wurde Triphosphat aber nicht in Form von ATP, dem universellen Energieträger der Zelle; das hätte auf Leben hingedeutet. Die Funde zeigen laut den Forschern, dass wichtige chemische Zutaten des Lebens im jungen Sonnensystem weit verbreitet waren.",
+      "src": "Universe Today",
+      "url": "https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule",
+      "t": "04:33"
+    },
+    {
+      "sub": "Natur",
+      "h": "Forscher filmen seltene Tiefsee-Anglerfische: 19 Begegnungen in 40 Jahren",
+      "s": "Das Meeresforschungsinstitut MBARI hat Aufnahmen von sieben selten beobachteten Tiefsee-Anglerfischarten zusammengestellt. In fast 40 Jahren Tiefseeforschung sind nur 19 bestätigte Begegnungen mit diesen Tieren dokumentiert. Eine Aufnahme zeigt als weltweit einziges bekanntes Video ein lebendes Jungtier.",
+      "l": "Tiefsee-Anglerfische leben in mehreren tausend Metern Tiefe und locken Beutetiere mit einem leuchtenden Ködern an. Weibchen werden deutlich größer als Männchen, die im Extremfall dauerhaft an ihnen parasitieren. Die neuen Aufnahmen zeigen laut MBARI, wie viel unentdeckt bleibt: Einige der Arten sind erst wenige Male gesichtet worden. Die Aufnahmen entstanden mit bemannten Tauchbooten, die dafür Tausende Stunden im Wasser verbringen.",
+      "src": "Schwäbische Zeitung",
+      "url": "https://www.schwaebische.de/panorama/nach-40-000-stunden-warten-im-wasser-bekommen-forscher-sie-endlich-zu-gesicht-5097869",
+      "t": "05:50"
+    },
+    {
+      "sub": "Gesellschaft",
+      "h": "Studie: 28 Prozent der Österreicher glauben an geheime Weltlenkung",
+      "s": "28 Prozent der in Österreich Befragten stimmen der Aussage zu, dass die Geschicke der Menschheit im Geheimen von einer weltweiten Organisation gesteuert werden. Das ergibt das Wissenschaftsbarometer 2026 der Österreichischen Akademie der Wissenschaften. Unter Menschen, die sich vom Staat entfremdet fühlen, sind es 81 Prozent.",
+      "l": "Die Akademie befragt für das Barometer regelmäßig, wie die Bevölkerung zu Forschung und Wissenschaft steht. Rund 11 Prozent der Befragten ordnet die ÖAW der Gruppe der Entfremdeten zu; in ihr ist die Zustimmung zu Verschwörungserzählungen mit 81 Prozent besonders hoch. Akademiepräsident Heinz Faßmann warnte, solche Denkweisen gingen oft mit antisemitischen Deutungsmustern einher.\n\nZugleich bleibt das Vertrauen in die Wissenschaft laut der Studie stabil hoch.",
+      "src": "ORF.at",
+      "url": "https://science.orf.at/stories/3238733/",
+      "t": "06:58"
+    },
+    {
+      "sub": "Medizin und Gesundheit",
+      "h": "BMJ-Studie: Bei Metal-Musikern leben Schlagzeuger am längsten",
+      "s": "Eine Studie im Fachmagazin The BMJ hat das Sterberisiko von mehr als 614.000 Metal-Musikern aus 172.769 Bands ausgewertet. Demnach hatten Sänger das höchste Risiko, Schlagzeuger das niedrigste. Anlass war der Running Gag der Filmkomödie This Is Spinal Tap, wonach kaum ein Metal-Schlagzeuger überlebt.",
+      "l": "Das Team um Keith Pennington und Leo Schmallenbach nutzte die Online-Datenbank Encyclopaedia Metallum und betrachtete die Jahre 1950 bis 2025. Auf 100.000 Personenjahre kamen bei Sängern 72,5 Todesfälle, bei Gitarristen 61,1, bei Bassisten 61,1 und bei Schlagzeugern 58,4. Keyboarder wiesen mit einem Faktor von 0,81 gegenüber Gitarristen das geringste Risiko auf.\n\nDie Auswertung bezieht sich auf rund 13,1 Millionen Personenjahre. Dass Frontleute stärker betroffen sind als Schlagzeuger, widerspricht dem Popmythos; die Autoren präsentieren die Zahlen mit einem Augenzwinkern, haben sie aber vollständig aus der Datenbank erhoben.",
+      "src": "ERR News",
+      "url": "https://news.err.ee/1609909839/study-metal-band-vocalists-die-younger-than-drummers",
+      "t": "14:48"
+    },
+    {
+      "sub": "Astronomie",
+      "h": "Forscher: Stern von Bethlehem war wohl kein natürlicher Himmelskörper",
+      "s": "Ein Physiker am Massachusetts Institute of Technology hat 529 Millionen astronomische Objekte durchgerechnet, die zwischen 12 und 1 vor Christus über Bethlehem gestanden haben könnten. Sein Fazit: Der Stern aus der Weihnachtsgeschichte lässt sich mit keinem davon in Einklang bringen. Die Studie erschien im Fachmagazin npj Heritage Science.",
+      "l": "Aaron Adair simulierte dafür Kometen, Supernovae, Planetenkonjunktionen und andere Himmelsereignisse im fraglichen Zeitraum. Keines passt demnach zur biblischen Beschreibung, wonach ein Stern die Sterndeuter aus dem Osten nach Jerusalem und weiter nach Bethlehem geführt haben soll. Adair folgert daraus, der Stern sei am besten als Teil einer legendären Erzählung zu verstehen.\n\nDie Debatte um den Stern von Bethlehem zieht sich durch Jahrhunderte: Vorschläge reichten von Kometen über Vereinigungen von Planeten bis zu einer Supernova. Die neue Studie prüft das damalige Himmelsgeschehen systematisch und kommt pünktlich zu Weihnachten zu einem nüchternen Ergebnis.",
+      "src": "t3n",
+      "url": "https://t3n.de/news/war-der-stern-von-bethlehem-ein-himmelskoerper-1779486/",
+      "t": "16:00"
+    }
+  ]
+}

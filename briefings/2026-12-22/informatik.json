@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Cyberangriff auf den Deutschen Akademischen Austauschdienst",
+      "s": "Der Deutsche Akademische Austauschdienst ist Ziel eines Cyberangriffs geworden; die Attacke auf extern gehostete Dienste hatte bereits am Donnerstag stattgefunden. Den Angreifern gelang es unter anderem, E-Mail-Adressen abzugreifen. Der DAAD hat die betroffenen Plattformen abgeschaltet und rät zur Vorsicht bei verdächtigen Nachrichten.",
+      "l": "Betroffen sind laut DAAD ein Monitoringtool sowie eine Lehr- und Lern-Plattform, die extern gehostet werden. Ob auch Passwörter abgeflossen sind, sei noch unklar: „Ob Passwörter betroffen sind, können wir im Moment noch nicht genau sagen“, teilte die Behörde mit. Für einen Missbrauch der Daten habe es bislang keine Hinweise gegeben.\n\nDer DAAD hat die betroffenen Plattformen heruntergefahren und richtet eine Ausweich-Internetseite ein. Der Austauschdienst fördert mit Bundesmitteln die internationale akademische Kooperation und arbeitet mit Hochschulen weltweit zusammen.",
+      "src": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/wirtschaft/it-systeme-attackiert-cyberangriff-auf-deutschen-akademischen-austauschdienst-dpa.urn-newsml-dpa-com-20090101-261221-930-185269",
+      "t": "20:56"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "Stanford-Studie: Immer mehr Firmen untersagen unabhängige Produkttests",
+      "s": "Firmen verbieten in ihren Nutzungsbedingungen immer häufiger unabhängige Tests ihrer Produkte, wie eine Studie der Stanford University zeigt. Der Anteil solcher Klauseln stieg zwischen 2019 und 2026 von 4,2 auf 7,0 Prozent. Nvidia und OpenAI schränken etwa die Weitergabe von Testergebnissen ein.",
+      "l": "Das Team analysierte mehr als 30.000 Nutzungsbedingungen aus einem Korpus von rund 100.000 Dokumenten und fand über 1.500 Testbeschränkungen. Nvidia verlangt demnach schriftliche Erlaubnis, bevor Ergebnisse von GPU-Tests an Dritte weitergegeben werden dürfen. OpenAI verbietet das automatisierte Sammeln von KI-Ausgaben in Apps, nicht aber über die Programmierschnittstelle.\n\nEinige Unternehmen verlangen, dass Testergebnisse nur gemeinsam mit ihnen veröffentlicht werden, oder untersagen Prüfungen auf Richtigkeit. Für die Durchsetzung sorgen Rechtsteams, die mit Abmahnungen drohen. Die Autoren warnen, Start-ups und unabhängige Forschung könnten so benachteiligt werden.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/Benchmark-Verbote-Firmen-untersagen-Tests-ihrer-Produkte-11568552.html",
+      "t": "05:24"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Linux Mint 27 Adrien basiert auf Ubuntu 26.04 und unterstützt Wayland",
+      "s": "Die Linux-Gemeinde hat Mint 27 mit dem Codenamen Adrien veröffentlicht. Die Distribution basiert nun auf Ubuntu 26.04 LTS und dem Linux-Kernel 7.0, bringt Cinnamon 6.8 mit offiziell vollständig unterstütztem Wayland mit und ersetzt den alten Installer. Mint 27 ist eine LTS-Version mit Support bis 2031.",
+      "l": "Wayland läuft damit in der Desktop-Oberfläche Cinnamon ohne bekannte Einschränkungen, bleibt als Standard aber zunächst deaktiviert; Nutzer können es in den Einstellungen aktivieren. Der neue Installer stammt aus dem Debian-basierten Ableger LMDE und ist übersichtlicher, ermöglicht aber kein einfaches Aufsetzen eines Dual-Boot-Systems etwa mit Windows.\n\nMint 27 erscheint künftig einmal pro Jahr und bringt neben neuen Hintergrundbildern auch mehrere neue eigene Apps mit, darunter ein Kalender- und ein Terminalprogramm. Bestehende Installationen lassen sich von Version 22.3 aus aktualisieren.",
+      "src": "OMG Ubuntu",
+      "url": "https://www.omgubuntu.co.uk/2026/12/linux-mint-27-new-features",
+      "t": "01:25"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Signal Iduna schaltet Kundenportal und App für zwei Wochen ab",
+      "s": "Der Dortmunder Versicherer Signal Iduna nimmt sein Kundenportal, die App und weitere Online-Dienste vom 22. Dezember bis 4. Januar 2027 vom Netz. Als Grund nennt das Unternehmen die erhöhte Gefahr durch Cyberangriffe in der Branche; einen Vorfall im eigenen Haus gibt es laut Angaben nicht. Rund eine Million Kunden nutzen das Portal.",
+      "l": "In der Übergangszeit sind Schadensmeldungen und Vertragsanfragen nur telefonisch oder per Post möglich; ab dem 5. Januar sollen alle Dienste wieder erreichbar sein. Das Unternehmen verweist auf eine Reihe von Cyberangriffen auf Versicherer in den vergangenen Monaten.",
+      "src": "wortfilter.de",
+      "url": "https://wortfilter.de/signal-iduna-kundenportal/",
+      "t": "05:50"
+    }
+  ]
+}

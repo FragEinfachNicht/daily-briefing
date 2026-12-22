@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Neue Modelle und Releases",
+      "h": "OpenAI bietet Partnern ein geheim gehaltenes Top-Modell namens GPT-Ada",
+      "s": "OpenAI startet mit dem Voyager-Programm ein Modell, das es nicht öffentlich gibt: GPT-Ada führt das Benchmark GDPx mit 33,6 Prozent an und soll unter anderem einen RISC-V-Prozessorkern entworfen haben. Erstpartner sind AMD, Mazda, Shopify und Epic Games. Kritiker bemängeln, dass Zugang zu Spitzenmodellen künftig auch eine Frage von Geld und Beziehungen wird.",
+      "l": "Die Partner können die Modelle nach Angaben von OpenAI selbst nutzen oder eigene Aufgaben von Forschern des Unternehmens ausführen lassen; geplant sind auch maßgeschneiderte Fähigkeiten. Im Benchmark GDPx schlägt GPT-Ada das öffentliche Modell GPT-6.3 Astra (29,3 Prozent) und Claude Fable 5.2 von Anthropic (16,4 Prozent).\n\nAls Beispiele nennt OpenAI einen von Grund auf entworfenen 64-Bit-RISC-V-Prozessorkern, auf dessen Simulation Linux startete und der rund fünfmal so viele Befehle pro Takt verarbeitet wie ein Referenzkern. Eine JavaScript-Engine namens Jillclimb entstand laut Angaben mit rund 70 Agenten in zwei Tagen und mehr als 3.000 Agentenstunden, über 375.000 Zeilen Code. Der Zugang läuft nur auf Einladung über Codex, API und Cloud-Partner; die US-Regierung erhielt einen frühen Blick.",
+      "src": "heise online",
+      "url": "https://www.heise.de/en/news/OpenAI-wants-to-profit-from-exclusive-access-to-top-AI-11568681.html",
+      "t": "05:25"
+    },
+    {
+      "sub": "Regulierung und Politik",
+      "h": "US-Kongress beschließt verschärfte Exportkontrollen für KI-Chips",
+      "s": "Nach dem Senat hat auch das Repräsentantenhaus ein Paket zur schärferen Kontrolle von KI-Chip-Exporten verabschiedet; 331 Abgeordnete stimmten ohne Gegenstimme dafür. Die Gesetze zielen vor allem auf China, treffen aber auch europäische Zulieferer wie den Lithografie-Hersteller ASML. Jetzt fehlt nur noch die Unterschrift von Präsident Donald Trump.",
+      "l": "Anlass ist die Affäre um Nvidia, in der es unter anderem um mögliche Spionage durch eine chinesische Mitarbeiterin ging. Das Chip Security Act schreibt künftig Ortungsmechanismen in exportierten KI-Chips vor; Nvidia hatte ein eigenes System angekündigt. Der Match Act könnte neben weiteren Maschinentypen auch die Wartung bereits verkaufter Technik nach China verbieten und trifft damit besonders ASML und Tokyo Electron.\n\nDie EU hatte vor Druck auf europäische Unternehmen gewarnt. Unklar ist, ob Trump das Paket unterzeichnen wird.",
+      "src": "n-tv",
+      "url": "https://www.n-tv.de/wirtschaft/US-Kongress-beschliesst-verschaerfte-Chipexporte-nach-China-id31670063.html",
+      "t": "01:54"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "Telekom will KI-Gigafabrik auf ehemaliger US-Kaserne bei Schweinfurt bauen",
+      "s": "Die Deutsche Telekom und der Freistaat Bayern haben eine strategische Partnerschaft zum Aufbau eines großen KI-Rechenzentrums bei Schweinfurt besiegelt. Auf dem Gelände einer ehemaligen US-Militärkaserne soll eine KI-Gigafabrik entstehen, eine erste Ausbaustufe soll schon 2027 in Betrieb gehen. Zu Kosten und technischen Details gab es zunächst keine Angaben.",
+      "l": "Mit der Absichtserklärung wollen beide Seiten laut Telekom-Chef Tim Höttges Technologiefähigkeiten nach Europa holen: „Die entsteht nicht durch Ankündigungen auf dem Papier, sondern durch Investitionen, Tempo und verlässliche Rahmenbedingungen“, sagte er. Bayerns Ministerpräsident Markus Söder betonte, es gehe um technologische Souveränität statt internationaler Abhängigkeit.\n\nDie Telekom betreibt seit Februar 2026 ein KI-Rechenzentrum in München, das nun erweitert werden soll. Mit mehreren solchen Standorten will das Unternehmen die Rechenleistung für KI-Anwendungen in Europa stärken.",
+      "src": "BR24",
+      "url": "https://www.br.de/nachrichten/wirtschaft/telekom-will-ki-gigafactory-in-schweinfurt-bauen,VeQTs8q",
+      "t": "10:17"
+    },
+    {
+      "sub": "Forschung und Sicherheit",
+      "h": "KI deckt immer mehr Sicherheitslücken auf und setzt Entwickler unter Druck",
+      "s": "Künstliche Intelligenz beschleunigt die Suche nach Softwarefehlern deutlich: Ein OpenAI-Modell fand Ende Juli 166 Schwachstellen im Linux-Kernel, ein neueres Modell drei Monate später 1.724. Die Zahl der veröffentlichten Schwachstellen stieg binnen Monaten auf mehr als das Doppelte. Für Entwickler wächst der Druck, Funde ebenso schnell zu beheben.",
+      "l": "Nach Zahlen von Google Threat Intelligence stieg die Zahl öffentlich gemeldeter Schwachstellen von 5.045 im Januar auf 10.477 im Juli und 10.740 im August; ein Teil des Anstiegs ist aber auch eine geänderte Dokumentationspraxis. Im Frühjahr deckte ein KI-System eine 27 Jahre alte Lücke im Betriebssystem OpenBSD auf.\n\nDer neue OpenAI-Agent GPT-6 Cyber prüfte demnach 1.724 gefundene Linux-Kernel-Schwachstellen nach, davon waren 948 so genannte Root-PoCs, also nachgestellte Nachweise, die volle Systemrechte verschaffen. Angesichts solcher Werkzeuge warnen Sicherheitsexperten vor Würmern, die neu gefundene Lücken automatisch ausnutzen, bevor Nutzer sie schließen können.",
+      "src": "Deskmodder.de",
+      "url": "https://www.deskmodder.de/blog/2026/12/21/cybersicherheit-kuenstliche-intelligenz-deckt-immer-mehr-sicherheitsluecken-auf-entwickler-geraten-unter-druck/",
+      "t": "10:39"
+    }
+  ]
+}

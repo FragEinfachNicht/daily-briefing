@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Die goldene Kette im Hotel",
+      "s": "Ein Reisender will in einem Hotel sieben Nächte bleiben, hat aber kein Bargeld dabei. Er bietet dem Wirt eine goldene Kette mit sieben Gliedern an, die genau einen Tagessatz wert sind, und will sie Tag für Tag abgeben. Der Wirt besteht darauf, dass die Abrechnung an jedem Abend stimmt: Er mag auch Wechselgeld herausgeben, aber niemand soll jemals mehr in der Hand halten, als ihm zusteht. Der Reisende darf an höchstens zwei Gliedern schneiden. Wie bezahlt er die sieben Nächte?",
+      "sol": "Er lässt das zweite und das sechste Glied öffnen. Die Kette zerfällt dann in vier einzelne Glieder und ein Dreier-Stück, zusammen also alle sieben Glieder. Die Abrechnung läuft so: 1. Abend ein Einzelglied. 2. Abend das zweite Einzelglied. 3. Abend das Dreier-Stück, dafür nimmt er die beiden Einzelglieder als Wechselgeld zurück. 4. Abend wieder ein Einzelglied. 5. Abend das andere Einzelglied. 6. Abend das dritte Einzelglied. 7. Abend das letzte Einzelglied. Der Wirt hält jeden Abend genau so viele Glieder, wie Nächte vergangen sind. Probe: 1+1+3+1+1 = 7 Glieder, und es reichen zwei Schnitte."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Zwei Kinder: Wie wahrscheinlich sind zwei Mädchen?",
+      "s": "Eine Familie hat zwei Kinder. Das ältere der beiden ist ein Mädchen. Wie groß ist die Wahrscheinlichkeit, dass auch das jüngere Kind ein Mädchen ist? Viele wählen aus Bauchgefühl eine andere Antwort als die richtige.",
+      "sol": "Das Geschlecht des jüngeren Kindes hängt nicht vom älteren ab. Jedes Kind ist mit gleicher Wahrscheinlichkeit ein Mädchen oder ein Junge, also liegt die Wahrscheinlichkeit bei 50 Prozent. Zum Vergleich: Wüsste man nur, dass mindestens eines der beiden Kinder ein Mädchen ist, wären drei gleich wahrscheinliche Konstellationen möglich (Mädchen-Mädchen, Mädchen-Junge, Junge-Mädchen), und die Wahrscheinlichkeit für zwei Mädchen läge bei einem Drittel. Die Zusatzinformation, welches Kind ein Mädchen ist, ändert das Ergebnis also deutlich: 50 Prozent."
+    }
+  ]
+}

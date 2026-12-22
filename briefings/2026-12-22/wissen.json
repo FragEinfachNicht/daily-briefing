@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "sub": "Astronomie",
+      "h": "Ein Teelöffel Neutronenstern-Materie würde Milliarden Tonnen wiegen",
+      "s": "Ein Neutronenstern presst die Masse einer Sonne auf einen Durchmesser von rund 20 Kilometern zusammen. Die Materie darin ist so dicht, dass ein einziger Teelöffel voll davon auf der Erde mehrere Milliarden Tonnen wiegen würde. Ein solcher Stern entsteht, wenn ein massereicher Stern am Ende seines Lebens kollabiert."
+    },
+    {
+      "sub": "Natur",
+      "h": "Der Wanderfalke ist im Sturzflug das schnellste Tier der Welt",
+      "s": "Beim normalen Fliegen ist der Wanderfalke schnell, beim Beuteflug außergewöhnlich: Im Sturzflug kippt er ab und erreicht Geschwindigkeiten von deutlich über 300 Stundenkilometern. Kein anderes Tier ist nachweislich schneller. Mit dieser Technik überrascht er Vögel, die ihm im Geradeausflug davonfliegen könnten."
+    },
+    {
+      "sub": "Körper",
+      "h": "Der Mensch atmet rund 20.000 Mal am Tag",
+      "s": "In Ruhe atmet ein Erwachsener etwa zwölf- bis sechzehnmal pro Minute. Hochgerechnet auf einen Tag sind das rund 20.000 Atemzüge. Über ein Jahr summiert sich das auf etwa sieben Millionen Atemzüge, ohne dass wir davon etwas bemerken."
+    },
+    {
+      "sub": "Geografie",
+      "h": "Der tiefste Canyon der Erde liegt in Tibet, nicht in den USA",
+      "s": "Der Grand Canyon gilt als Inbegriff einer Schlucht, ist mit rund 1.800 Metern Tiefe aber nicht der tiefste Canyon der Erde. Deutlich tiefer schneidet sich der Yarlung Tsangpo in Tibet ins Gebirge ein, stellenweise um mehrere Tausend Meter. Dort fließt der Oberlauf des Brahmaputra um den Berg Namcha Barwa herum."
+    }
+  ]
+}

@@ -121,3 +121,7 @@
 2026-12-21 | Die berühmte Londoner U-Bahn-Karte folgt einem Stromlaufplan
 2026-12-21 | Das Möbiusband hat nur eine Seite und nur einen Rand
 2026-12-21 | Der Papierflieger-Weltrekord liegt bei gut 77 Metern
+2026-12-22 | Ein Teelöffel Neutronenstern-Materie würde Milliarden Tonnen wiegen
+2026-12-22 | Der Wanderfalke ist im Sturzflug das schnellste Tier der Welt
+2026-12-22 | Der Mensch atmet rund 20.000 Mal am Tag
+2026-12-22 | Der tiefste Canyon der Erde liegt in Tibet, nicht in den USA
