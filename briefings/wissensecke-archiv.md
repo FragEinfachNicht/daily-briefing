@@ -125,3 +125,7 @@
 2026-12-22 | Der Wanderfalke ist im Sturzflug das schnellste Tier der Welt
 2026-12-22 | Der Mensch atmet rund 20.000 Mal am Tag
 2026-12-22 | Der tiefste Canyon der Erde liegt in Tibet, nicht in den USA
+2026-12-23 | Australien ist von Küste zu Küste breiter als der Mond
+2026-12-23 | Die erste SMS wünschte Frohe Weihnachten
+2026-12-23 | Das Herz eines Kolibris schlägt mehr als 1.000 Mal pro Minute
+2026-12-23 | Der Mensch verbringt rund 26 Jahre seines Lebens schlafend

@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Drei Schalter im Keller, drei Lampen im Stock",
+      "s": "Im Keller eines Hauses befinden sich drei Lichtschalter. Im Obergeschoss leuchten drei Lampen, jede wird von genau einem der Schalter gespeist. Vom Keller aus kann man die Lampen nicht sehen, und es ist nicht bekannt, welcher Schalter zu welcher Lampe gehört. Du darfst mit den Schaltern beliebig oft spielen, aber nur ein einziges Mal ins Obergeschoss gehen. Wie findest du heraus, welcher Schalter zu welcher Lampe gehört?",
+      "sol": "Lasse den ersten Schalter etwa zehn Minuten lang eingeschaltet, dann schaltest du ihn aus. Jetzt schaltest du den zweiten Schalter ein und gehst sofort nach oben. Die brennende Lampe gehört zum zweiten Schalter. Von den beiden ausgeschalteten Lampen ist die warme die, die lange durch den ersten Schalter geleuchtet hat, also gehört sie zum ersten Schalter. Die kalte, ausgeschaltete Lampe gehört zum dritten Schalter. So lassen sich mit einem einzigen Blick nach oben alle drei Zuordnungen sicher bestimmen."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Die Schnecke im zehnMeter-Brunnen",
+      "s": "Eine Schnecke ist in einen zehn Meter tiefen Brunnen gefallen. Jeden Tag klettert sie drei Meter die Brunnenwand hinauf, in jeder Nacht rutscht sie im Schlaf zwei Meter wieder ab. An welchem Tag erreicht sie den Brunnenrand und ist entkommen?",
+      "sol": "Pro Tag und Nacht schafft die Schnecke netto einen Meter. Aber Vorsicht am Schluss: Am Ende eines Tages muss sie den Rand erreicht haben, bevor die Nacht sie zurückrutscht. Rechnen wir nach: Nach sieben vollen Tagen und Nächten steht sie bei 7 Metern, denn sie klettert jeden Tag 3 Meter hoch (7 mal 3 gleich 21) und rutscht jede Nacht 2 Meter zurück (7 mal 2 gleich 14, Differenz 7 Meter). Am achten Morgen beginnt sie bei 7 Metern, klettert 3 Meter und erreicht damit genau 10 Meter, also den Brunnenrand. Die Antwort ist der achte Tag, nicht der zehnte, wie die simple Netto-Rechnung 10 geteilt durch 1 fälschlich suggerieren würde."
+    }
+  ]
+}

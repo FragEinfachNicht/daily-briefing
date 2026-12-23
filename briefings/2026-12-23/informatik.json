@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Datenbank aller französischen Presseausweise ist im Netz gelandet",
+      "s": "Ein Angreifer hat offenbar die gesamte Datenbank der zentralen französischen Behörde für Presseausweise heruntergeladen und online gestellt. Betroffen sind Namen, Geburtsdaten, Telefonnummern, Ausweisnummern, Pseudonyme, Wohnadressen und Ausweisfotos von Zehntausenden Journalisten, zurück bis 1945. Die Behörde CCIJP hat den Vorfall am Dienstag bestätigt.",
+      "l": "Speziell Journalisten, die über organisierte Kriminalität, extremistische Bewegungen oder sensible Gerichtsverfahren recherchieren, nutzen Pseudonyme, um sich und ihre Angehörigen zu schützen. Ihnen droht durch die Veröffentlichung ernste Gefahr. Reporter ohne Grenzen warnte, angesichts der zunehmenden Feindseligkeit gegenüber der Presse könnten die Folgen verheerend sein, und verifizierte die Echtheit der Daten durch Stichproben.\n\nLaut der Organisation können bereits die Weitergabe und sogar der Besitz der Daten mit bis zu fünf Jahren Haft und hohen Geldstrafen geahndet werden. Gegen den unbekannten Täter laufen strafrechtliche Ermittlungen. Betroffen sind alle Journalisten mit Online-Konto bei der Behörde, auch im Ruhestand. In Deutschland und Österreich gibt es dagegen mehrere, dezentrale Ausweisstellen.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/Doxxing-fast-aller-Journalisten-Frankreichs-zurueck-bis-1945-11570119.html",
+      "t": "05:29"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "Cyberangriff legt Händlerplattform Afterbuy lahm, Datenabfluss wahrscheinlich",
+      "s": "Die E-Commerce-Software Afterbuy der ViA-Online GmbH ist Ziel eines Cyberangriffs geworden; der Anbieter nahm seine Systeme am 17. Dezember vom Netz. Nach mehrtägiger Pause läuft die Plattform langsam wieder an, ein Abfluss personenbezogener Daten ist wahrscheinlich. Afterbuy ist für viele Onlinehändler die zentrale Schaltstelle für die Bestellabwicklung.",
+      "l": "Afterbuy verbindet Onlinehändler mit Marktplätzen und übernimmt Bestellabwicklung, Bestandsabgleich und Anbindungen an große Verkaufskanäle. Nach dem Wiederanlauf stehen die Anmeldung und die Grundfunktionen wieder bereit, einzelne Funktionen und Anbindungen blieben zunächst eingeschaltet außer Betrieb. Ausgerechnet in der intensiven Weihnachtszeit trifft der Ausfall viele Händler hart.\n\nIn einer Statusmeldung empfahl der Anbieter, den Vorfall vorsorglich der zuständigen Datenschutzaufsicht zu melden. Über das Ausmaß eines möglichen Datenabflusses gab es zunächst keine abschließenden Angaben.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/Afterbuy-nach-Cyberangriff-Neustart-im-Weihnachtsgeschaeft-11569823.html",
+      "t": "19:30"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Python-Bibliothek orjson: fünf ungepatchte Sicherheitslücken entdeckt",
+      "s": "In der weit verbreiteten Python-Bibliothek orjson stecken fünf Sicherheitslücken bis hin zur Codeausführung, die Forscher von Trail of Bits und OpenAI veröffentlicht haben. Es gibt bislang keinen Patch, die Forscher empfehlen den Umstieg auf eine andere JSON-Bibliothek. orjson wurde im vergangenen Monat mehr als 238 Millionen Mal heruntergeladen.",
+      "l": "Orjson ist eine schnelle Alternative zum Standardmodul json von Python und wird von rund 3.000 Paketen direkt und etwa 17.000 indirekt genutzt. Voraussetzung für Angriffe ist, dass eine Anwendung Daten verarbeitet, die ein Angreifer beeinflussen kann.\n\nBesonders brisant ist ein Fehler im Parser mit der Kennung CVE-2026-111182: orjson speichert bereits gelesene Schlüssel in einem schwach abgesicherten Zwischenspeicher, der über mehrere Anfragen hinweg erhalten bleibt. Eine präparierte Anfrage kann diesen Speicher so manipulieren, dass eine spätere Anfrage, auch die eines anderen Nutzers, falsch gelesen wird. In einer Demonstration gelang es, einen gültig signierten Login-Token zu fälschen. Viele Unternehmen haben die Bibliothek unbemerkt in ihrer Software-Lieferkette.",
+      "src": "IT-Daily.net",
+      "url": "https://www.it-daily.net/shortnews/ungepatchte-luecken-python",
+      "t": "23:45"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Angriffe auf GitHub: Schadcode lief in Builds nie zusammengeführter Pull-Requests",
+      "s": "Sicherheitsforscher warnen vor einer Angriffstechnik, die offene Quellcodeprojekte über ihre automatisierten Build-Systeme kompromittiert. Ein Angreifer hatte zwischen dem 18. und 19. Dezember Pull-Requests an neun bekannte Projekte geschickt, die nie zusammengeführt wurden, deren Prüfpipelines aber trotzdem seinen Code ausführten. Dabei flossen Geheimdaten ab.",
+      "l": "Betroffen waren nach Recherchen der Firma SafeDep unter anderem Google Gemini CLI, Supabase, Excalidraw, tRPC, Material UI und Chakra UI. Das GitHub-Konto massimotest2028 schickte scheinbar routineartige Änderungsvorschläge und schloss sie kurz nach der Ausführung wieder. Die kontinuierlichen Integrationspipelines und Vorschau-Builds der Projekte führten den Schadcode innerhalb von Sekunden aus, obwohl kein einziger Code-Beitrag gemerged wurde.\n\nDer schwerwiegendste Fall betrifft Gemini CLI: Dem Angreifer gelang es, den API-Schlüssel des Projekts abzugreifen und in einem verschlüsselten GitHub-Actions-Workflow zu veröffentlichen. Ein weiteres Projekt gab Informationen über ein privates Repository preis. Maintainer werden geraten, Code aus Forks nicht in privilegierten Workflows auszuführen und den Zugriff auf Geheimdaten in Vorschau-Umgebungen einzuschränken.",
+      "src": "CSO Online",
+      "url": "https://www.csoonline.com/article/4264380/malicious-github-pull-requests-expose-secrets-without-a-single-code-merge.html",
+      "t": "15:00"
+    }
+  ]
+}

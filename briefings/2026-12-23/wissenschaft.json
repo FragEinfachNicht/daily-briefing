@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "sub": "Raumfahrt und Natur",
+      "h": "SpaceX fängt erstmals beide Stufen der Starship-Rakete wieder ein",
+      "s": "SpaceX hat erstmals beide Stufen seiner Riesenrakete Starship vollständig zurückgeholt: Nach dem Booster am Montagabend fing das Unternehmen am Dienstagabend auch die Oberstufe mit den Greifarmen des Startturms in Texas. Zuvor war die Oberstufe rund 14 Mal um die Erde geflogen. Es ist ein Meilenstein auf dem Weg zur vollständigen Wiederverwendbarkeit.",
+      "l": "Der 16. Testflug hatte am Montag um 22:13 Uhr deutscher Zeit begonnen, nach einem Startabbruch wegen eines Problems beim Betanken einen Tag später als geplant. Etwa sechs Minuten nach dem Start wurde die erste Stufe am Turm eingefangen. Die Oberstufe schwenkte in eine Erdumlaufbahn ein und kehrte nach rund 14 Erdumrundungen zurück, wo sie am Dienstagabend ebenfalls vom Turm gegriffen wurde.\n\nBei keinem früheren Flug waren beide Stufen unversehrt zurückgekehrt; beim 15. Testflug im November war das erstmals der Oberstufe gelungen, der Booster ging damals verloren. Die US-Raumfahrtbehörde NASA will mit Starship Astronauten zum Mond bringen, SpaceX verfolgt langfristig das Ziel von Flügen zum Mars.",
+      "src": "dpa (Tiroler Tageszeitung)",
+      "url": "https://www.tt.com/artikel/30949741/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen",
+      "t": "00:37"
+    },
+    {
+      "sub": "Medizin und Gesundheit",
+      "h": "Drei MERS-Fälle in China ohne klare Infektionsquelle geben Rätsel auf",
+      "s": "Nach drei Fällen der Atemwegserkrankung MERS in China, darunter ein Todesfall, drängen Forschende auf schnelle Antworten. Die Betroffenen waren laut Weltgesundheitsorganisation weder in Länder mit bekanntem MERS-Vorkommen gereist noch hatten sie Kontakt zu Kamelen oder MERS-Fällen. Die Infektionsquelle ist bislang ungeklärt.",
+      "l": "Fachleute halten derzeit mehrere Erklärungen für möglich, darunter eine Übertragung aus einem bislang unbekannten Tierreservoir oder eine bisher unerkannte Mensch-zu-Mensch-Übertragung. Die Untersuchungen in der betroffenen Region Xinjiang dauern an.\n\nChristian Drosten, Direktor des Virologie-Instituts der Charité in Berlin, der seit Langem zu MERS forscht, erklärte auf Anfrage, das Virus sei seiner Einschätzung nach wahrscheinlich innerhalb von wenigen Jahren neu in die Trampeltiere Vorder- und Mittelasiens eingeführt worden. MERS wird durch ein Coronavirus aus derselben Familie wie SARS-CoV-2 verursacht und verläuft in einem relevanten Teil der Fälle tödlich.",
+      "src": "Deutsches Ärzteblatt",
+      "url": "https://www.aerzteblatt.de/news/ungeklarte-mers-falle-in-china-wie-experten-ubertragungswege-und-klinisches-risiko-bewerten-d8f675dd-743e-4754-a406-48e145154824",
+      "t": "11:30"
+    },
+    {
+      "sub": "Umwelt und Klima",
+      "h": "El Niño erreicht im Januar seinen Höhepunkt",
+      "s": "Das außergewöhnlich starke Wetterphänomen El Niño steht nach Einschätzung der Weltwetterorganisation kurz vor seinem Höhepunkt. Im Januar wird im zentralen Pazifik ein neuer Temperaturrekord erwartet. Die Folgen für die globalen Wettersysteme werden der WMO zufolge noch viele Monate zu spüren sein.",
+      "l": "Im November lagen die Wassertemperaturen im zentralen Pazifik am Äquator laut WMO 3,2 Grad über dem Durchschnitt der Jahre 1991 bis 2020, im Januar könnte der Wert noch weiter ansteigen, ehe er ab Februar zurückgeht, aber auf hohem Niveau bleibt. El Niño sorgt je nach Region für ungewöhnlich starke Dürren oder überdurchschnittliche Niederschläge und Überschwemmungen.\n\nEuropa ist von den Auswirkungen eher wenig betroffen, das Phänomen treibt aber auch die globale Durchschnittstemperatur nach oben. Die WMO weist deshalb darauf hin, dass die Wetterfolgen weltweit noch lange nach dem Höhepunkt spürbar bleiben werden.",
+      "src": "GEO (dpa)",
+      "url": "https://www.geo.de/wissen/wetter-extrem--wmo--el-ni%C3%B1o-hoehepunkt-im-januar-38734076.html",
+      "t": "11:42"
+    },
+    {
+      "sub": "Umwelt und Klima",
+      "h": "Super-El-Niño lässt CO2 in der Atmosphäre fast doppelt so schnell steigen",
+      "s": "Satellitendaten des California Institute of Technology und des Jet Propulsion Laboratory zeigen, dass die CO2-Konzentration in der Erdatmosphäre während des aktuellen El Niño fast doppelt so schnell steigt wie im Mittel der vergangenen zehn Jahre. Ursachen sind eine geringere CO2-Aufnahme der Vegetation und ausgedehnte Brände.",
+      "l": "Normalerweise nehmen Ozeane und Ökosysteme an Land etwa die Hälfte des Kohlendioxids auf, das der Mensch beim Verbrennen fossiler Energieträger freisetzt. Wie viel davon in der Atmosphäre verbleibt, hängt deshalb stark von der Stärke dieser natürlichen Kohlenstoffsenken ab.\n\nEl Niño erwärmt das Oberflächenwasser im zentralen und östlichen tropischen Pazifik und verändert Niederschlagsverteilung und Zirkulation. In weiten Teilen der Tropen entstehen Hitze und Trockenheit, unter denen die Vegetation leidet und Brände ausbrechen. Dadurch schwächen sich die Senken ab, und ein größerer Teil des menschengemachten CO2 verbleibt in der Luft.",
+      "src": "scinexx",
+      "url": "https://www.scinexx.de/news/geowissen/co%E2%82%82-steigt-durch-super-el-nino-etwa-doppelt-so-schnell/",
+      "t": "12:00"
+    },
+    {
+      "sub": "Medizin und Gesundheit",
+      "h": "Analyse von 94 Studien zeigt, wann Post-Covid-Beschwerden nachlassen",
+      "s": "Der Göttinger Versorgungsforscher Dominik Schröder hat 94 internationale Längsschnittstudien mit insgesamt 20.850 erwachsenen Post-Covid-Betroffenen ausgewertet. Ziel war es, die verstreute Evidenz zum Krankheitsverlauf systematisch zusammenzuführen. Eine ursächliche Therapie gibt es bislang nicht.",
+      "l": "Anders als Querschnittsstudien erlauben Längsschnittstudien Aussagen darüber, wie sich die Erkrankung derselben Patienten über Monate entwickelt. Für Betroffene, Ärzte und die Gesundheitspolitik sei der natürliche Krankheitsverlauf entscheidend, betont Schröder: Nur wer ihn kenne, könne realistische Prognosen stellen, Versorgung bedarfsgerecht planen und Therapieerfolge angemessen bewerten.\n\nAls Post-Covid gelten Beschwerden, die drei Monate nach einer Corona-Infektion noch bestehen, den Alltag beeinträchtigen und sich nicht durch eine andere Diagnose erklären lassen. Als besonders belastend gelten Erschöpfung, Atemnot, depressive Symptome und Schlafprobleme. Der wichtigste Fortschritt der letzten Zeit ist neben der Forschung die überarbeitete, deutlich umfangreichere Leitlinie für Mediziner.",
+      "src": "Der Tagesspiegel",
+      "url": "https://www.tagesspiegel.de/wissen/lichtblick-bei-post-covid-94-studien-zeigen-wann-die-beschwerden-nachlassen-16437995.html",
+      "t": "05:26"
+    },
+    {
+      "sub": "Forschung und Entdeckungen",
+      "h": "Studie: Frisch entstandenes Nanoplastik schadet Zellen stärker",
+      "s": "Wenn größere Kunststoffstücke zerfallen, entstehen nicht nur kleinere Partikel, sondern auch chemisch reaktionsfähigere Oberflächen. Das zeigt eine kanadische Studie mit zwei weit verbreiteten Kunststoffen. In Zellkulturen menschlicher Darmschleimhaut verursachte frisches Nanoplastik stärkeren oxidativen Stress als gröbere Fragmente.",
+      "l": "Bei der Zerkleinerung von Kunststoffen nimmt die reaktionsfähige Oberfläche im Verhältnis zur Masse zu. Das kanadische Team um die Sainte-Anne-de-Bellevue bei Montreal untersuchte, ob der Zerfall darüber hinaus neue chemisch aktive Stellen schafft, und fand dafür Hinweise: Frisch entstandenes Nanoplastik entfaltete in den Zellversuchen stärkere schädliche Effekte.\n\nDie Forscher beobachteten aber auch einen Schutzmechanismus: Proteine können die schädliche Wirkung der Partikel abschwächen. Über Lebensmittel und Getränke gelangen winzige Kunststoffteilchen regelmäßig in den Verdauungstrakt; wie gefährlich sie sind, hängt von Größe, Zusammensetzung und Oberflächeneigenschaften ab.",
+      "src": "scinexx",
+      "url": "https://www.scinexx.de/news/medizin/warum-koennen-besonders-kleine-plastikpartikel-der-gesundheit-staerker-schaden/",
+      "t": "11:19"
+    }
+  ]
+}
