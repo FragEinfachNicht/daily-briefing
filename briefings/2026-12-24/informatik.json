@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Cloudflare verzeichnet 3.000 Prozent mehr Cyberangriff-Einsätze durch KI-Hacking",
+      "s": "Seit Anfang Dezember ist die Zahl der Incident-Response-Einsätze bei Cloudflare um 3.000 Prozent gestiegen. Grund sei vor allem der Einsatz von KI-Werkzeugen beim Hacken, die Angriffe schneller und billiger machen. Besonders betroffen sind schlecht abgesicherte Test- und Entwicklungssysteme.",
+      "l": "Cloudflare zufolge stiegen die Anfragen an das Incident-Response-Team seit dem 1. Dezember um das 31-Fache. Auslöser ist der Einsatz großer Sprachmodelle beim Hacken: Angriffe, die früher handwerkliches Können und Zeit erforderten, lassen sich damit automatisiert und billig durchführen.\n\nBesonders im Visier sind laut dem Unternehmen Test-, Staging- und Entwicklungssysteme, die oft mit denselben Zugangsdaten wie die Produktivumgebung laufen, aber weit weniger gesichert sind. Dort finden Angreifer leicht Zugänge zu echten Kundendaten.\n\nCloudflare rät Unternehmen, Nicht-Produktivsysteme genauso zu schützen wie die Produktivumgebung, Zugangsdaten konsequent zu verwalten und ungewöhnliche Zugriffe zu überwachen. Der Sprung sei ein Beleg, wie stark sich die Bedrohungslage durch KI-Werkzeuge verschiebt.",
+      "src": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "t": "17:43"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "KI treibt Zahl neuer Softwaresicherheitslücken auf Rekordniveau",
+      "s": "In den ersten neun Monaten von 2026 sind weltweit mehr als 72.000 neue Schwachstellen in Software registriert worden, nach rund 48.000 im gesamten Jahr 2025. Sicherheitsexperten führen den Anstieg vor allem auf KI-gestützte Werkzeuge zurück, mit denen sich Lücken schneller finden und ausnutzen lassen.",
+      "l": "In den ersten drei Quartalen 2026 wurden weltweit mehr als 72.000 neue Sicherheitslücken in Software registriert. Im gesamten Jahr 2025 waren es rund 48.000. Die Zahl der gemeldeten Schwachstellen hat sich damit binnen eines Jahres mehr als verdoppelt.\n\nDer Grund ist nach Einschätzung von Sicherheitsexperten die Verbreitung von KI-Werkzeugen: Sie senken die Hürde, Schwachstellen zu finden und auszunutzen, und beschleunigen die Arbeit von Angreifern erheblich. Gleichzeitig hilft KI auch den Verteidigern, die Flut von Meldungen zu sortieren.\n\nEU-Behörden warnen Unternehmen, Patch-Management und Schwachstellenbewertung stärker zu priorisieren. Wer kritische Lücken nicht zeitnah schließt, werde zunehmend zum Ziel automatisierter Angriffe.",
+      "src": "ET Enterprise AI",
+      "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/ai-advances-raise-hacking-cyberattack-risks/136974547",
+      "t": "02:14"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Palo Alto Networks kauft das KI-Sicherheits-Startup Terra Security",
+      "s": "Der Netzwerkausrüster Palo Alto Networks übernimmt das Startup Terra Security, das Eindringlingstests weitgehend mit KI-Agenten automatisiert. Über den Kaufpreis wurde nichts offiziell mitgeteilt; Medienberichten zufolge beträgt er rund 550 Millionen US-Dollar.",
+      "l": "Terra Security automatisiert Penetrationstests mit Schwärmen von KI-Agenten, die Angriffsflächen in Webanwendungen selbstständig durchsuchen und Schwachstellen ausnutzen können. Das Startup gehört zu einer Reihe junger Firmen, die klassische Sicherheitstests mit KI neu erfinden.\n\nPalo Alto Networks will mit der Übernahme sein Angebot im Bereich KI-Sicherheit ausbauen. Der Kaufpreis wurde nicht offiziell genannt, israelische Medien berichteten von rund 550 Millionen US-Dollar.\n\nDer Deal zeigt, wie stark die Konsolidierung im KI-Sicherheitsmarkt voranschreitet. Große Sicherheitskonzerne kaufen sich Kompetenz im Bereich autonomer Angriffs- und Verteidigungssysteme, bevor solche Techniken zum Standard werden.",
+      "src": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "t": "19:12"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Talos Linux 1.15 bringt Hypervisor für virtuelle Maschinen ohne Kubernetes",
+      "s": "Mit Talos Linux 1.15 hat Sidero Labs den neuen Hypervisor Talos allgemein verfügbar gemacht. Damit lassen sich virtuelle Maschinen direkt auf dem immutablen Linux-Betriebssystem betreiben, ohne Kubernetes und ohne KubeVirt. Die Version enthält mehr als 700 Änderungen von über 80 Beiträgern.",
+      "l": "Talos Linux ist ein minimales, unveränderliches Linux-Betriebssystem, das speziell für den Betrieb von Kubernetes entwickelt wurde und ausschließlich über eine API verwaltet wird. Mit der Version 1.15 wird der Talos-Hypervisor allgemein verfügbar.\n\nDamit lassen sich virtuelle Maschinen direkt auf Talos starten, ohne Kubernetes und ohne KubeVirt. Sidero Labs sieht Anwendungsfälle vor allem dort, wo Arbeitslasten strikt voneinander getrennt werden müssen, etwa bei sensiblen Daten oder bei älteren Softwareversionen.\n\nDie Version 1.15 umfasst mehr als 700 Änderungen, an denen über 80 Beitragende mitgearbeitet haben. Das Projekt bleibt quelloffen und wird von der Community vorangetrieben.",
+      "src": "Sidero Labs",
+      "url": "https://www.prnewswire.com/news-releases/sidero-labs-releases-talos-hypervisor-bringing-virtual-machines-to-open-source-talos-linux-302974046.html",
+      "t": "14:01"
+    },
+    {
+      "sub": "Hardware und Chips",
+      "h": "Aurora Linux Beta bringt Linux und Steam-Spiele auf Macs mit M6",
+      "s": "Die Beta von Aurora macht Linux nativ auf Macs mit dem M6-Chip und dem MacBook Neo nutzbar, einschließlich Steam-Gaming. Damit kehrt native Linux-Unterstützung zu Apples aktueller Hardware zurück, die Apple selbst nicht offiziell anbietet.",
+      "l": "Aurora ist ein Community-Projekt, das Linux für Apples aktuelle Mac-Modelle anpasst. Die neue Beta unterstützt Rechner mit dem M6-Chip sowie das MacBook Neo und bringt native Treiber für Grafik, Ton und Eingabegeräte mit.\n\nDamit laufen auch Steam-Spiele nativ auf den Geräten. Apple selbst bietet keine offizielle Linux-Unterstützung und beschränkt seine Hardware auf macOS.\n\nDas Team warnt, es handle sich um eine Beta: Einzelne Funktionen können fehlen oder instabil sein. Rückmeldungen aus der Community fließen direkt in die Entwicklung ein.",
+      "src": "XDA Developers",
+      "url": "https://www.xda-developers.com/aurora-beta-brings-native-linux-and-steam-gaming-to-m6-macs-and-the-macbook-neo/",
+      "t": "08:21"
+    }
+  ]
+}

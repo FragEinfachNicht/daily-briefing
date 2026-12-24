@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Forschung",
+      "h": "Anthropic veröffentlicht mehr als 200 neue Kryptografie-Arbeiten",
+      "s": "Anthropic hat 222 Arbeitspapiere zur Kryptografie und theoretischen Informatik auf GitHub veröffentlicht. Zu den Resultaten gehört nach Firmenangaben ein Aufbau von iO auf Basis einer einzigen Annahme, bisher brauchte man vier. Kritiker verweisen darauf, dass die Ergebnisse kaum praktisch nutzbar sind.",
+      "l": "Die Sammlung umfasst Arbeiten aus der gesamten theoretischen Kryptografie, darunter neue Verschlüsselungsschemata auf Basis mathematischer Probleme und neue Verbindungen zwischen Gitterproblemen, die als besonders widerstandsfähig gegen Quantencomputer gelten. Enthalten sind auch formale Verifikationen in dem Beweissystem Lean.\n\nBesondere Aufmerksamkeit gilt der Indistinguishability Obfuscation (iO), mit der sich verbergen lässt, wie Code im Inneren funktioniert. Das Paradigma galt lange als zu gut, um wahr zu sein, bis Forscher es 2020 aus vier sorgfältig gewählten Annahmen aufbauten. Anthropic gibt an, dafür nur noch eine gut verstandene Annahme zu benötigen.\n\nEine praktische Wirkung auf heutige Verschlüsselung ist nach Einschätzung von Fachleuten begrenzt: Einige Konstruktionen sind theoretisch, aber absurd unpraktikabel. Dennoch hätten viele der Arbeiten vor dem KI-Zeitalter Chancen auf renommierte Fachpublikationen gehabt.",
+      "src": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/",
+      "t": "10:00"
+    },
+    {
+      "sub": "Neue Modelle und Releases",
+      "h": "Google startet Gemini Helium: schnelleres Modell für Alltag und Code",
+      "s": "Google hat das KI-Modell Gemini Helium vorgestellt. Es verbraucht laut Hersteller mehr als 40 Prozent weniger Ausgabe-Tokens und erledigt Programmieraufgaben bis zu doppelt so schnell. Das Modell ist in der Gemini-App und im Gemini Agent verfügbar und kann auch als Unterassistent größerer Modelle arbeiten.",
+      "l": "Gemini Helium ist laut Google für komplexe Aufgaben, Programmier-Workflows und alltägliche Anfragen ausgelegt und setzt auf geringe Latenz und niedrige Kosten. Das Modell übernimmt in der Gemini-App alltägliche Anfragen und Aufgaben, die mehrere Werkzeuge umfassen.\n\nHerstellerangaben zufolge benötigt Helium über 40 Prozent weniger Ausgabe-Tokens und schafft Programmieraufgaben bis zu doppelt so schnell. Es kann zusätzlich als Subagent neben größeren Modellen arbeiten und dort Teilaufgaben übernehmen.\n\nBeobachter sehen den Schritt als Reaktion auf den wachsenden Kostendruck im KI-Geschäft: Schnellere und sparsamere Modelle gelten als entscheidend für den Masseneinsatz.",
+      "src": "Gadgets360",
+      "url": "https://www.gadgets360.com/ai/news/google-gemini-helium-ai-model-roll-out-features-availability-12503156",
+      "t": "09:35"
+    },
+    {
+      "sub": "Regulierung und Politik",
+      "h": "Altman fordert US-Bundesbehörde zur Regulierung fortgeschrittener KI",
+      "s": "OpenAI-Chef Sam Altman hat die US-Regierung aufgefordert, eine eigene Bundesbehörde für fortgeschrittene KI zu schaffen. Er schlug einen Fünf-Punkte-Plan vor, der Sicherheitsgrenzen und Inspektionen von KI-Labors vorsieht. Die Behörde soll sich laut Altman nur auf wenige Hersteller leistungsfähiger Modelle konzentrieren.",
+      "l": "In einem Beitrag auf der Plattform X schrieb Altman, Modelle seien in wichtigen Bereichen inzwischen schlauer als Menschen, das erfordere die Aufmerksamkeit der Bundesregierung. Er betonte, OpenAI habe aus eigener Initiative das Tempo der Fähigkeitssteigerung gedrosselt, um an Sicherheit zu arbeiten.\n\nDie vorgeschlagene Behörde soll die Öffentlichkeit vor schweren KI-Risiken schützen und gleichzeitig dafür sorgen, dass die Vorteile der Technik breit zugänglich bleiben. Dazu gehören Sicherheitsgrenzen, Inspektionen der Labors und gemeinsame Standards für die Branche.\n\nLangfristig solle die Behörde nach Altmans Vorstellungen festlegen, wie intelligent KI-Systeme im Vergleich zu Menschen werden dürfen.",
+      "src": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/sam-altman-wants-us-to-cap-ai-capabilities-proposes-new-federal-regulator-14110478.html",
+      "t": "00:58"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "Telegram-Chef Durov startet KI-Agent Dictator für den Mac",
+      "s": "Telegram-Gründer Pawel Durov hat den KI-Agenten Dictator für macOS vorgestellt. Das Tool erledigt Aufgaben auf dem eigenen Computer und ist tief in Telegram integriert, kann also Chats lesen und Erinnerungen setzen. Ein Praxistest zeigt: Die Einrichtung ist anspruchsvoll.",
+      "l": "Vorgestellt hatte Durov den Agenten Anfang Dezember auf dem Blockchain-Life-Forum in Dubai, nun hat die Redaktion von Meduza das Werkzeug ausprobiert. Dictator kann einfache Aufgaben wie Kalendereinträge und Erinnerungen erledigen, aber auch längere Aufträge wie Programmieraufgaben im Hintergrund bearbeiten.\n\nAnders als Konkurrenzprodukte wie die Dots-Agenten von OpenAI läuft die isolierte virtuelle Maschine nicht in der Cloud, sondern direkt auf dem eigenen Gerät. Dictator bietet zudem mehr Einstellmöglichkeiten, etwa die Wahl des Modells und Berechtigungen.\n\nDer Preis dafür ist nach dem Test eine komplizierte Einrichtung: Wer keine Erfahrung mit KI-Systemen hat, braucht deutlich länger als bei fertigen Dienstleistungen. Durov bewarb den Agenten mit den Worten, sein Diktator respektiere die Privatsphäre der Nutzer.",
+      "src": "Meduza",
+      "url": "https://meduza.io/en/feature/2026/12/23/meet-dictator-telegram-s-new-ai-agent-while-everyone-was-busy-talking-about-chatgpt-and-claude-pavel-durov-quietly-launched-his-own-ai-tool-we-put-it-to-the-test",
+      "t": "17:55"
+    }
+  ]
+}

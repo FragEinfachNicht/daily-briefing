@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "sub": "Raumfahrt",
+      "h": "ISS: Außeneinsatz am Heiligabend soll defektes Kühlsystem beheben",
+      "s": "Die NASA hat wegen eines defekten Kühlsystems der Internationalen Raumstation für Heiligabend einen außerplanmäßigen Weltraumausstieg angesetzt. Zwei Astronauten sollen gegen 13:30 Uhr deutscher Zeit mit der Reparatur beginnen. Die Besatzung sei zu keiner Zeit in Gefahr, betonte die Behörde.",
+      "l": "Bereits am Montag war eines der beiden Kühlsysteme der Station, Loop B, gegen 15:30 Uhr deutscher Zeit ausgefallen. Seitdem arbeitet die Station nur noch mit dem anderen Kreislauf, die Versorgung mit Strom und die Lebenserhaltung sind gesichert.\n\nDie NASA entschied sich nach Analysen für einen außerplanmäßigen Ausstieg am Heiligabend, der gegen 13:30 Uhr deutscher Zeit beginnen soll. Zwei Raumfahrer sollen die Leckage finden und das System wieder in Betrieb nehmen.\n\nAußeneinsätze werden normalerweise Wochen im Voraus geplant. Dass ein solcher Einsatz an einem Feiertag angesetzt wird, zeigt nach Angaben der NASA die Dringlichkeit: Ein Ausfall des zweiten Kreislaufs hätte weitreichende Folgen für den Betrieb der Station.",
+      "src": "AOL News",
+      "url": "https://www.aol.com/articles/nasa-orders-christmas-eve-spacewalk-111611000.html",
+      "t": "12:16"
+    },
+    {
+      "sub": "Raumfahrt",
+      "h": "NASA-Curiosity ist nun die langlebigste Oberflächenmission auf einem fremden Planeten",
+      "s": "Der Mars-Rover Curiosity hat am Dienstag mit 5.112 Marstagen einen Rekord aufgestellt: Keine Oberflächenmission auf einem anderen Planeten lief bisher länger. Er überholte damit den bisherigen Rekordhalter Opportunity, dessen Mission 2018 endete. Zum Jubiläum veröffentlichte die NASA ein neues Selfie des Rovers.",
+      "l": "Curiosity landete im August 2012 im Gale-Krater auf dem Mars und sollte ursprünglich etwa zwei Jahre arbeiten. Ein Marstag, ein sogenannter Sol, dauert 24 Stunden und 39 Minuten. Mit 5.112 Sols ist die Mission nun länger im Einsatz als jeder frühere Rover auf einem fremden Himmelskörper.\n\nDer Rover lieferte unter anderem den Nachweis, dass im Gale-Krater einst lebensfreundliche Bedingungen herrschten: Flüsse und Seen gab es dort über lange Zeiträume, und in Gesteinsproben fanden sich organische Moleküle.\n\nAuch nach mehr als einem Jahrzehnt ist Curiosity aktiv und steuert auf das Zentrum des Mount Sharp zu, wo die Wissenschaftler die Klimageschichte des Mars erforschen. Das neue Selfie setzte sich aus Dutzenden Einzelaufnahmen zusammen.",
+      "src": "NASA",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "t": "17:02"
+    },
+    {
+      "sub": "Astronomie",
+      "h": "Größter Vollmond des Jahres: Supermond in der Nacht zum Donnerstag",
+      "s": "In der Nacht zum Donnerstag stand der größte und hellste Vollmond des Jahres am Himmel. Um 2:28 Uhr erreichte er mit rund 356.737 Kilometern einen der erdnächsten Punkte seiner Bahn. Ein Supermond erscheint etwa 14 Prozent größer und 30 Prozent heller als ein Durchschnittsvollmond.",
+      "l": "Die Mondbahn um die Erde ist leicht elliptisch, der Abstand schwankt zwischen etwa 356.500 und 406.700 Kilometern. Fällt Vollmond mit der Erdnähe zusammen, sprechen Astronomen von einem Supermond. Der Dezember-Vollmond erreichte um 2:28 Uhr seinen nächsten Punkt bei rund 356.737 Kilometern.\n\nWeil der Mond der Erde dabei deutlich näher ist, erscheint er rund 14 Prozent größer und 30 Prozent heller als ein Vollmond im erdfernten Teil der Bahn. Besonders eindrucksvoll wirkt er kurz nach Mondaufgang und vor Monduntergang, wenn Bäume und Gebäude vor der Mondscheibe stehen.\n\nDiesen Effekt nennt man Mondtäuschung: Das Gehirn überschätzt die Größe des Mondes am Horizont. Gemessen ist er dort nicht größer als hoch am Himmel.",
+      "src": "Tagesschau",
+      "url": "https://www.tagesschau.de/wissen/weltraum/supermond-dezember-100.html",
+      "t": "09:08"
+    },
+    {
+      "sub": "Medizin und Gesundheit",
+      "h": "Studie: Rauchen verändert, welche Mutationen Lungenkrebs vorantreiben",
+      "s": "Rauchen verändert nicht nur das Risiko, an Lungenkrebs zu erkranken, sondern auch, welche Erbgutveränderungen den Tumor wachsen lassen. Das zeigt eine Yale-Studie mit Daten von mehr als 1.700 Lungentumoren. Bei Rauchern wurden KRAS-Mutationen begünstigt, bei Menschen ohne Rauchgeschichte EGFR-Mutationen.",
+      "l": "Mediziner hatten schon lange beobachtet, dass EGFR-Mutationen häufiger bei Menschen auftreten, die nie geraucht haben, und KRAS-Mutationen häufiger bei Rauchern. Warum das so ist, war unklar.\n\nDas Team um Jeffrey Townsend vom Yale Cancer Center analysierte Tumordaten von mehr als 1.700 Patienten mit Lungenadenokarzinom und untersuchte 21 Krebsgene. Mit Rechenmodellen trennten die Forscher, wie oft Mutationen auftreten und wie stark sie das Wachstum der Krebszellen fördern.\n\nDemnach verändert Rauchen das Milieu in der Lunge so, dass andere Treibermutationen erfolgreich sind. Welche Medikamente am meisten bringen, hängt demnach auch von der Rauchgeschichte der Patienten ab. Das könnte gezieltere Therapiestudien ermöglichen. Veröffentlicht wurde die Studie im Fachblatt PLOS Genetics.",
+      "src": "Medical Xpress",
+      "url": "https://medicalxpress.com/news/2026-12-doesnt-lung-cancer-mutations-tumors.html",
+      "t": "22:00"
+    },
+    {
+      "sub": "Forschung",
+      "h": "Forscher erzeugen Turings Muster von Zebrastreifen in einem Gel",
+      "s": "Ein Team des Weizmann-Instituts hat in einem weichen Gel Punkte, Streifen und Netze erzeugt, wie Alan Turing sie 1952 theoretisch beschrieben hat. Anders als in früheren Experimenten wurde das Muster gezielt auf Molekülebene entworfen. Die Technik könnte bei der Herstellung intelligenter Materialien helfen.",
+      "l": "Alan Turing hatte 1952 gezeigt, dass aus einer Kombination von Stoffen, die langsam aktivieren und schnell hemmen, spontan Punkte, Streifen und Netze entstehen können. Nach diesem Reaktions-Diffusions-Mechanismus bilden sich unter anderem die Fellmuster von Tieren.\n\nIm Labor von Sergey Semenov am Weizmann-Institut in Israel gelang es nun, ein solches Muster gezielt herzustellen: Ein sich selbst verstärkender, langsam diffundierender Stoff und ein schneller Hemmstoff erzeugen in einem weichen Gel regelmäßige Strukturen. Über die Porengröße einer Membran und die Konzentration des Hemmstoffs ließen sich Punkte, Streifen oder Netze einstellen.\n\nDie Muster lassen sich mit Farbstoffen fixieren oder nutzen, um Enzymaktivität, Quellung oder Auflösung an bestimmten Stellen auszulösen. Veröffentlicht wurde die Arbeit im Fachblatt Nature Communications.",
+      "src": "Phys.org",
+      "url": "https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html",
+      "t": "00:00"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "sub": "Natur",
+      "h": "Skorpione können bis zu einem Jahr ohne Nahrung überleben",
+      "s": "Skorpione haben einen extrem langsamen Stoffwechsel und kommen mit sehr wenig Nahrung aus. Je nach Art können sie bis zu einem Jahr ganz ohne Fressen überleben. Sie jagen meist nachts und gehen dann auf Insekten und Spinnentiere los."
+    },
+    {
+      "sub": "Geschichte",
+      "h": "Die Mona Lisa wurde 1911 aus dem Louvre gestohlen",
+      "s": "Am 21. August 1911 stahl der italienische Handwerker Vincenzo Peruggia das berühmte Gemälde aus dem Pariser Louvre. Erst zwei Jahre später tauchte es wieder auf, als Peruggia es in Florenz einem Kunsthändler anbot. Der Diebstahl machte das Bild noch bekannter."
+    },
+    {
+      "sub": "Pflanzen",
+      "h": "Bananenpflanzen sind Stauden und keine Bäume",
+      "s": "Die Bananenpflanze ist botanisch eine Staude: Ihr Stamm besteht aus ineinander gewickelten Blattscheiden, nicht aus Holz. Deshalb wachsen Bananenstauden erstaunlich schnell, manche Arten legen in einer Woche bis zu einen Meter zu. Nach der Fruchtbildung stirbt die einzelne Pflanze ab, aus dem Wurzelstock treiben neue Schösslinge nach."
+    },
+    {
+      "sub": "Astronomie",
+      "h": "Der Saturnmond Titan besitzt Seen aus flüssigem Methan",
+      "s": "Titan ist der einzige Mond im Sonnensystem mit einer dichten Atmosphäre. Auf seiner Oberfläche gibt es Seen und Meere, die nicht aus Wasser, sondern aus flüssigem Methan und Ethan bestehen. Die Sonde Cassini kartierte diese Gewässer zwischen 2004 und 2017."
+    }
+  ]
+}

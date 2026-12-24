@@ -129,3 +129,7 @@
 2026-12-23 | Die erste SMS wünschte Frohe Weihnachten
 2026-12-23 | Das Herz eines Kolibris schlägt mehr als 1.000 Mal pro Minute
 2026-12-23 | Der Mensch verbringt rund 26 Jahre seines Lebens schlafend
+2026-12-24 | Skorpione können bis zu einem Jahr ohne Nahrung überleben
+2026-12-24 | Die Mona Lisa wurde 1911 aus dem Louvre gestohlen
+2026-12-24 | Bananenpflanzen sind Stauden und keine Bäume
+2026-12-24 | Der Saturnmond Titan besitzt Seen aus flüssigem Methan

@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Wer ist auf dem Foto zu sehen?",
+      "s": "Ein Mann schaut auf ein Foto. Auf die Frage, wer darauf zu sehen ist, antwortet er: Brüder und Schwestern habe ich keine. Aber der Vater dieses Menschen ist der Sohn meines Vaters. Wer ist auf dem Foto zu sehen?",
+      "sol": "Sein eigener Sohn. Da der Mann keine Geschwister hat, ist der Sohn seines Vaters er selbst. Die Aussage heißt also: Der Vater des Abgebildeten bin ich. Damit ist der Abgebildete der Sohn des Mannes."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Wie viele Eier legen sechs Hühner in sechs Tagen?",
+      "s": "Anderthalb Hühner legen anderthalb Eier in anderthalb Tagen. Wie viele Eier legen sechs Hühner in sechs Tagen?",
+      "sol": "24 Eier. Rechenweg: Wenn 1,5 Hühner in 1,5 Tagen 1,5 Eier legen, legt 1 Huhn in 1,5 Tagen 1 Ei. Sechs Tage sind viermal so lang wie anderthalb Tage, also legt 1 Huhn in 6 Tagen 4 Eier. 6 Hühner mal 4 Eier ergeben 24 Eier."
+    }
+  ]
+}
