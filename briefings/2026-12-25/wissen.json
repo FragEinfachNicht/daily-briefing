@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "sub": "Natur",
+      "h": "Ameisen atmen ohne Lungen über kleine Luftlöcher",
+      "s": "Ameisen besitzen keine Lungen. Sie atmen über kleine Öffnungen am Körper, sogenannte Spirakeln, durch die Luft in ein Netz aus Röhren gelangt. Diese Tracheen bringen den Sauerstoff direkt zu den Geweben, ganz ohne Umweg über das Blut."
+    },
+    {
+      "sub": "Geschichte",
+      "h": "Das Wort Roboter stammt aus einem Theaterstück von 1920",
+      "s": "Das Wort Roboter geht auf das Theaterstück R.U.R. des tschechischen Schriftstellers Karel Čapek zurück, das 1920 erschien. In dem Stück erledigen künstliche Arbeiter die Arbeit der Menschen. Das tschechische Wort robota bedeutet Fronarbeit oder Zwangsdienst. Den Begriff soll übrigens Čapeks Bruder Josef vorgeschlagen haben."
+    },
+    {
+      "sub": "Technik",
+      "h": "Die erste Webcam zeigte eine Kaffeekanne in Cambridge",
+      "s": "Die als erste Webcam bekannt gewordene Kamera richtete ein Forschungsteam der Universität Cambridge auf eine Kaffeekanne im Trojan Room ihres Computerlabors. Ab 1993 war das Bild im World Wide Web zu sehen. Ursprünglich half sie Forschern, leere Kaffeepausen zu vermeiden, weil sie den Füllstand der Kanne zeigte. 2009 wurde die historische Kanne versteigert."
+    },
+    {
+      "sub": "Astronomie",
+      "h": "Zugvögel können das Erdmagnetfeld als Kompass nutzen",
+      "s": "Viele Zugvögel orientieren sich bei ihren Wanderungen auch am Erdmagnetfeld der Erde. Forscher gehen davon aus, dass sie dieses Feld wahrnehmen und wie einen Kompass nutzen können, etwa wenn Sonne und Sterne verdeckt sind. Der genaue Mechanismus wird seit Jahrzehnten erforscht und ist bis heute nicht vollständig geklärt."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "sub": "Märkte und Konjunktur",
+      "h": "USA und China verlängern Handelstruce um ein halbes Jahr",
+      "s": "Die USA und China haben ihre Handelstruce bis zum 10. Juli 2027 verlängert. Die Zölle bleiben niedrig, Erleichterungen gibt es unter anderem bei Seltenerd-Metallen. Peking bestätigte den Schritt am Donnerstag, warnte aber zugleich vor dem neuen US-Chipexportgesetz.",
+      "l": "Dem Verständnis zufolge halten beide Seiten die Zölle niedrig und lockern Exportbeschränkungen, etwa bei chinesischen Seltenen Erden, die für Elektronik und Rüstung wichtig sind. Die Vereinbarung war Ende 2025 bei einem Treffen von Donald Trump und Xi Jinping in Südkorea geschlossen und zuletzt verlängert worden; ohne neue Einigung wäre sie am 10. Januar ausgelaufen.\n\nDas chinesische Handelsministerium bestätigte die Verlängerung am Donnerstag, einen Tag nach der Ankündigung aus Washington. Handelsminister Scott Bessent und Handelsbeauftragter Jamieson Greer erklärten, damit vermeide man unnötige Störungen der Wirtschaft, während die USA kritische Industrien wieder aufbauten. Das chinesische Außenministerium forderte Washington auf, auf schädliche Maßnahmen zu verzichten.\n\nUnklar bleibt die Wirkung des in dieser Woche vom Kongress verabschiedeten Chipexportgesetzes. Trump signalisierte, es nicht mit einem Veto zu blockieren; Peking droht mit Gegenmaßnahmen, die die Truce belasten könnten.",
+      "src": "NPR",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+      "t": "07:33"
+    },
+    {
+      "sub": "Aktien allgemein",
+      "h": "Wall Street schließt Kurz-Handelstag freundlich vor Weihnachten",
+      "s": "An den US-Börsen gab es am Heiligabend nur einen halben Handelstag, der freundlich endete. Der S&P 500 legte um 0,74 Prozent auf 7.433 Punkte zu, der Dow Jones um 0,86 Prozent auf 50.539 Punkte. Anthropic und andere Tech-Werte trugen die Gewinne.",
+      "l": "Der Nasdaq stieg um 0,63 Prozent auf 25.187 Punkte. Microsoft gewann 1,40 Prozent auf 466,63 Dollar, Alphabet 1,21 Prozent auf 292,91 Dollar. Anleger reagierten auch auf die verlängerte Handelstruce zwischen den USA und China, die am Vortag angekündigt worden war.\n\nBemerkenswert war erneut die Aktie von Anthropic: Sie stieg um 2,71 Prozent auf 157,05 Dollar und schloss damit auf Rekordniveau, das Unternehmen ist damit mehr als zwei Billionen US-Dollar wert. Insgesamt kam der Markt mit dünnem Handel aus, das Volumen bei Anthropic lag rund 54 Prozent unter dem Dreimonatsdurchschnitt.\n\nFür den Dax beginnt die Weihnachtspause: Der Xetra-Handel ruht nach dem letzten Handelstag am Mittwoch bis zum Montag. In den USA bleibt die Börse am 25. Dezember geschlossen.",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-220842538.html",
+      "t": "23:08"
+    },
+    {
+      "sub": "Die 5 weltweit größten Aktien",
+      "h": "Apple verteidigt Platz eins, Rangfolge der Top 5 bleibt unverändert",
+      "s": "Nach dem Handel am Heiligabend blieb Apple mit 5,02 Billionen US-Dollar das wertvollste Unternehmen der Welt. Die Plätze zwei bis fünf belegten Alphabet, Microsoft, Nvidia und Amazon in unveränderter Reihenfolge. Alle fünf legten leicht zu, die Zahlen beziehen sich auf den Handelsschluss am Donnerstag, 24. Dezember.",
+      "l": "Platz 1: Apple mit 5,02 Billionen US-Dollar, plus 0,95 Prozent.\n\nPlatz 2: Alphabet mit 3,60 Billionen US-Dollar, plus 1,21 Prozent.\n\nPlatz 3: Microsoft mit 3,47 Billionen US-Dollar, plus 1,40 Prozent.\n\nPlatz 4: Nvidia mit 3,41 Billionen US-Dollar, plus 0,72 Prozent.\n\nPlatz 5: Amazon mit 2,97 Billionen US-Dollar, plus 0,35 Prozent.\n\nDie Reihenfolge blieb gegenüber dem Vortag unverändert. Microsoft und Alphabet gewannen am stärksten, der Abstand zwischen den Plätzen zwei und drei blieb mit rund 130 Milliarden US-Dollar nahezu konstant. Apple baute seinen Vorsprung auf Platz eins leicht aus.",
+      "src": "StockAnalysis",
+      "url": "https://stockanalysis.com/list/biggest-companies/",
+      "t": "22:00"
+    },
+    {
+      "sub": "Anthropic",
+      "h": "Anthropic-Aktie auf Rekordhoch nach Benchmark-Erfolg von Claude Opus 5.6",
+      "s": "Die Anthropic-Aktie hat am Heiligabend ein Rekordhoch erreicht, das Unternehmen ist damit mehr als zwei Billionen US-Dollar wert. Grund ist unter anderem ein Benchmark-Sieg: Claude Opus 5.6 löste 93 von 101 Buchhaltungsaufgaben und übertraf Googles Gemini-Modelle. Analysten von Jefferies bestätigten ihre Kaufempfehlung.",
+      "l": "Beim DualEntry Accounting AI Benchmark erreichte Claude Opus 5.6 92,1 Prozent und lag damit vor Gemini 4 Neon und Gemini 4 Argon, die zuvor mit 91,1 Prozent gemeinsam in Führung lagen. Der Vorgänger kam auf 82,2 Prozent. In drei von acht Kategorien erzielte das Modell die volle Punktzahl; bei komplexen Aufgaben kam es auf 89,3 Prozent, während OpenAIs GPT-6.3 Astra auf 71,4 Prozent kam.\n\nDer Benchmark umfasst 101 simulierte Buchhaltungsfälle, etwa Finanzberichterstattung, Transaktionsklassifikation und Bankabstimmung, ohne echte Kundendaten. DualEntry-Mitgründer Benedict Dohmen betonte, kein Modell sei bisher so genau und gleichzeitig so konsistent gewesen, weil ein KI-Agent in den Büchern bei jedem Durchlauf dieselbe Antwort brauche.\n\nJefferies bestätigte die Kaufempfehlung mit einem Kursziel von 165 US-Dollar. Seit dem Börsengang im November notiert die Aktie deutlich über ihrem Ausgabepreis von 83 US-Dollar.",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-claude-opus-5-6-162441973.html",
+      "t": "17:24"
+    },
+    {
+      "sub": "Goldkurs",
+      "h": "Goldpreis notiert bei rund 3.637 US-Dollar je Feinunze",
+      "s": "Der Goldpreis lag am Morgen des 25. Dezember bei 3.636,67 US-Dollar je Feinunze, gut ein Drittel Prozent über dem Stand des Vortags. Ein nachlassender Dollar stützte das Edelmetall. Die Debatte über eine mögliche Zinserhöhung der US-Notenbank im Januar bleibt aber ein Dämpfer.",
+      "l": "Der Goldkurs notierte am Freitag, 25. Dezember, gegen 6:30 Uhr deutscher Zeit bei 3.636,67 US-Dollar je Feinunze, ein Plus von 0,30 Prozent im Tagesvergleich. In der Woche war der Kurs noch bis auf 3.567,71 US-Dollar gefallen, das niedrigste Niveau seit dem 27. November. Seitdem hat sich der Preis erholt.\n\nStützend wirkte ein nachlassender Dollar, der Gold für Käufer in anderen Währungen verbilligt. Dagegen halten die Erwartungen einer erneuten Zinserhöhung der Fed im Januar die Käufer zurück, höhere Zinsen machen zinslose Anlagen wie Gold weniger attraktiv. Die Rendite zehnjähriger US-Anleihen bleibt mit gut fünf Prozent hoch.\n\n2026 steht Gold insgesamt deutlich im Minus: Mit einem Jahresrückgang von mehr als 15 Prozent droht das stärkste Minus seit 2013. Eine Feinunze entspricht rund 31,1 Gramm.",
+      "src": "Mitrade",
+      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-dollar-eases-fomc-minutes",
+      "t": "06:30"
+    },
+    {
+      "sub": "Bitcoin",
+      "h": "Bitcoin springt um fünf Prozent und nähert sich der 50.000-Dollar-Marke",
+      "s": "Der Bitcoin notierte in der Nacht zum 25. Dezember bei rund 49.500 US-Dollar, gut fünf Prozent über dem Stand von 24 Stunden zuvor. Gehandelt wurde der Anstieg unter anderem mit der verlängerten Handelstruce zwischen den USA und China. Analysten warnen vor zu viel Optimismus.",
+      "l": "Laut dem Marktdaten-Anbieter CoinMarketCap lag der Kurs gegen 2:55 Uhr deutscher Zeit am 25. Dezember bei 49.500 US-Dollar, ein Plus von 5,16 Prozent binnen 24 Stunden. Innerhalb einer Woche gewann der Bitcoin damit mehr als neun Prozent, nachdem er Anfang Dezember stark gefallen war.\n\nAls Treiber gilt die verlängerte Handelstruce zwischen den USA und China, die die Risikobereitschaft verbessert hat. Der BitMEX-Mitgründer Arthur Hayes verwies auf günstige Dollar-Liquidität bis in den Frühling und sagte einen möglichen Anstieg zum Jahreswechsel voraus, sofern der Bitcoin in den kommenden Monaten quantenresistente Signaturen einführt.\n\nZurückhaltender argumentieren andere: Nach einer Auswertung von Bitcoin.com sind in 16 Jahresend-Weihnachtsphasen seit 2010 nur in acht Fällen Gewinne entstanden. Zudem zögen institutionelle Anleger weiterhin Gelder ab.",
+      "src": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/finance/2026/12/25/bitcoin-jumps-5-percent-on-christmas-nears-50000",
+      "t": "02:55"
+    }
+  ]
+}

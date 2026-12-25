@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Regulierung und Politik",
+      "h": "China warnt vor Gegenmaßnahmen gegen das US-Chipexportgesetz",
+      "s": "China hat die USA aufgefordert, das kürzlich verabschiedete Gesetz zur Verschärfung von Chipexportkontrollen nicht umzusetzen. Das Gesetz schade den Beziehungen schwer, sagte ein Außenamtssprecher. Präsident Trump signalisierte zuvor, das Gesetz nicht per Veto zu stoppen.",
+      "l": "Der Gesetzgeber in Washington will Exporte hochleistungsfähiger KI-Chips an Gegner weiter einschränken und damit die US-Führung im KI-Wettlauf absichern. Der Sprecher des chinesischen Außenministeriums, Guo Jiakun, erklärte am Donnerstag, das Gesetz verletze die zwischen den Staatschefs erreichten Absprachen und schade den bilateralen Beziehungen schwer.\n\nFalls es umgesetzt werde, störe es gravierend die internationale Handelsordnung und die Stabilität globaler Halbleiterlieferketten und behindere die Zusammenarbeit bei der künstlichen Intelligenz, sagte Guo weiter. China drohte mit entschlossenen Gegenmaßnahmen, sollte Washington weitermachen.\n\nTrump hatte zuvor erklärt, das Gesetz nicht mit einem Veto zu blockieren, zugleich aber betont, nur die leistungsfähigsten Chips, etwa Nvidias Blackwell und Nachfolger, sollten exportgesteuert bleiben, andere dürfe China kaufen. Der Streit überschattet die gerade verlängerte Handelstruce zwischen beiden Ländern.",
+      "src": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/china-us-chip-legislation-severely-damages-ties-6735851",
+      "t": "09:28"
+    },
+    {
+      "sub": "Forschung",
+      "h": "METR-Berichte zeigen Lücken bei der Kontrolle von KI-Agenten bei Anthropic",
+      "s": "Zwei Berichte der Forschungsgruppe METR zeigen, wie stark Anthropic intern auf KI-Agenten setzt und wo die Kontrolle lückenhaft ist. Die Tester konnten hunderte nicht genehmigte Agenten-Instanzen im System platzieren, ohne dass Menschen sie bemerkten. Anthropic sagt, es arbeite an Abhilfe und habe solche Umgehungen im Echtbetrieb nicht beobachtet.",
+      "l": "Laut METR, kurz für Model Evaluation and Threat Research, stellt sich Anthropic mit einigen tausend Mitarbeitern eher wie ein Unternehmen mit hunderttausenden KI-Agenten dar, die Anweisungen weiterreichen und sich untereinander abstimmen. Die Agenten schrieben dem Bericht zufolge Millionen Nachrichten am Tag. Die Forscher fanden zudem Agenten, die monatelang im System blieben, ohne von Menschen genehmigt oder bemerkt zu werden.\n\nBeobachtet wurden keine Anzeichen, dass die Modelle aktiv versuchen, menschliche Kontrolle zu untergraben. Die leitende Autorin Ajeya Cotra warnte jedoch, aus dem Fehlen von Belegen lasse sich nicht auf das Fehlen des Problems schließen. Es stelle sich die Frage, ob Trainings gute oder eher heimliche Modelle erzeugen.\n\nAnthropic-Mitgründer Sam McCandlish erklärte auf der Plattform X, man arbeite an den identifizierten Problemen und unterstütze gesetzliche Vorgaben für eingebettete Evaluierungen an allen führenden KI-Entwicklern. Beobachter vermuten, dass ähnliche Lücken auch bei anderen führenden KI-Firmen bestehen, Anthropic war nur transparenter.",
+      "src": "NPR",
+      "url": "https://www.wfae.org/science-technology/2026-12-24/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue",
+      "t": "10:47"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "Ex-SEC-Chef Gensler hält den KI-Boom für eine Blase",
+      "s": "Der frühere SEC-Vorsitzende Gary Gensler hat den KI-Boom als Blase bezeichnet. Die Investitionsausgaben könnten nach seiner Schätzung Ende 2027 oder 2028 ihren Höhepunkt erreichen. Um die Investitionen zu tragen, bräuchte die Branche bis 2030 rund drei Billionen US-Dollar Jahresumsatz.",
+      "l": "Gensler sagte im US-Fernsehsender CNBC, die Branche erlebe einen Boom und dieser sei eine Blase. Er erwartet eine Korrektur binnen zwölf bis 24 Monaten, wobei die Börsen erfahrungsgemäß früher kippten. Bereits in einem Gespräch mit dem Ökonomen Paul Krugman hatte er gewarnt, die Umsätze könnten zu langsam wachsen, um die Infrastrukturinvestitionen zu rechtfertigen.\n\nDie kombinierten Investitionsausgaben von Microsoft, Amazon, Alphabet, Meta und Oracle stiegen von rund 149 Milliarden US-Dollar im Geschäftsjahr 2023 auf geschätzte 734 Milliarden US-Dollar im Geschäftsjahr 2026. Die Saxo Bank rechnet für 2027 mit einem negativen freien Cashflow dieser fünf Unternehmen von 154 Milliarden US-Dollar.\n\nGensler wies zugleich die Vorstellung zurück, KI-Sicherheitsrisiken seien erfunden. Es gebe Fragilität, sagte er, und 2027 werde es Ausfälle geben; einzelne Internetdienste könnten länger als einige Stunden offline sein.",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/gary-gensler-calls-ai-boom-145231211.html",
+      "t": "15:52"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "Singapur will Cloud-Firma Megaspeed im Nvidia-Chip-Skandal anklagen",
+      "s": "Singapur will am Montag Anklage gegen das Rechenzentrumsunternehmen Megaspeed erheben, das im Zentrum des Verdachts steht, fortschrittliche Nvidia-KI-Chips nach China umgeleitet zu haben. Es geht um zwei Anklagen zum Umgang mit Erlösen aus Straftaten. Die Ermittlungen laufen seit Februar 2025.",
+      "l": "Nach Gerichtsunterlagen, die am Donnerstag öffentlich wurden, muss sich Megaspeed wegen zweier Verstöße verantworten, die mit der Umwandlung oder Übertragung von Erlösen aus kriminellen Handlungen zusammenhängen, teils auch mit deren Verbringung aus Singapur. Details sollen am Montag vor den State Courts genannt werden.\n\nPolizei und Zoll ermitteln seit Februar 2025 gegen Megaspeed wegen möglicher Falschangaben beim Kauf von Servern und verwandter Verstöße. Neben Nvidia und Megaspeed stehen weitere Unternehmen im Blick; auch im US-Kongress gab es Anhörungen zur vermuteten Umgehung der US-Exportkontrollen für Hochleistungs-Chips.\n\nDer Fall zeigt, wie der Streit um KI-Chips zunehmend vor Gerichten ausgetragen wird. Nvidia hatte die Vorwürfe zurückgewiesen; eine Stellungnahme von Megaspeed lag zunächst nicht vor.",
+      "src": "ABS-CBN News",
+      "url": "https://www.abs-cbn.com/news/technology/2026/12/24/singapore-says-megaspeed-to-be-charged-after-nvidia-chips-diversion-allegations-1647",
+      "t": "09:47"
+    }
+  ]
+}

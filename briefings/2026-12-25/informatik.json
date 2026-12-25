@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "PaperCut warnt vor KI-gestützten Zero-Day-Angriffen auf Druckserver",
+      "s": "Der Drucksoftware-Hersteller PaperCut warnt vor Angriffen, bei denen Angreifer mit KI-Werkzeugen Ketten aus ungepatchten Schwachstellen in internet-exponierten NG- und MF-Servern ausnutzen. Patches kommen am 28. Dezember. Laut Unternehmen rekonstruieren automatisierte Bots Sicherheitsupdates binnen 24 bis 48 Stunden.",
+      "l": "PaperCut erhielt private Hinweise von Sicherheitsgruppen und von Anthropic zu den Schwachstellen. Technische Details und Bezeichner nannte das Unternehmen nicht, bestätigte aber, dass die aktuellen Versionen 26.0.7 und 25.0.14 betroffen sind. Die Patches 26.0.8 und 25.0.15 erscheinen am 28. Dezember um 23:00 Uhr UTC.\n\nEs ist nach Angaben des Herstellers die zweite Welle KI-gestützter Angriffe gegen seine Kunden in den letzten Monaten. Das Unternehmen warnt, Angreifer nutzten fortgeschrittene KI-Techniken, um Patches rückwärts zu analysieren; innerhalb von ein bis zwei Tagen würden automatisierte Bots die Fixes ausnutzbar machen.\n\nDa die Fixes sich nicht auf Version 24 oder älter zurückportieren lassen, rät PaperCut Nutzern alter Versionen zu einem zeitnahen Wechsel auf einen aktuellen Zweig. Das Unternehmen setzt nach eigenen Angaben selbst KI ein, um Angriffe auf seine Produkte zu simulieren und Schwächen vor Angreifern zu finden.",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "t": "14:02"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "SpaceX räumt Drosselung von Starlink in der Ukraine ein",
+      "s": "SpaceX hat erstmals bestätigt, die Starlink-Geschwindigkeit in der Ukraine im Oktober gedrosselt zu haben. Grund sei die nicht genehmigte Nutzung des Satellitennetzes für Drohnenkrieg. Die Ukraine widerspricht: Drohnen seien Bestandteil der Verträge, ein Hinweis auf Missbrauch habe nie vorgelegen.",
+      "l": "Laut SpaceX zeigten Verbindungen, die über einen Vertrag der US-Luftwaffe geliefert wurden, möglicherweise Drohneneinsätze; der Vertrag schließe eine Nutzung an Luftfahrzeugen ausdrücklich aus. Das zivile Starlink-Netz verbiete militärische Nutzung, das Militärnetz Starshield unterstütze ukrainische Operationen an Land und auf See.\n\nAls die Drosselung Mitte Oktober griff, wurden ukrainische Drohnen nach Angaben der ukrainischen Seite zu langsam, um schnelle russische Drohnen abzufangen, und langsamere Angriffsdrohnen wurden leichter zum Ziel russischer Abwehr. Der Streit zog Präsident Selenskyj, das Weiße Haus und Elon Musk hinein.\n\nMusk schrieb auf der Plattform X, die Nutzung eines zivilen Dienstes für offensive Drohnenschläge sei nie erlaubt gewesen; die ukrainische Armee habe gegen die Nutzungsbedingungen verstoßen. Kiew bestreitet das. Starlink sichert seit 2022 ukrainische Kommunikation gegen russische Störungen und steuert einen Großteil der ukrainischen Drohnenführung.",
+      "src": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+      "t": "00:00"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Merge-Fenster für Linux 7.5 eröffnet: 16.000 Commits in gut anderthalb Tagen",
+      "s": "Nach der Freigabe von Linux 7.4 am 20. Dezember hat Linus Torvalds das Merge-Fenster für Version 7.5 eröffnet und innerhalb von etwa 36 Stunden rund 16.000 Commits übernommen. Darunter sind viele Fehlerbehebungen, aber auch neue Funktionen. Danach beginnt wie üblich die Stabilisierungsphase.",
+      "l": "In der Ankündigung zu Linux 7.4 hatte Torvalds gesagt, er habe rund hundert Pull-Requests in seiner Mailbox und werde sie zufällig mergen. Tatsächlich nahm er in rund anderthalb Tagen nahezu 16.000 Commits an. Neben zahlreichen Fehlerkorrekturen gehen auch größere Änderungen in das nächste Release ein.\n\nDas Merge-Fenster ist die Phase, in der neue Funktionen in den Kernel aufgenommen werden, bevor die Stabilisierungsphase beginnt. Halten die Entwickler den üblichen Rhythmus ein, folgt nach etwa zwei Wochen eine Testphase, bevor Torvalds die Version 7.5 freigibt.\n\nLinux 7.4 war am 20. Dezember erschienen und folgte dem gewohnten Rhythmus der Kernel-Entwicklung mit Merge-Fenster, Stabilisierungsphase und Release.",
+      "src": "LWN.net",
+      "url": "https://lwn.net/",
+      "t": "15:26"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "Git 2.98 macht Pushs schneller und kündigt Git 3.0 an",
+      "s": "Der Git-Maintainer Junio C Hamano hat Version 2.98.0 freigegeben. Der Sprung von 2.56 direkt auf 2.98 ist laut Projekt ein Signal, dass Git 3.0 näher rückt. Das Update beschleunigt vor allem Pushs in große Repositorys, die Prüfung der Verbindungen verkürzt sich laut GitHub um bis zu 98 Prozent.",
+      "l": "Normale Feature-Releases zählen meist in kleinen Schritten hoch. Der bewusste Sprung auf 2.98 soll Entwickler auf Git 3.0 vorbereiten, das dem Projekt zufolge lange diskutierte, aber mehrfach verschobene Umbauten bringt. Die Release-Anmerkungen selbst nennen 3.0 offen als lange angekündigt.\n\nFür Git 3.0 sind einschneidende Änderungen geplant: Neue Repositorys erhalten SHA-256-Objekt-IDs statt SHA-1, als Referenzspeicher wird reftable Standard, und der Bau aus dem Quellcode benötigt eine Rust-Toolchain. Außerdem wechselt der Standardname der Hauptbranch auf main. Bestehende Repositorys bleiben unberührt, betroffen sind vor allem Werkzeuge und CI-Systeme, die interne Annahmen treffen.\n\nDer praktische Gewinn von 2.98 liegt bei Pushs in sehr große Repositorys: Die aufwendige Konnektivitätsprüfung wird deutlich beschleunigt, in den GitHub-Monorepos laut GitHub um bis zu 98 Prozent.",
+      "src": "LinuxCompatible",
+      "url": "https://www.linuxcompatible.org/story/git-2980-release-faster-pushes-and-a-signal-that-git-30-is-close",
+      "t": "00:00"
+    }
+  ]
+}

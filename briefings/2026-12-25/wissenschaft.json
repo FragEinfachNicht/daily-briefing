@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "sub": "Raumfahrt",
+      "h": "Weihnachtsausstieg auf der ISS: Verklemmte Leitung stoppt Pumptausch",
+      "s": "Zwei Astronauten sind am Heiligabend für einen außerplanmäßigen Einsatz auf der Internationalen Raumstation ausgeschwommen, um eine defekte Kühlungspumpe zu tauschen. Eine Ammoniakleitung ließ sich trotz Steckschlüssel und Brecheisen nicht lösen. Der nächste Versuch wurde auf Sonntag verschoben.",
+      "l": "Anil Menon von der NASA und Joshua Kutryk von der kanadischen Raumfahrtagentur begannen den Einsatz um 7:22 Uhr Ostküstenzeit; es war der zehnte Ausstieg des Jahres. Um die rund 354 Kilogramm schwere Pumpe auszubauen, müssen fünf Stromleitungen und vier Ammoniakleitungen gelöst werden. Die kleinste Leitung klemmte; nach mehreren Versuchen, auch mit einem Steckschlüssel und einem Brecheisen, brachen die Flugleiter den Versuch ab.\n\nDie Astronauten bereiteten stattdessen den Tausch vor: Sie trennten drei der fünf Stromleitungen, lockerten die Befestigungsbolzen und positionierten die Ersatzpumpe samt Greifarm-Halterung. Der zweite Ausstieg war für Samstag geplant, wurde aber auf Sonntag verlegt, damit Ingenieure eine Lösung für die verklemmte Leitung finden können.\n\nAuslöser war ein Ausfall am Montag: Ein Schutzschalter vor der Pumpe im Kühlsystem Loop B löste aus, die Pumpe mit rund 11.700 Umdrehungen pro Minute ließ sich nicht neu starten. Die Station arbeitet mit dem verbliebenen Kreislauf. Aktivkühlung ist für den Betrieb entscheidend; bereits 2010 und 2013 waren solche Pumptausche nötig, damals mit zwei bis drei Ausstiegen.",
+      "src": "CBS News",
+      "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+      "t": "00:00"
+    },
+    {
+      "sub": "Medizin und Gesundheit",
+      "h": "Grippe, Covid und RSV breiten sich in den USA zur Weihnachtszeit gemeinsam aus",
+      "s": "In den USA grassieren Grippe, Covid-19 und RSV zeitgleich, was Gesundheitsbehörden als Tripledemie bezeichnen. Die CDC zählt bisher mehr als zehn Millionen Grippefälle, mehr als dreimal so viele wie im Vorjahreszeitraum. Eine neue Covid-Variante breitet sich aus, wirkt aber nach heutigem Stand nicht schwerer.",
+      "l": "Die Grippe treibt die Welle an: Nach Daten der CDC gab es bislang mindestens zehn Millionen Erkrankungen, während es im Vergleichszeitraum des Vorjahres rund drei Millionen waren. In Abwasserdaten zeigen sich hohe Grippewerte etwa im Los Angeles County. Auch weitere Erreger wie das humane Metapneumovirus und Norovirus sind im Umlauf.\n\nBeim Coronavirus beobachtet die WHO die Variante PJ.2.1 mit dem Namen Perijove. Nach CDC-Daten stammten zuletzt 20 Prozent der untersuchten US-Proben davon. Wissenschaftler vermuten, dass Mutationen die Anhaftung an menschliche Zellen verbessern; Hinweise auf schwerere Verläufe gibt es bislang nicht.\n\nRSV erreicht seinen Höhepunkt in diesem Jahr später als üblich, die Zahlen bleiben insgesamt niedrig, in einigen Staaten wie Florida ist die Abwasseraktivität aber sehr hoch. Mit dem Weihnachtsreiseverkehr rechnen die Behörden mit weiteren Ansteckungen und raten zu Schutzmaßnahmen.",
+      "src": "Yahoo News",
+      "url": "https://www.yahoo.com/news/us/articles/health-officials-warn-tripledemic-ahead-172644691.html",
+      "t": "18:26"
+    },
+    {
+      "sub": "Forschung",
+      "h": "Synthetische Zelle SpudCell gilt als bisher größter Schritt zu künstlichem Leben",
+      "s": "Wissenschaftler haben eine Zelle aus nicht lebenden Bausteinen gebaut, die sich ernährt, wächst und sich über mehrere Generationen teilt. Der Prototyp mit dem Namen SpudCell gilt als der bislang nächste Versuch, Leben von Grund auf zu erzeugen. Die Forscher betonen, die Zelle sei noch nicht lebendig.",
+      "l": "SpudCell besteht im Kern aus einer mikroskopischen Blase aus Fettmolekülen, gefüllt mit der biochemischen Maschinerie, um genetische Anweisungen zu lesen und Proteine herzustellen. Mit Nährstoffen aus der Umgebung wächst die Zelle und teilt sich in zwei Tochterzellen, die diesen Zyklus wiederholen können.\n\nDie Grenzen sind deutlich: SpudCell kann keine Aminosäuren oder Nukleotide selbst herstellen und muss mit fertigen Biomolekülen versorgt werden. Nach fünf Generationen trugen nur noch 30 Prozent der Tochterzellen ein vollständiges Genom. Die Resultate stammen aus einem Preprint von Juli, eine Begutachtung in einer Fachzeitschrift steht noch aus.\n\nDie Leiterin der Studie, Kate Adamala von der University of Minnesota, hat mit Mitgründern die gemeinnützige Forschungsorganisation Biotic gegründet. Eine Version, die eigene Bausteine synthetisieren kann, kündigte sie für bald an. Langfristig könnten solche Zellen etwa Plastik oder Dünger ohne fossile Brennstoffe herstellen.",
+      "src": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life/",
+      "t": "00:00"
+    },
+    {
+      "sub": "Natur",
+      "h": "Forscherin verbringt Weihnachten auf Christmas Island mit bis zu 100 Millionen Krabben",
+      "s": "Die schottische Meeresforscherin Charlotte Wilson verbringt das Weihnachtsfest auf der australischen Weihnachtsinsel, wo bis zu 100 Millionen rote Krabben leben. Die diesjährige Wanderung der Krabben zum Meer hat sich verzögert, möglicherweise wegen eines besonders starken El Niño. Wilson untersucht, wie der Klimawandel die Tiere belastet.",
+      "l": "Die roten Krabben kommen ausschließlich auf Christmas Island im Indischen Ozean vor. Jedes Jahr wandern sie mehrere Kilometer vom Inselinneren an die Küste, um ihren Brutzyklus abzuschließen, denn die Larven brauchen das Meer. Der Start der Wanderung hängt vom Beginn der Regenzeit ab.\n\nIn diesem Jahr hat sich die Wanderung verzögert, möglicherweise eine Folge eines besonders starken El-Niño-Musters. Wilson, 28 Jahre alt, forscht für die Scottish Association for Marine Science und bleibt bis zum Frühjahr 2027 auf der Insel. Sie untersucht, wie steigende Temperaturen die Entwicklung und Anfälligkeit der Babykrabben verändern.\n\nAm Weihnachtsmorgen will sie schon um vier Uhr aufstehen, weil sie mit Krabbenaktivität rechnet. Statt eines weißen erwartet sie einen nassen Weihnachtsfeiertag, ein richtiges Fest feiere sie dann im März nach der Rückkehr.",
+      "src": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo",
+      "t": "23:40"
+    },
+    {
+      "sub": "Umwelt und Klima",
+      "h": "Misteln reifen in England so früh wie nie beobachtet",
+      "s": "In den Malvern Hills im Westen Englands reifen Mistelbeeren schon seit September, wie ein Landwirt berichtet. Grund ist nach seinen Angaben die Vielzahl sonniger Stunden im Zuge des Klimawandels. Die Erntequalität leidet, und die parasitäre Pflanze bedroht zunehmend Apfelbäume.",
+      "l": "Mark Adams verkauft Misteln von seinem Mischbetrieb aus, der Hof liegt seit 1940 in der Familie. Die Beeren reiften in diesem Jahr schon im September, einen Zeitpunkt, den er zuvor nie erlebt hat. Er führt das auf die starke Sonneneinstrahlung zurück.\n\nDer nahe Ort Tenbury Wells gilt als britische Mistel-Hauptstadt, die Mistel- und Stechpalmen-Auktionen dort laufen seit über 160 Jahren. Auktionär Nick Champion berichtet von weniger Anbietern und gelblicherer, weniger attraktiver Ware als in früheren Jahren.\n\nFür Adams ist die frühere Reife ein zweischneidiges Geschäft: Einerseits konnte er früh weißbeerige Misteln an gewerbliche Kunden liefern, andererseits breitet sich die halbparasitäre Pflanze schneller aus. Wächst sie zu stark, kann sie Apfelbäume abtöten, weshalb mehr Aufwand für Rückschnitt nötig wird.",
+      "src": "BBC",
+      "url": "https://www.bbc.com/news/articles/cr3wv3vn524po",
+      "t": "07:40"
+    },
+    {
+      "sub": "Astronomie",
+      "h": "NASA zeigt zum Heiligabend den Weihnachtsbaum-Sternhaufen im Röntgenlicht",
+      "s": "Das Astronomie-Bild des Tages der NASA zeigt am 24. Dezember eine Röntgenaufnahme des Weihnachtsbaum-Sternhaufens. Der Sternhaufen verdankt seinen Namen seiner an einen Tannenbaum erinnernden Form. Solche Aufnahmen entstehen aus Daten von Weltraumteleskopen.",
+      "l": "Das Astronomie-Bild des Tages ist eine langjährige Tradition der NASA und erscheint jeden Tag neu. Am Heiligabend wählte die Redaktion eine Aufnahme, die den Weihnachtsbaum-Sternhaufen im Röntgenlicht zeigt. Die Region ist nach der Form ihrer hellsten Sterne benannt, die an den Umriss eines Tannenbaums erinnert.\n\nRöntgenbilder zeigen andere Details als sichtbares Licht: Vor allem heiße, junge Sterne strahlen in diesem Wellenlängenbereich stark. Aufnahmen aus mehreren Wellenlängenbereichen helfen Forschern, Entstehung und Entwicklung von Sternhaufen zu verstehen.\n\nSternhaufen wie dieser sind Geburtsstätten neuer Sterne: Aus Gas und Staub bilden sich dort über Jahrmillionen viele Sterne etwa zur gleichen Zeit.",
+      "src": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+      "t": "00:00"
+    }
+  ]
+}

@@ -133,3 +133,7 @@
 2026-12-24 | Die Mona Lisa wurde 1911 aus dem Louvre gestohlen
 2026-12-24 | Bananenpflanzen sind Stauden und keine Bäume
 2026-12-24 | Der Saturnmond Titan besitzt Seen aus flüssigem Methan
+2026-12-25 | Ameisen atmen ohne Lungen über kleine Luftlöcher
+2026-12-25 | Das Wort Roboter stammt aus einem Theaterstück von 1920
+2026-12-25 | Die erste Webcam zeigte eine Kaffeekanne in Cambridge
+2026-12-25 | Zugvögel können das Erdmagnetfeld als Kompass nutzen

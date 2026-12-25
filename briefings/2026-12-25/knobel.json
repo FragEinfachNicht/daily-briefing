@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Zwei Brüder an der Weggabelung: Welcher Weg führt ins Dorf?",
+      "s": "Ein Wanderer kommt an eine Weggabelung: Ein Weg führt ins Dorf, der andere in einen Sumpf, aber er weiß nicht, welcher welcher ist. An der Gabelung sitzen zwei Brüder. Der eine sagt immer die Wahrheit, der andere immer die Unwahrheit, und der Wanderer weiß nicht, wer wer ist. Er darf einem der beiden genau eine Frage stellen. Wie findet er den Weg ins Dorf?",
+      "sol": "Er stellt einem der beiden die Frage: Welchen Weg würde dein Bruder als Weg ins Dorf zeigen? Antwortet der Wahrhaftige, nennt er den Weg, den der Lügner zeigen würde, also den falschen. Antwortet der Lügner, verdreht er die richtige Antwort seines Bruders, nennt also ebenfalls den falschen Weg. Der Wanderer nimmt in beiden Fällen den anderen Weg und kommt ins Dorf."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Wie viele Tage braucht die Schnecke aus dem Brunnen?",
+      "s": "Eine Schnecke ist 30 Meter tief in einen Brunnen gefallen. Jeden Tag klettert sie drei Meter die Wand hinauf, in der Nacht rutscht sie aber zwei Meter wieder ab. An welchem Tag erreicht sie den Brunnenrand?",
+      "sol": "Am 28. Tag. Rechenweg: Pro Tag und Nacht gewinnt die Schnecke netto einen Meter. Nach 27 Tagen ist sie daher auf 27 Metern. Am 28. Tag klettert sie drei Meter hinauf, von 27 auf 30 Meter, und erreicht damit den Rand, bevor sie in der Nacht wieder abrutschen kann. Die einfache Rechnung 30 geteilt durch 1 wäre falsch, weil der letzte Tag nicht mehr von einem Abrutschen gefolgt wird."
+    }
+  ]
+}
