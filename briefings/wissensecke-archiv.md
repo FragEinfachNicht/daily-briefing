@@ -137,3 +137,7 @@
 2026-12-25 | Das Wort Roboter stammt aus einem Theaterstück von 1920
 2026-12-25 | Die erste Webcam zeigte eine Kaffeekanne in Cambridge
 2026-12-25 | Zugvögel können das Erdmagnetfeld als Kompass nutzen
+2026-12-26 | Geckos haften an Wänden ohne Klebstoff, nur durch molekulare Anziehung
+2026-12-26 | In England gehören wilde Schwäne der britischen Krone
+2026-12-26 | Ein Regenbogen ist eigentlich ein vollständiger Kreis
+2026-12-26 | Die Freiheitsglocke ist seit 1846 gerissen und schweigt seitdem

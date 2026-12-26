@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Hardware und Chips",
+      "h": "Nvidia-Chips trotz Verkaufsverbots in iranischen Drohnen entdeckt",
+      "s": "US-Geheimdienste haben laut einem Bericht der New York Times Nvidia-Chips in abgefangenen iranischen Drohnen gefunden, die gegen US-Stützpunkte eingesetzt worden sein sollen. Die Bauteile sollen über Händlernetzwerke über Südostasien und China in den Iran gelangt sein.",
+      "l": "Berichten zufolge handelt es sich um die Modelle Jetson Orin und Jetson Thor. Beide sind bei Nvidia ausdrücklich für Robotik und autonome Maschinen entwickelt worden, also für Anwendungen, die Rechenleistung direkt vor Ort brauchen. Der US-Geheimdienst hatte die Drohnen nach Angaben der Zeitung abgefangen.\n\nDie USA verbieten den Verkauf solcher Technologie an den Iran schon seit 1995. Der Fund zeigt dennoch, wie schwer sich Exportverbote durchsetzen lassen: Laut Bericht gelangten die Chips über Netzwerke von Händlern über Südostasien und China in den Iran.\n\nDer Fall dürfte die Debatte über die Durchsetzung von Exportkontrollen befeuern, gerade nachdem in den USA ein neues Gesetz zur Beschränkung von Chipverkäufen nach China beschlossen wurde. Nvidia selbst hatte zuletzt mehrfach betont, sich an alle Exportregeln zu halten.",
+      "src": "Golem",
+      "url": "https://www.golem.de/news/exportkontrollen-nvidia-chips-trotz-verkaufsverbots-in-iranischen-drohnen-entdeckt-2512-199876.html",
+      "t": "00:00"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Netzwerk-Anbieter ZeroTier bestätigt Cyberangriff auf seine Systeme",
+      "s": "Der US-Anbieter ZeroTier hat einen Datensicherheitsvorfall bestätigt: Angreifer hatten zwischen dem 18. und 22. Dezember Zugriff auf interne Systeme, darunter Datenbanken und Abrechnungsdaten. Das Unternehmen rät Nutzern, ihre virtuellen Netzwerke neu anzulegen und die Mehrfaktor-Authentifizierung zurückzusetzen.",
+      "l": "ZeroTier entdeckte die unbefugte Aktivität am 21. Dezember. Nach vorläufigen Erkenntnissen reichte der Zugriff vom 18. bis zum 22. Dezember bis in interne Netzwerke, Datenbanken, Teile der Abrechnungsdaten und möglicherweise in Quellcode-Repositories. Betroffen sind vier Dienste des Unternehmens, darunter das alte und das neue Verwaltungs-Dashboard, ein Controller-Pool und die Identitätsverwaltung.\n\nBesonders kritisch ist die mögliche Exposition kryptografischer Schlüssel von gehosteten Netzwerk-Controllern. Mit ihnen ließen sich Netzwerkkonfigurationen verändern und fremde Geräte in private Netze einführen. Einen tatsächlichen Missbrauch hat ZeroTier laut eigener Auskunft aber nicht festgestellt, der Datenverkehr in den Netzen sei Ende-zu-Ende-verschlüsselt.\n\nDas Unternehmen tauschte daraufhin Zugangsdaten und Schlüssel, schloss Sicherheitslücken und verstärkte die Überwachung. Nutzern empfiehlt es, bestehende Netzwerke neu anzulegen, alle Geräte dorthin zu verschieben und die Mehrfaktor-Authentifizierung zurückzusetzen. Wie viele Kunden betroffen sind und wie die Angreifer eindrangen, ist weiter offen. Externe Gutachter und die Polizei sollen einbezogen werden.",
+      "src": "CyberInsider",
+      "url": "https://cyberinsider.com/zerotier-data-breach-network-security/",
+      "t": "11:20"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Distrobox 2.0 erscheint: Komplette Neufassung in Go",
+      "s": "Das Open-Source-Werkzeug Distrobox, mit dem sich andere Linux-Distributionen im Terminal in Containern betreiben lassen, ist in Version 2.0 erschienen. Die Fassung ist vollständig in Go neu geschrieben und bringt ein Migrationswerkzeug für alte Container mit.",
+      "l": "Bisher bestand Distrobox aus POSIX-Shell-Skripten, die im Hintergrund Container-Manager wie Podman oder Docker ansteuern. Version 2.0 ist nun eine in Go kompilierte Anwendung mit Unterbefehlen wie distrobox create oder distrobox enter. Die alten Befehle funktionieren weiter, damit bestehende Arbeitsabläufe nicht brechen.\n\nNeu ist ein eigener Migrationsbefehl, der Container aus der Version 1.x überführt. Zudem unterstützt die neue Fassung Azure Linux 4.0, die Integration von NVIDIA-Grafiktreibern und ROCm wurde verbessert, und es gibt Vervollständigung für die Shells Bash und Zsh.\n\nDistrobox erlaubt es, mit einem Befehl eine andere Distribution als Arbeitsumgebung zu starten, inklusive Zugriff auf das Dateisystem des Wirtssystems. Genutzt wird das Werkzeug vor allem von Entwicklern, die Software unter genau der Distribution testen wollen, auf der sie später laufen soll.",
+      "src": "Phoronix",
+      "url": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+      "t": "06:00"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "Linux 7.5: KI-gestützte Entwicklung treibt Umbau der Sound-Treiber an",
+      "s": "Für den kommenden Linux-Kernel 7.5 ist der Sound-Teil zusammengeführt worden. Das Fachportal Phoronix berichtet von einem auffällig hohen Anteil an Änderungen, die durch KI-Werkzeuge entstehen. Neu sind unter anderem erweiterte AMD-Unterstützungen.",
+      "l": "Die sogenannte Merge-Phase läuft für jede neue Kernel-Version: In wenigen Tagen sammeln die Entwickler die fertig gestellten Änderungen der einzelnen Subsysteme ein. Beim Sound-Teil des kommenden Kernels 7.5 sind dem Bericht zufolge ungewöhnlich viele Anpassungen zusammengekommen.\n\nAuffällig ist laut Phoronix, dass ein erheblicher Teil des Codes durch KI-gestützte Entwicklung entsteht, also mit Hilfe von Sprachmodellen geschrieben oder überarbeitet wird. Das Subsystem sei damit eines der sichtbarsten Beispiele für diese Entwicklung im Kernel.\n\nInhaltlich bringt die Fassung unter anderem erweiterte Unterstützung für AMD-Hardware. Der Kernel 7.5 befindet sich noch in der Entwicklung; die weiteren Subsysteme werden in den kommenden Tagen zusammengeführt, bis die Version als stabil erscheint.",
+      "src": "Phoronix",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Sound",
+      "t": "02:38"
+    }
+  ]
+}

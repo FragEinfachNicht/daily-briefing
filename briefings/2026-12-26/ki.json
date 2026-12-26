@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Regulierung und Politik",
+      "h": "Trump kündigt Unterzeichnung des US-Chipgesetzes gegen China an",
+      "s": "US-Präsident Donald Trump will das vom Kongress einstimmig beschlossene Gesetz zur Beschränkung von Chipverkäufen nach China unterzeichnen. Er wolle dabei aber die Ermessensspielräume nutzen, die das Gesetz dem Präsidenten einräumt. Peking hat scharf protestiert und Gegenmaßnahmen angedroht.",
+      "l": "„Ich werde es unterzeichnen“, sagte Trump nach einem Bericht von NPR am 24. Dezember. Zuvor wolle er das Gesetz lesen, das ihm kurz vor Weihnachten vorgelegt wurde. Gleichzeitig stellte er klar: „Wir wollen unsere führenden Chips schützen, aber andere Chips wollen wir verkaufen, in die ganze Welt.“\n\nDas Gesetz schärft die Exportkontrollen für hochmoderne KI-Chips und die Maschinen zu ihrer Herstellung. Auslöser waren unter anderem Berichte, dass Nvidia-KI-Chips in China aufgetaucht waren, obwohl ihre Ausfuhr beschränkt ist. Der Kongress hatte dem Gesetz ohne eine einzige Gegenstimme zugestimmt.\n\nPeking hat bereits Gegenmaßnahmen angekündigt. Unklar ist, wie streng das Gesetz in der Praxis ausgelegt wird: Die entscheidenden Freiräume liegen beim Präsidenten, der über konkrete Verkaufsgenehmigungen entscheiden kann.",
+      "src": "NPR",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "t": "11:56"
+    },
+    {
+      "sub": "Neue Modelle und Releases",
+      "h": "Musk kündigt größeres Grok 4.8 an, Beta soll nach Weihnachten kommen",
+      "s": "Elon Musk hat die Pläne für das nächste KI-Modell von xAI geändert: Grok 4.8 wird nun das größere Modell mit 1,8 Billionen Parametern, das in einer Schleife arbeitet, statt des geplanten kleineren Modells. Eine Betaversion soll kurz nach Weihnachten erscheinen.",
+      "l": "Musk schrieb auf der Plattform X, das 1,8-Billionen-Modell mit der Schleifenarchitektur habe in internen Tests das ursprünglich geplante 1,7-Billionen-Modell deutlich übertroffen. Das Modell befinde sich derzeit im Reinforcement Learning. Eine Betaversion von Grok 4.8 solle „kurz nach Weihnachten“ veröffentlicht werden.\n\nDamit korrigiert xAI einen Plan vom 17. Dezember: Damals hatte Musk angekündigt, dass Grok 4.8 das kleinere Modell werden sollte. Zeitgleich startete das Unternehmen das Training eines noch größeren 3,6-Billionen-Modells mit Schleifenarchitektur, das für eine künftige Version vorgesehen ist.\n\nBei den Zahlen handelt es sich um Herstellerangaben, die von unabhängiger Stelle nicht geprüft sind. Mit den Schleifenmodellen verfolgt xAI nach eigenen Angaben das Ziel, Rechenleistung bei der Nutzung flexibler einzusetzen.",
+      "src": "Teslanorth",
+      "url": "https://teslanorth.com/2026/12/25/musk-grok-4-8-1-8t-looped-beta-after-christmas/",
+      "t": "05:03"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "Anthropics Claude darf sich künftig Web-Passwörter merken",
+      "s": "Anthropic hat eine Betaversion gestartet, mit der Claude gespeicherte Logins nutzen und Nutzer im Hintergrund auf Webseiten anmelden kann, etwa bei geplanten Aufgaben. Standardmäßig fragt das Programm bei jeder Anmeldung nach. Die Funktion startet zunächst für US-Nutzer mit Bezahlplänen.",
+      "l": "Die Funktion ist in zwei Modi nutzbar: Im Standardmodus fragt Claude bei jeder Anmeldung nach, ob er die gespeicherten Zugangsdaten verwenden darf, mit Passkey-Bestätigung. Alternativ lässt sich eine automatische Anmeldung freischalten, deren Schlüssel bei Anthropic hinterlegt ist. Das Unternehmen verspricht damit weniger Handarbeit bei wiederkehrenden Aufgaben.\n\nLaut Hersteller laufen Passwörter nach 90 Tagen ab, sie werden nicht für das Training der Modelle genutzt, und in Formularen mit sensiblen Daten wie Sozialversicherungsnummern oder Gesundheitsdaten sind sie blockiert. Viele Banken sind ausdrücklich ausgeschlossen.\n\nDie Reaktionen sind geteilt: Das Fachportal AppleInsider rät Anwendern, die Funktion ausgeschaltet zu lassen. Die spanische Bank BBVA kündigte derweil an, ihre Verträge ab dem 24. Februar so zu ändern, dass das Teilen von Passwörtern mit KI-Agenten ausgeschlossen wird.",
+      "src": "The Next Web",
+      "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic",
+      "t": "19:13"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "OpenAI bringt Tonerzeugung für Musik und Geräusche in ChatGPT",
+      "s": "OpenAI hat die Tonerzeugung in ChatGPT und dem Programmierwerkzeug Codex ausgebaut. Nutzer beschreiben per Text, was sie hören wollen, und erhalten Klangeffekte, Geräuschkulissen, Instrumentalmusik oder gesprochenen Text in Stereo. Die Funktion ist weltweit in Bezahlplänen verfügbar.",
+      "l": "Beschrieben wird etwa, dass in einem Video leiser Regen fällt und genau beim Blitzeinschlag ein Donnerschlag einsetzt. Ein nachfolgender Befehl kann das Ergebnis verändern, etwa den Regen leiser machen. Musik gibt es nur instrumental, ohne Gesang, Liedtexte oder Imitationen bestimmter Künstler. Das eigene Audio hochzuladen ist nicht möglich, das Modell arbeitet nur mit Text.\n\nVerfügbar ist die Funktion weltweit in Bezahlplänen von ChatGPT, im Web und in der Desktop-App. In ChatGPT muss dafür ein Arbeitsmodus mit höherer Denkleistung gewählt werden. Einen API-Zugang gibt es vorerst nicht.\n\nUm Missbrauch zu verhindern, prüft OpenAI sowohl den Auftrag als auch das fertige Audio. In internen Tests blockierten die beiden Kontrollen zusammen 98,7 Prozent der regelwidrigen Anfragen. Jede Audiodatei trägt zudem ein unhörbares Wasserzeichen, das sich mit einem öffentlichen Prüftool nachweisen lässt.",
+      "src": "Mediasat",
+      "url": "https://mediasat.info/en/2026/12/25/openai-brings-sound-effects-music-and-speech-to-chatgpt/",
+      "t": "13:15"
+    }
+  ]
+}

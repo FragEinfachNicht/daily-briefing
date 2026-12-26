@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Bankrott vor dem Hotel",
+      "s": "Ein Mann schiebt sein Auto zu einem Hotel und weiß in dem Moment, dass er bankrott ist. Warum?",
+      "sol": "Der Mann spielt Monopoly. Seine Spielfigur ist ein Auto, und er ist auf ein Feld gezogen, auf dem ein Hotel eines Mitspielers steht. Die dort fällige Miete übersteigt sein restliches Spielgeld, damit ist er im Spiel bankrott. Kein echtes Auto, kein echtes Hotel, kein echter Bankrott: Es ist alles ein Brettspiel."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Welche der 100 Spinde stehen am Ende offen?",
+      "s": "In einer Schule gibt es 100 Spinde, alle sind zunächst geschlossen. Der erste Schüler läuft den Gang entlang und öffnet jeden Spind. Der zweite Schüler verschließt jeden zweiten Spind wieder, der dritte Schüler ändert den Zustand jedes dritten Spindes, öffnet also geschlossene und schließt offene. So geht es weiter bis zum hundertsten Schüler, der nur noch den Zustand des hundertsten Spindes ändert. Welche Spinde sind am Ende offen?",
+      "sol": "Offen bleiben genau die Spinde mit den Quadratzahlen 1, 4, 9, 16, 25, 36, 49, 64, 81 und 100, also zehn Spinde. Begründung: Ein Spind mit der Nummer k wird genau so oft berührt, wie k Teiler hat. Teiler treten in Paaren auf: Die Zahl 12 hat die Paare 1 und 12, 2 und 6 sowie 3 und 4, also sechs Teiler und damit sechs Berührungen, der Spind 12 ist am Ende zu. Nur bei Quadratzahlen kommt ein Teiler ohne Partner vor, nämlich die Wurzel: Bei 36 ist das die 6, denn 6 mal 6 gleich 36. Quadratzahlen haben deshalb eine ungerade Zahl von Teilern, der Spind wird ungerade oft berührt und bleibt offen. Probe mit Spind 4: Schüler 1 macht ihn auf, Schüler 2 zu, Schüler 4 wieder auf. Probe mit Spind 6: Schüler 1 auf, 2 zu, 3 auf, 6 zu, also geschlossen."
+    }
+  ]
+}
