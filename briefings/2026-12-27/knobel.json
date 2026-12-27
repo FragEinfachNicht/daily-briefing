@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Das Haus, dessen vier Wände alle nach Süden zeigen",
+      "s": "Ein Mann baut ein quadratisches Haus, in dem jede der vier Außenwände genau nach Süden zeigt. Eines Tages steht plötzlich ein Bär vor dem Haus. Welche Farbe hat der Bär?",
+      "sol": "Es gibt nur einen Ort auf der Erde, an dem alle vier Richtungen nach Süden zeigen: den geografischen Nordpol, denn von dort aus führt jeder Weg nach Süden. Am Nordpol leben Eisbären. Der Bär ist also weiß."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Zehn Freunde, jeder gibt jedem einmal die Hand",
+      "s": "Zehn Freunde treffen sich zum Jahreswechsel. Jeder begrüßt jeden der anderen genau einmal mit einem Handschlag. Wie viele Handschläge gibt es insgesamt?",
+      "sol": "Jeder der zehn Freunde schlägt mit den anderen neun Personen die Hand: 10 mal 9 ergibt 90. Dabei wird jeder Handschlag doppelt gezählt, einmal aus der Sicht jeder der beiden beteiligten Personen. Geteilt durch zwei ergibt das 45. Es gibt also 45 Handschläge."
+    }
+  ]
+}

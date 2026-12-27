@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Unbekannter verschickt falsche Warnmails zum Hackerkongress 40C3",
+      "s": "Über eine ungeschützte Schnittstelle im Ticketsystem des Chaos Computer Club haben Unbekannte am ersten Weihnachtsfeiertag falsche Warnmails verschickt. Von knapp 88.000 anvisierten Adressen erreichten die Nachrichten 5.144 Empfänger, bevor die Veranstalter den Versand stoppten. Der CCC sagt, die Behauptungen in den Mails seien falsch.",
+      "l": "Die Mails, teils auf Deutsch, teils auf Englisch, warnten vor einer angeblichen Gefahr für den diesjährigen Kongress 40C3 in Hamburg und riefen Empfänger auf, die Stadt sofort zu verlassen. Unterzeichnet war die Nachricht mit falschem Namen. DerCCC stellte am Freitagabend einen ersten Bericht über die Vorfallsaufklärung ins Netz.\n\nDanach nutzte der bislang Unbekannte am 25. Dezember um 15:56 Uhr eine ungeschützte API der Ticketsoftware Request Tracker der Veranstaltergesellschaft. Erst nach 18 Minuten und sieben Sekunden, in denen rund fünf Mails pro Sekunde in die Warteschlange gingen, stoppten die Verantwortlichen den Versand. Auf Kommunikationsinhalte, E-Mail-Adressen oder andere sensible Daten habe der Angreifer nicht zugreifen können.\n\nDas Programm des Kongresses, der vom 27. bis 30. Dezember läuft, bleibt unverändert. Der CCC rät Teilnehmern zu sauberen Passwörtern und Mehrfaktor-Authentifizierung und fordert Betreiber von Webanwendungen auf, die Authentifizierung ihrer APIs zu prüfen.",
+      "src": "heise online",
+      "url": "https://www.heise.de/en/news/False-40C3-warning-Leave-Hamburg-came-from-a-troll-11571866.html",
+      "t": "05:52"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Datenabfluss bei Dienstleister Yotpo trifft Millionen Onlinekunden",
+      "s": "Durch einen Sicherheitsvorfall beim E-Commerce-Dienstleister Yotpo sind weltweit die Daten von Millionen Onlinekunden abgeflossen, darunter Kunden von IKEA, Flaconi und Casio. Betroffen sind nach Informationen an Kunden Namen, Adressen, Telefonnummern und Bestelldaten. Passwörter und Zahlungsdaten sollen nicht betroffen sein.",
+      "l": "Yotpo bietet Online-Shops Software für Newsletter, Mitgliederprogramme und Produktbewertungen und ist nach Unternehmensangaben bei mehr als 35.000 Marken in 100 Ländern im Einsatz, vor allem über Schnittstellen zu Systemen wie Shopify. Das Unternehmen informierte seine Shop-Kunden eigenen Angaben zufolge bereits am 10. Dezember über den Vorfall, seither benachrichtigen die Händler ihre Endkunden.\n\nDie Schäden werden langsam sichtbar: Casio meldet den möglichen Abfluss von 1,35 Millionen Kundendatensätzen, bei IKEA sind in Belgien rund 935.000 und in der Schweiz rund 723.000 Kunden betroffen. Namen, Lieferadressen, E-Mail-Adressen, Telefonnummern sowie Bestell- und Produktdaten flossen ab, Zahlungsinformationen und Passwörter laut den Kundenmails nicht.\n\nKritik richtet sich daran, dass Yotpo Daten auch ehemaliger Kunden noch vorhielt. Die Modemarke Barbour, die die Software längst nicht mehr nutzt, wies darauf hin, dass nur frühere Käufe betroffen seien. Yotpo verlangt für alle Kundenkonten künftig Mehrfaktor-Authentifizierung und sagt, der Zugriff sei eingedämmt.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html",
+      "t": "05:26"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Microsoft warnt vor bisher ungepatchter SMB-Sicherheitslücke",
+      "s": "Microsoft hat vor einer bislang ungepatchten Sicherheitslücke im Windows-Protokoll SMB gewarnt. Angreifer können demnach digitale Signaturen fälschen, weil ein Verschlüsselungswert mehrfach verwendet wird. Als Schutz empfiehlt Microsoft, SMB-Signierung und Verschlüsselung per Richtlinie zu erzwingen.",
+      "l": "Die Lücke trägt die Kennung CVE-2026-126983 und betrifft das Dateiaustauschprotokoll SMB 3.1.1, mit dem Windows-Rechner Dateien und Drucker im Netzwerk teilen. Wegen der Wiederverwendung eines AES-GMAC-Zahlwerts können Angreifer im Netzwerk gefälschte Signaturen einschleusen, ohne entdeckt zu werden.\n\nMicrosoft hatte schon am 23. Dezember vor der Schwachstelle gewarnt, ein Patch fehlte jedoch zunächst. Die Schwachstelle ist mit 7,4 von 10 Punkten im CVSS-System als hoch eingestuft. Betroffen sind vor allem Server- und Firmenumgebungen, in denen SMB-Verbindungen über das Netz laufen.\n\nAls Gegenmaßnahme empfiehlt Microsoft, die SMB-Signierung und die SMB-Verschlüsselung per Gruppenrichtlinie oder PowerShell zu erzwingen. Administratoren sollten zudem prüfen, welche Systeme in ihrem Netz unverschlüsselte SMB-Verbindungen zulassen, bis ein offizielles Update erscheint.",
+      "src": "WindowsPower",
+      "url": "https://www.windowspower.de/smb-sicherheitsluecke-cve-2026-126983/",
+      "t": "08:00"
+    },
+    {
+      "sub": "Hardware und Mobile",
+      "h": "Samsung beendet Updates für viele ältere Galaxy-Modelle",
+      "s": "Samsung wird 2027 die Software-Unterstützung für zahlreiche ältere Galaxy-Smartphones einstellen. Für das Galaxy S23 endet demnach im Februar 2027 die Versorgung mit neuen Android-Versionen, Sicherheitsupdates gibt es noch bis Februar 2028. Das Galaxy S22 verliert 2027 alle Patches.",
+      "l": "Samsung gilt im Android-Lager als zuverlässig beim Update-Versprechen, doch auch die Unterstützung endet irgendwann. Für die 2022er und 2023er Generationen der S-Klasse neigt sich die Versorgung dem Ende zu: Beim Galaxy S23 kommen ab Februar 2027 keine neuen Android-Versionen mehr, Sicherheitspatches laufen noch ein Jahr weiter bis Februar 2028.\n\nÄltere Modelle wie das Galaxy S22 verlieren demnach schon 2027 jeden Patch. Das bedeutet: Bekannte Sicherheitslücken bleiben dauerhaft ungepatcht, was vor allem für Nutzer riskant ist, die Banking- oder Geschäftsanwendungen auf den Geräten nutzen.\n\nExperten raten, vor dem Auslaufen der Versorgung zu prüfen, wie lange das eigene Gerät noch versorgt wird, und rechtzeitig auf ein unterstütztes Modell zu wechseln. Wer weitermachen will, sollte mindestens noch eine PIN-Sperre, aktuelle Apps und Vorsicht bei unbekannten Links einplanen.",
+      "src": "WinFuture",
+      "url": "https://www.winfuture.de/news,163547.html",
+      "t": "10:54"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Linux 7.5 schränkt das manuelle Überschreiben von Treibern ein",
+      "s": "Im Linux-Kernel 7.5 wurden neue Einschränkungen für die Funktion driver_override zusammengeführt. Sie ist künftig standardmäßig deaktiviert und muss pro Treiber freigeschaltet werden. Linus Torvalds führt das auf eine Flut fehlerhafter Fehlermeldungen zurück, die unter anderem KI-Systeme verursacht haben.",
+      "l": "Die Funktion driver_override erlaubt es, über das Sysfs-Dateisystem Treiber zur Laufzeit an beliebige Geräte zu binden. Das ist nützlich für Spezialfälle wie die Virtualisierungslösung VFIO, wurde aber zunehmend missbraucht: In den vergangenen Monaten sorgten viele fehlerhafte Berichte über angebliche Treiberprobleme für Lärm in der Kernel-Community, ein Teil davon stammte von KI-gestützten Tools.\n\nMit den zusammengeführten Patches ist das Überschreiben nun standardmäßig aus und muss von Treibern mit legitimen Anwendungen ausdrücklich erlaubt werden. Wer das alte Verhalten braucht, kann es über den neuen Boot-Parameter allow_driver_override wieder einschalten.\n\nBeim Review der Änderungen ließ sich Linus Torvalds von seinem KI-Assistenten unterstützen, der weitere Fälle fand, in denen die Funktion genutzt wird, etwa bei vhost_vdpa und gpio-aggregator. Torvalds selbstironierte, er habe keine Ahnung, wie Menschen die Funktion tatsächlich verwenden.",
+      "src": "Phoronix",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Driver-Core",
+      "t": "12:00"
+    }
+  ]
+}
