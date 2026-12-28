@@ -145,3 +145,7 @@
 2026-12-27 | Nur weibliche Stechmücken stechen
 2026-12-27 | In der Sahara hat es mehrfach geschneit
 2026-12-27 | Oxford und Cambridge tragen ihr Bootswettrennen seit 1829 aus
+2026-12-28 | Orkas sind die größten Mitglieder der Delfinfamilie
+2026-12-28 | Ein Jahr auf dem Neptun dauert rund 165 Erdjahre
+2026-12-28 | Nikosia gilt als die letzte geteilte Hauptstadt der Welt
+2026-12-28 | Blaupausen verdanken ihre Farbe einem Eisensalz

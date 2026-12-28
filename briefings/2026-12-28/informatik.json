@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Hardware und Chips",
+      "h": "SK hynix startet als erster Chipbauer die Massenproduktion von HBM4E-Speicher",
+      "s": "Der südkoreanische Speicherhersteller SK hynix hat als erster Anbieter die Massenproduktion der nächsten HBM-Generation HBM4E aufgenommen. Das Acht-Layer-Modul bietet 32 Gigabyte Kapazität, Datenraten von mehr als 16 Gigabit pro Sekunde je Pin und rund 20 Prozent bessere Energieeffizienz als der Vorgänger HBM4. Hintergrund ist der Wettlauf mit Samsung um KI-Speicher.",
+      "l": "Mit dem Schritt geht SK hynix seinen Konkurrenten voraus: Kein anderer Chiphersteller hat nach eigenen Angaben bisher einen HBM4E-Chip in Massenproduktion gebracht. Samsung hatte zuletzt als erstes Unternehmen Muster eines noch weiter entwickelten 12-Layer-Chips verschickt; Analysten erwarten, dass Samsung im kommenden Jahr bei Umsatz und Auslieferungen wieder die Nase vorn haben könnte.\n\nInteressant ist auch die umgeplante Roadmap: Ursprünglich wollte SK hynix zunächst die 12-Layer-Variante mit 48 Gigabyte in Serie fertigen. Weil neuere KI-Algorithmen die Systeme effizienter machen, genügt für viele Workloads inzwischen ein 32-Gigabyte-Modul, während die Zahl der benötigten Speichermodule in Rechenzentren stark wächst. Die Kunden fragten deshalb verstärkt das achtstufige Modell nach.\n\nDer für KI-Infrastruktur zuständige Präsident Justin Kim erklärte, man wolle früh Produktionsmengen zur Qualifikation liefern und die Systeme gemeinsam mit den Kunden auf ihre Bedürfnisse abstimmen.",
+      "src": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/27/sk-hynixs-next-gen-eight-layer-hbm4e-memory-chip-enters-mass-production/",
+      "t": "03:08"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Springer Nature seit Heiligabend offline, Verlag nennt Sicherheitsvorfall",
+      "s": "Der Wissenschaftsverlag Springer Nature kämpft seit Heiligabend mit einem großflächigen Ausfall seiner Onlineangebote. Nature.com, die Plattform Springer Nature Link, die Open-Access-Marke BMC und das Begutachtungssystem Snapp liefern weiterhin nur Fehlerseiten. Der Verlag spricht von einem Cybersecurity-Vorfall und sieht bislang keine Hinweise auf betroffene Kundendaten.",
+      "l": "In einer Stellungnahme vom 25. Dezember erklärte der Verlag, interne Teams arbeiteten mit externen Sicherheitsspezialisten daran, das Ausmaß des Vorfalls zu ermitteln. Einige Systeme seien während der Untersuchung aus Sicherheitsgründen abgeschaltet worden. Einen Zeitplan für die Wiederherstellung nannte das Unternehmen nicht; ein Update blieb zunächst aus.\n\nErste Indizien zum Ablauf lieferten Beobachtungen von außen: Ein Monitoring-Dienst, der die Seite regelmäßig abfragt, verzeichnete demnach den ersten Ausfall bereits am 24. Dezember gegen 11:05 Uhr koordinierter Weltzeit.\n\nFür die Forschung ist der Ausfall spürbar: Über die Plattformen laufen Einreichungen, Begutachtungen und der Zugang zu Fachartikeln, auch in den Weihnachtstagen. Bis die Dienste wieder laufen, müssen Wissenschaftler auf Alternativen wie Vorprint-Server ausweichen.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html",
+      "t": "17:32"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Cyberangriff auf IT-Berater Adesso: Auch Kundendaten betroffen",
+      "s": "Die deutsche IT-Beratung Adesso hat einen Cyberangriff auf ihre Systeme bestätigt. Betroffen sind die bei einem Dienstleister betriebenen Atlassian-Systeme Jira und Confluence sowie das eigene Tool Aurum im Geschäftsbereich Mobile Solutions. Auch betroffene Kunden und Mitarbeitende wurden informiert; der Umfang des Datenabflusses wird forensisch geprüft.",
+      "l": "Die genannten Anwendungen dienen der Projektabwicklung und Verwaltung von Zugriffsrechten und gehören dem auf App-Entwicklung spezialisierten Geschäftsbereich Mobile Solutions. Welche konkreten Daten abgerufen oder abgeflossen sind, sei Gegenstand einer laufenden forensischen Prüfung durch Adesso und einen externen Sicherheitsdienstleister, teilte das Unternehmen mit.\n\nNach eigenen Angaben stellte Adesso erste ungewöhnliche Aktivitäten am Morgen des 21. Dezember fest. Vorläufige Auswertungen der Protokolle weisen jedoch auf erste Aktivitäten schon am 18. Dezember hin. Die zuständigen Behörden wurden informiert.\n\nAuf eine Anfrage von heise online am Sonntag konnte das Unternehmen keine weiteren Details nennen. Der Fall zeigt erneut, wie sehr auch Dienstleister für Großkunden selbst zur Angriffsfläche werden: In Projektmanagementsystemen liegen oft sensible Pläne und Kommunikationen zahlreicher Auftraggeber.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+      "t": "17:03"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Keine Weihnachtspause: Neun Distro-Updates und viele Software-Releases",
+      "s": "Trotz Weihnachten ist in der Open-Source-Welt einiges passiert: MX Linux 25.4, Kali Linux 2026.4 und SparkyLinux 8.5 sind erschienen, und SliTaz meldet sich nach 14 Jahren mit einer neuen stabilen Version zurück. Auch bei Programmen gab es zahlreiche Updates, etwa Ruby 4.1, Rust 1.101 und Git 2.98.",
+      "l": "Insgesamt brachte die Woche neun Distributions-Updates hervor. MX Linux 25.4 basiert auf Debian 13.8 und setzt in der AHS-Variante auf den Linux-Kernel 7.3; das Penetrationstest-System Kali Linux 2026.4 bringt GNOME 51 und fünf neue Werkzeuge mit. Mit SliTaz kehrte nach 14 Jahren eine der kleinsten Distributionen mit einer stabilen Version zurück, auch Salix Linux meldete sich nach über vier Jahren.\n\nBei der Software fallen vor allem Leistungsverbesserungen auf: Die Shell-Werkzeugsammlung GNU Coreutils zählt in Version 9.13 Zeichen bis zu 14 Mal schneller, Git 2.98 beschleunigt das Hochladen von Änderungen, und Rust 1.101 erlaubt erstmals Optimierungsregeln pro Funktion. Distrobox 2.0 wurde vollständig in der Sprache Go neu geschrieben.\n\nSicherheit war ebenfalls ein Thema: OpenWrt 25.12.7 stopft eine kritische Lücke, über die Angreifer ohne Anmeldung Root-Zugriff auf Router erlangen konnten. Das Debian-basierte TUXEDO OS liegt als Vorschau vor, die stabile Version ist für das erste Quartal 2027 angekündigt.",
+      "src": "Linuxiac",
+      "url": "https://linuxiac.com/linuxiac-weekly-wrap-up-week-52-2026-december-21-27/",
+      "t": "23:21"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Der Mönch, der sich selbst begegnet",
+      "s": "Ein Mönch bricht am frühen Morgen auf und wandert den ganzen Tag einen Bergpfad hinauf zur Gipfelkapelle, wo er am Abend ankommt. Sein Tempo darf wechseln, Pausen sind erlaubt. Eine Woche später bricht er am Morgen auf dem Gipfel auf und wandert denselben Pfad hinab ins Tal, wo er am Abend ankommt. Beweise: Es gibt mindestens einen Punkt auf dem Pfad, an dem er bei beiden Wanderungen genau zur gleichen Tageszeit vorbeikommt.",
+      "sol": "Man denkt sich beide Wanderungen am selben Tag vor: Ein zweiter Mönch startet unten und geht hinauf, während der andere von oben herunterkommt. Da beide denselben Pfad nutzen, können sie sich nicht überspringen, ohne einander zu begegnen: Irgendwann treffen sie sich zwangsläufig an einem Punkt des Weges, egal wie unterschiedlich schnell sie gehen. An genau dieser Stelle und zu genau dieser Uhrzeit war der echte Mönch bei beiden Wanderungen unterwegs."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Die Seerose, die den ganzen Teich erobert",
+      "s": "Eine Seerosenpflanze verdoppelt die Wasserfläche, die sie bedeckt, jeden Tag. Nach genau 48 Tagen ist der gesamte Teich bedeckt. An welchem Tag war der Teich erst zur Hälfte bedeckt?",
+      "sol": "Da sich die bedeckte Fläche täglich verdoppelt, gilt rückwärts: Am 48. Tag ist der Teich voll, am 47. Tag genau halb voll, denn die Verdoppelung der Hälfte ergibt das Ganze. Rechnerisch bedeckt die Pflanze am Tag t den Anteil 2 hoch t von 2 hoch 48; für die Hälfte muss 2 hoch t gleich 2 hoch 47 gelten, also t gleich 47. Antwort: am 47. Tag."
+    }
+  ]
+}

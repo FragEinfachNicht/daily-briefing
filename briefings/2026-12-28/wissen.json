@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "sub": "Natur",
+      "h": "Orkas sind die größten Mitglieder der Delfinfamilie",
+      "s": "Der Schwertwal wird oft für einen Wal gehalten, zoologisch gehört er aber zur Familie der Delfine. Mit einer Länge von bis zu rund neun Metern sind Orcas die größten Vertreter dieser Familie. Ihren Namen trägt der Schwertwal wegen der hohen, säbelartigen Rückenflosse, die an ein Schwert erinnert."
+    },
+    {
+      "sub": "Astronomie",
+      "h": "Ein Jahr auf dem Neptun dauert rund 165 Erdjahre",
+      "s": "Der äußerste Planet des Sonnensystems braucht für eine Runde um die Sonne rund 165 Erdjahre. Seit seiner Entdeckung im Jahr 1846 hat Neptun erst im Jahr 2011 zum ersten Mal wieder den Punkt seiner Umlaufbahn erreicht, an dem Astronomen ihn einst entdeckt hatten. In einem Neptun-Jahr vergehen also gut 164 Neptun-Tage."
+    },
+    {
+      "sub": "Geschichte",
+      "h": "Nikosia gilt als die letzte geteilte Hauptstadt der Welt",
+      "s": "Seit 1974 teilt eine von den Vereinten Nationen überwachte Pufferzone die zypriotische Hauptstadt Nikosia in einen südlichen, überwiegend griechisch-zypriotischen und einen nördlichen, überwiegend türkisch-zypriotischen Teil. Die sogenannte grüne Linie verläuft mitten durch die historische Altstadt und wird an mehreren Übergängen kontrolliert passiert."
+    },
+    {
+      "sub": "Technik",
+      "h": "Blaupausen verdanken ihre Farbe einem Eisensalz",
+      "s": "Das klassische Kopierverfahren für technische Zeichnungen stammt von 1842 und nutzt eisenhaltige Chemikalien: Das beschichtete Papier färbt sich nach Belichtung und Spülen intensiv blau, während die Linien der Zeichnung weiß bleiben. Nach diesem Verfahren wurden Baupläne im Deutschen lange als Blaupausen bezeichnet, auch als farbige Kopien längst üblich waren."
+    }
+  ]
+}

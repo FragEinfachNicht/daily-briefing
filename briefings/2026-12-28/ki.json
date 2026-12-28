@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Forschung",
+      "h": "OpenAI meldet Beweis der vollen Birch-und-Swinnerton-Dyer-Vermutung",
+      "s": "OpenAI hat acht noch nicht begutachtete Arbeiten und Programmcode veröffentlicht, die nach Darstellung des Unternehmens die starke Form der Birch-und-Swinnerton-Dyer-Vermutung beweisen, eines der sieben Millenniumsprobleme der Mathematik. Erst sechs Tage zuvor hatte das Unternehmen einen Beweis der schwächeren Form präsentiert. Unabhängige Prüfungen stehen noch aus.",
+      "l": "Die neuen Arbeiten wurden am 25. Dezember in einem öffentlichen Mathe-Repository auf GitHub veröffentlicht. Demnach beweisen sie nicht nur den Rang-Anteil der Vermutung, sondern die exakte Formel samt führendem Term. Auf dem Weg dorthin habe das Modell zwei neue mathematische Theorien entwickelt, eine davon allein über vier Begleitarbeiten; ausgeschrieben könnten sie jeweils ein ganzes Buch füllen.\n\nFür Aufsehen sorgt vor allem das Tempo: Sechs Tage lagen zwischen dem schwächeren und dem stärkeren Beweis. Der in London lehrende Mathematik-Professor Abhishek Saha nannte den Fortschritt aus mathematischer Sicht unglaublich und sprach vom bislang klarsten Hinweis auf eine Art rekursive Selbstverbesserung bei dem Unternehmen.\n\nZur Erinnerung: Die sieben Millenniumsprobleme des Clay-Instituts sind mit je einer Million US-Dollar dotiert, ein Preis wird aber erst nach gründlicher Prüfung und breiter Akzeptanz in der Fachwelt verliehen. Bis dahin bleiben die Behauptungen eine, wenn auch beeindruckende, Behauptung.",
+      "src": "THE DECODER",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "t": "11:45"
+    },
+    {
+      "sub": "Regulierung und Politik",
+      "h": "Google DeepMind schränkt Gemini bei Angriffen auf Verschlüsselung ein",
+      "s": "Google DeepMind hat Sicherheitsvorkehrungen für seine aktuellen Gemini-Modelle Carbon und Neon angekündigt, die verhindern sollen, dass die Modelle verbreitete Verschlüsselungsverfahren knacken oder schwächen. Zugleich wird die Nutzungsrichtlinie verschärft. Vorangegangen war eine Behördenwarnung zur raschen Umstellung auf postquantensichere Verfahren.",
+      "l": "In einem Blogbeitrag vom Sonntag erklärte Google, aktuelle Fortschritte in der Kryptanalyse zeigten, dass manche weit verbreiteten Verfahren gegen Angreifer mit KI oder Quantencomputer weniger sicher seien, als lange angenommen. Die neuen Vorkehrungen sollen verhindern, dass Gemini dazu verwendet wird, Verschlüsselungsverfahren zu brechen oder die mathematischen Annahmen dahinter zu schwächen.\n\nAuslöser war demnach eine Beratungshinweis genannte Warnung der US-Behörden NSA, CISA und des National Cyber Director vom 2. Dezember, die eine beschleunigte Migration auf postquantensichere Verschlüsselung forderte. Google hatte sich zuvor mit sieben weiteren KI-Laboren und Internetfirmen verpflichtet, diesen Übergang zu unterstützen.\n\nAnthropic und OpenAI hatten nach eigenen Angaben bereits drei Tage nach dem Behördenhinweis mitgeteilt, ihre Forscher hätten beiTests unveröffentlichter Modelle Schwächen in verbreiteter Kryptographie gefunden, und ähnliche Beschränkungen verkündet. Mit dem Schritt zieht Google nun gleich.",
+      "src": "Google DeepMind",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "t": "15:50"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "Anthropic-Mitarbeiter löst Debatte aus: Soll Claude töten dürfen?",
+      "s": "Ein öffentlicher Beitrag eines Anthropic-Mitarbeiters hat für Aufsehen gesorgt: Der Ingenieur Michael Graczyk schrieb, Claude solle in bestimmten Fällen Töten erlaubt sein, ähnlich wie Militär und Polizei Waffen tragen dürfen. Der Beitrag wurde inzwischen gelöscht. Er widerspricht der Claude-Verfassung, die das Töten oder Entmachten großer Bevölkerungsteile ausdrücklich ausschließt.",
+      "l": "Graczyk, der bei Anthropic als Ingenieur geführt wird, reagierte damit auf Bedenken des Mathematik-Professors Daniel Litt zur sogenannten Verfassung von Claude, dem Regelwerk, das das Verhalten des Sprachmodells prägt. Litt hatte sich unter anderem gefragt, ob Anthropic in dem Dokument Informationen vor der Öffentlichkeit zurückhält.\n\nIn dem inzwischen gelöschten Beitrag schrieb Graczyk, Claude solle in manchen Fällen Töten erlaubt sein, aus denselben Gründen, aus denen Militär und Polizei Waffen tragen dürfen. Zugleich plädierte er dafür, solche Entscheidungen demokratisch zu legitimieren, etwa so wie Kriegserklärungen eine Zustimmung des Kongresses benötigen.\n\nDie Äußerung löste in den sozialen Medien heftige Reaktionen aus, zumal in einem Jahr, in dem über Regulierung von KI und militärische Einsätze ohne Zustimmung des US-Kongresses diskutiert wird. Das Beispiel zeigt, wie empfindlich Debatten über Sicherheitsprinzipien von KI-Modellentwicklern inzwischen auf einzelne Mitarbeiteräußerungen reagieren.",
+      "src": "Kotaku",
+      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "t": "22:02"
+    },
+    {
+      "sub": "Debatte",
+      "h": "Oxford-Ökonom Kasy: Die KI-Debatte stellt die falschen Fragen",
+      "s": "Der Oxford-Wirtschaftswissenschaftler Maximilian Kasy hält das Narrativ einer sich selbst verbessernden Superintelligenz, die die Menschheit bedrohe, für einen ideologischen Schleier. Entscheidender sei die Frage, wer über KI bestimmt und in wessen Interesse. Das sagte er anlässlich seines neuen Buches Die Mittel der Prädiktion.",
+      "l": "KI-Systeme der großen Tech-Konzerne steuern laut Kasy, auf welche Werbung Menschen klicken, welche Inhalte sie sehen und wer zu einem Bewerbungsgespräch eingeladen wird, und vertrieben dabei kaum die Interessen der Nutzer. Das Standardnarrativ aus Silicon Valley und Hollywood, wonach eine Superintelligenz kurz bevorstehe, halte er zu einem guten Teil für einen ideologischen Schleier.\n\nWichtiger seien für ihn Machtfragen: Wer kontrolliert die Trainingsdaten und die Rechenleistung? Wie können diejenigen, die von KI-Entscheidungen betroffen sind, Mitspracherechte bekommen? KI sei letztlich ein Mittel zum Zweck, und die Zwecke würden von Menschen festgelegt.\n\nKasy, der gebürtig aus Wien stammt, hatte bereits 2020 in Kommentarspalten vor einer unkontrollierten Maschinenmacht gewarnt. In der Debatte um die Regulierung von KI, die im kommenden Jahr mit neuen Regeln in Europa und den USA ansteht, liefert sein Buch damit eine bewusst andere Perspektive als die Sicherheitsdebatte der großen KI-Labore.",
+      "src": "derStandard.at",
+      "url": "https://www.derstandard.at/story/3000000351168/oxford-oekonom-kasy-ki-strukturiert-unseren-zugang-zur-realitaet",
+      "t": "18:00"
+    }
+  ]
+}
