@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Zwei Eimer und genau vier Liter",
+      "s": "Du stehst an einem Bach und hast einen leeren Fünf-Liter-Eimer und einen leeren Drei-Liter-Eimer. Keiner der Eimer hat eine Skala. Wie schaffst du es, exakt vier Liter Wasser in den großen Eimer zu füllen?",
+      "sol": "So geht es: Fülle den Fünf-Liter-Eimer voll und gieße ihn in den Drei-Liter-Eimer, bis dieser voll ist. Im großen Eimer bleiben zwei Liter. Leere den kleinen Eimer aus und gieße die zwei Liter hinein. Fülle den Fünf-Liter-Eimer erneut voll und gieße in den kleinen Eimer, bis er voll ist, es passt dort nur noch ein Liter hinein. Im großen Eimer bleiben genau vier Liter.\n\nNachprüfung: 5 − 3 = 2 Liter bleiben im großen Eimer. Der kleine Eimer fasst 3 Liter, es sind schon 2 drin, also passt nur noch 1 Liter nach. 5 − 1 = 4 Liter bleiben im großen Eimer."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Die Fliege zwischen zwei Zügen",
+      "s": "Zwei Züge stehen 300 Kilometer voneinander entfernt und fahren mit je 100 km/h aufeinander zu. Eine Fliege startet am ersten Zug und fliegt mit 150 km/h hin und her, bis die Züge sich treffen. Welchen Weg legt die Fliege insgesamt zurück?",
+      "sol": "Statt jede einzelne Etappe zu berechnen, rechne mit der Zeit: Die Züge nähern sich mit 100 + 100 = 200 km/h und treffen sich nach 300 ÷ 200 = 1,5 Stunden. Die Fliege ist die ganze Zeit in der Luft und fliegt 150 km/h, also 150 × 1,5 = 150 Kilometer.\n\nNachprüfung aller Zwischenschritte: 100 + 100 = 200; 300 ÷ 200 = 1,5; 150 × 1,5 = 150. Die Fliege legt also 150 Kilometer zurück, denselben Weg wie die halbe Zugstrecke multipliziert mit ihrem Tempoverhältnis."
+    }
+  ]
+}

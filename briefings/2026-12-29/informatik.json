@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Nach Cyberangriff: Krakaus Rathaus nimmt Systeme vom Netz",
+      "s": "Nach einem Cyberangriff auf die Stadtverwaltung von Krakau hat das Rathaus seine Systeme vom Internet getrennt. Die Entscheidung fiel gemeinsam mit dem polnischen nationalen CSIRT NASK. Die Bewohner wurden gebeten, Behördengänge zu begrenzen.",
+      "l": "Krakau ist die zweitgrößte Stadt Polens. Seit Tagen laufen digitale Dienste der Verwaltung nur eingeschränkt: Betroffen sind unter anderem Angebote fürs Parken, die Stadt-App mKraków und Auskunftssysteme für Dokumente.\n\nDie Trennung vom Internet soll verhindern, dass sich der Angreifer weiter im Netzwerk bewegt. Es gab zunächst keine Hinweise auf Verschlüsselungstrojaner oder vernichtete Daten, die Aufklärung läuft.\n\nBewohner müssen für Bescheinigungen teilweise wieder persönlich vorsprechen. Wann die Dienste vollständig zurückkehren, war zunächst offen. Der Fall zeigt, wie verwundbar kommunale IT-Infrastrukturen auch in größeren europäischen Städten sind.",
+      "src": "Wirtualna Polska",
+      "url": "https://wiadomosci.wp.pl/cyberatak-na-krakowski-ratusz-urzad-odlaczony-od-internetu-7366353054898656a",
+      "t": "03:59"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Mistral bestätigt Hackerangriff auf isolierte Sandboxes von Vibe",
+      "s": "Mistral hat einen Cyberangriff auf isolierte Arbeitsumgebungen seines Assistenten Vibe bestätigt. Betroffen waren Sandboxes, die am 3. und 4. November aktiv waren. Was der Angreifer kopiert hat, ist unklar, möglich sind Quellcode, Dokumente, Gesprächsverläufe und Zugangsdaten.",
+      "l": "Betroffene Kunden erhielten an Heiligabend Warnmails; das Unternehmen bestätigte den Vorfall später öffentlich. Nach eigenen Angaben konnte Mistral den Angriff innerhalb weniger Stunden eindämmen: Der unbefugte Zugriff wurde blockiert, gestohlene Zugangsdaten deaktiviert und die betroffenen Testumgebungen heruntergefahren.\n\nBeobachter halten den möglichen Verlust von Zugangsdaten für das größte Risiko. In Sandboxes landen wegen der Art der Arbeit häufig API-Schlüssel, Passwörter und Tokens. Mit gültigen Schlüsseln könnten Angreifer im schlimmsten Fall auf fremde Systeme weit über die Mistral-Cloud hinaus zugreifen.\n\nDas Unternehmen rät Betroffenen, alle potenziell exponierten Zugangsdaten sofort zu rotieren und Konten auf verdächtige Aktivitäten zu prüfen. Kritik löste der Zeitablauf aus: Zwischen der Erstellung der betroffenen Sandboxes und den Warnmails lagen mehr als sieben Wochen. Wie viele Kunden betroffen sind, sagte Mistral nicht.",
+      "src": "heise online",
+      "url": "https://www.heise.de/en/news/Mistral-confirms-cyberattack-on-isolated-cloud-environments-for-Vibe-11572649.html",
+      "t": "16:04"
+    },
+    {
+      "sub": "Software und Entwicklung",
+      "h": "EUDI-Wallet: Zum Stichtag fehlte in der EU jede zertifizierte Wallet",
+      "s": "Zum Stichtag am 24. Dezember hatte nach Einschätzung der Forscherin Bianca Kastl kein EU-Staat eine zertifizierte EUDI-Wallet. Auf dem 40C3 zeigte sie, wie lückenhaft die deutschen Pläne sind. Der IT-Forscher Martin Tschirsich demonstrierte, dass sich mit einer nachgebauten App fremde digitale Identitäten übernehmen lassen.",
+      "l": "Kastl nannte drei Vorreiter: Italien, Frankreich und Dänemark betreiben bereits nationale Apps, die aber nicht EU-zertifiziert sind. Deutschland, Rumänien und Bulgarien wollen im Januar 2027 starten. Sie sieht einen Zielkonflikt: Die Wallet soll die höchste Sicherungsstufe erreichen, auf vielen Geräten laufen, offline funktionieren und für Betreiber nicht beobachtbar sein, alles zum selben Stichtag.\n\nEin Standard für den Wechsel auf ein neues Gerät wird erst für Oktober 2027 erwartet, Zero-Knowledge-Verfahren liegen laut Kastl bis 2028 oder 2029 nicht produktionsreif vor. Das Projekt hat ein Nettobudget von rund 214 Millionen Euro für 2023 bis 2028.\n\nTschirsich zeigte in einer Sandbox, wie eine nachgebaute Wallet-App fremde digitale Identitäten übernehmen kann. Das Bundesamt für Sicherheit in der Informationstechnik bedankte sich auf heise-Anfrage für die Hinweise der Forscher.",
+      "src": "heise online",
+      "url": "https://www.heise.de/en/news/40C3-Researcher-shows-identity-sharing-and-theft-in-d-you-11572370.html",
+      "t": "19:19"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Sicherheits-Rückblick: Ubuntu stopft Backdoor, openSUSE patcht FreeRDP",
+      "s": "Zum Jahresende haben die Linux-Distributionen kräftig nachgebessert: Ubuntu behebt eine Backdoor in anacron, die lokalen Angreifern erhöhte Rechte ermöglichte. openSUSE liefert ein FreeRDP-Update gegen 225 Schwachstellen, Debian zieht bei FreeRADIUS nach, Slackware aktualisiert den DNS-Server BIND auf 9.20.32.",
+      "l": "Die anacron-Lücke zeigt, wie empfindlich Systeme auf manipulierte Systemwerkzeuge reagieren: Wer sie ausnutzt, verschafft sich lokal höhere Rechte und kann ein System damit weitgehend übernehmen. Ubuntu hat den Fehler mit einem Update beseitigt.\n\nFreeRDP steckt in vielen Fernwartungs- und Terminalserver-Lösungen. Das openSUSE-Update beseitigt 225 Schwachstellen auf einmal, weshalb Administratoren das Paket zeitnah einspielen sollten. Auch Debian hat eine aktualisierte FreeRADIUS-Version nachgelegt.\n\nDer Rückblick von Linux Compatible listet für die letzte Woche des Jahres weitere Paket-Updates, darunter BIND 9.20.32 für Slackware. Wer Server betreibt, sollte die distributionsübergreifenden Sicherheitsnachbesserungen vor dem Jahreswechsel einplanen.",
+      "src": "Linux Compatible",
+      "url": "https://www.linuxcompatible.org/story/linux-security-roundup-ubuntu-backdoor-fix-225vulnerability-freerdp-patch-and-yearend-distro-pile",
+      "t": "07:19"
+    }
+  ]
+}

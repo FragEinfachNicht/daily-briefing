@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "sub": "Raumfahrt",
+      "h": "NASA kündigt dritten Außeneinsatz zur Reparatur des ISS-Kühlsystems an",
+      "s": "Nach dem Pumpentausch am Sonntag braucht die Internationale Raumstation einen weiteren Außeneinsatz, weil Kühlmittelleitungen noch fehlen. Die NASA kündigte den dritten Einsatz für frühestens Dienstag an. Die Astronauten Menon und Kutryk hatten am Sonntag 6 Stunden und 9 Minuten außerhalb der Station gearbeitet.",
+      "l": "Beim Einsatz am Sonntag wurde die defekte Pumpe des externen Kühlsystems ausgebaut und eine neue Pumpe montiert. Die Stromversorgung wurde angeschlossen, ein Probestart der Pumpe verlief nach NASA-Angaben erfolgreich.\n\nNoch fehlen aber die Anschlüsse der Kühlmittelleitungen, deshalb ist ein dritter Außeneinsatz nötig. Erst wenn die Leitungen verbunden sind, kann der neue Kreislauf vollständig in Betrieb genommen werden.\n\nSolange bleibt der zweite Kühlmittelkreislauf der Station intakt, eine akute Gefahr für die Besatzung besteht nach Angaben der Raumfahrtagenturen nicht. Die NASA plant den nächsten Einsatz nun für frühestens Dienstag.",
+      "src": "news.at",
+      "url": "https://www.news.at/technik/nasa-dritter-ausseneinsatz-zur-reparatur-von-iss-kuhlsystem-notig",
+      "t": "09:37"
+    },
+    {
+      "sub": "Raumfahrt",
+      "h": "Vega-C bringt sechs italienische Radarsatelliten der IRIDE-Konstellation ins All",
+      "s": "Mit einer Vega-C-Rakete sind am Montag sechs weitere Satelliten der italienischen Erdbeobachtungs-Konstellation IRIDE von Kourou aus ins All gestartet. Der Start um 10:44 Uhr deutscher Zeit verlief planmäßig. Es war bereits der siebte Start für die Konstellation.",
+      "l": "IRIDE ist ein italienisches Erdbeobachtungsprogramm, das aus Radar- und optischen Satelliten besteht. Die Radarsysteme können auch bei Bewölkung und nachts Bilder liefern und ergänzen so die optischen Systeme der Konstellation.\n\nDie sechs neuen Satelliten sind Radarnutzlasten, die nun in ihre Umlaufbahnen ausgesetzt werden. In den kommenden Wochen und Monaten werden sie in Betrieb genommen und in die Konstellation eingereiht.\n\nMit dem siebten Konstellationsstart wächst die Flotte weiter. Die Vega-C ist nach zwei Fehlstarts in Vorjahren wieder in einer Serie erfolgreicher Starts.",
+      "src": "Euronews",
+      "url": "https://www.euronews.com/2026/12/28/italys-iride-constellation-adds-six-radar-satellites-launched-from-kourou",
+      "t": "11:16"
+    },
+    {
+      "sub": "Raumfahrt",
+      "h": "NASA rollt SLS-Rakete für die Mondmission Artemis III zur Startrampe",
+      "s": "Die NASA hat am Montag begonnen, ihre SLS-Mondrakete für die Mission Artemis III zur Startrampe zu rollen. Der Transport setzte gegen 12:00 Uhr deutscher Zeit ein und dauert mehrere Stunden. Am Pad folgen in den kommenden Wochen Tests und die weitere Startvorbereitung.",
+      "l": "Der Rollout ist ein Meilenstein vor dem bemannten Mondflug: Nachdem Artemis II im April Astronauten erstmals wieder Richtung Mond gebracht hatte, ist Artemis III der nächste große Schritt des US-Mondprogramms.\n\nDie SLS-Rakete bewegt sich auf dem Raupentransporter nur mit wenigen Kilometern pro Stunde vom Montagegebäude zur Startrampe. Das Verfahren ist seit dem Shuttle-Zeitalter erprobt, gilt aber als heikel, weil die Stapel aus Stufe, Oberstufe und Raumschiff empfindlich auf Erschütterungen reagieren.\n\nAm Pad stehen Tanktests und ein Generalprobe an, ehe ein Startdatum festgelegt werden kann. Die NASA hatte den Zeitplan für die Mondmission zuletzt mehrfach angepasst.",
+      "src": "Forschung & Wissen",
+      "url": "https://www.forschung-und-wissen.de/nachrichten/astronomie/nasa-rollt-ihre-mondrakete-zur-startrampe-133718391",
+      "t": "21:00"
+    },
+    {
+      "sub": "Natur",
+      "h": "WWF-Bilanz: 123 Seeadlerpaare in Österreich, Bison-Kalb in Aserbaidschan",
+      "s": "Der WWF zieht eine teils erfreuliche, teils besorgniserregende Bilanz des Tierjahres 2026. In Österreich brüten wieder 123 Seeadlerpaare, so viele wie seit Beginn der Wiederansiedlung nicht mehr. In Aserbaidschan wurde das erste Kalb einer ausgewilderten Bisonherde geboren, während in Indonesien Fläche in der Größe von 3,5 Millionen Hektar verbrannte.",
+      "l": "Der Seeadler galt in Österreich lange als verschollen; seit dem Start der Wiederansiedlung hat sich die Population stetig erholt. 123 brütende Paare sind der höchste Stand seit Beginn des Programms.\n\nIn Aserbaidschan markierte die Geburt des ersten Bisonkalbs in freier Wildbahn einen Meilenstein des dortigen Auswilderungsprojekts. Die Herde war erst kürzlich angesiedelt worden.\n\nDagegen steht die Bilanz aus Indonesien: Wald- und Landbrände vernichteten 2026 Fläche in der Größe von rund 3,5 Millionen Hektar. Der WWF warnt, dass solche Brände Lebensräume dauerhaft zerstören und den Artenverlust beschleunigen.",
+      "src": "science.ORF.at",
+      "url": "https://science.orf.at/stories/3238817/",
+      "t": "09:22"
+    },
+    {
+      "sub": "Umwelt und Klima",
+      "h": "Umweltjahr 2026: Hochseeabkommen, PFAS-Verbot und Rekord bei Wind und Solar",
+      "s": "Das Jahr 2026 brachte mehrere Umweltfortschritte: Das UN-Hochseeabkommen trat in Kraft, Frankreich verbot PFAS-Chemikalien weitgehend, und Wind und Solar deckten in der EU erstmals mehr Strom als fossile Quellen. Euronews zieht Bilanz über ein Jahr mit deutlichen Fortschritten beim Schutz von Meeren, Tieren und Klima.",
+      "l": "Das Hochseeabkommen der Vereinten Nationen schützt erstmals verbindlich Gewässer außerhalb nationaler Hoheitsgewässer, die bislang kaum reguliert waren. In Frankreich sind PFAS-Chemikalien, die als Ewigkeitschemikalien gelten, in vielen Produkten nun verboten.\n\nBeim Strom zeigte die Energiewende Wirkung: Wind und Solar deckten im Jahr 2025 mit rund 30 Prozent erstmals mehr EU-Strom als fossile Kraftwerke. Die Zahlen wurden 2026 veröffentlicht und bestätigen den Trend der Vorjahre.\n\nAuch beim Artenschutz gab es Lichtblicke: Auf Sardinien zählen Forscher inzwischen mehr als 500 Geier. Die Bilanz zeigt zugleich, dass viele Erfolge erst durch langjährige internationale Verhandlungen möglich wurden.",
+      "src": "Euronews",
+      "url": "https://www.euronews.com/2026/12/28/from-record-renewable-energy-to-wildlife-recoveries-the-environmental-wins-of-2026",
+      "t": "07:02"
+    },
+    {
+      "sub": "Medizin und Gesundheit",
+      "h": "Von LED-Masken bis OP-Robotern: Diese Gesundheitstechnik prägte 2026",
+      "s": "Euronews blickt auf die Gesundheitstechnik des Jahres zurück. Zu den auffälligen Entwicklungen zählen eine hauchdünne LED-Gesichtsmaske von L'Oréal, Spiegel, die den Gesundheitszustand scannen, Geräte zur Urinüberwachung und chirurgische Roboter. Viele der Technologien sind noch in der Erprobung.",
+      "l": "Die LED-Maske von L'Oréal wurde auf der Technikmesse CES im Januar vorgestellt. Sie ist rund einen Millimeter dünn, aus flexiblem Silikon gefertigt und arbeitet mit rotem und nahinfrarotem Licht gegen feine Linien und schlaffe Haut; empfohlen sind zehn Minuten pro Tag.\n\nHinter vielen Entwicklungen steht das Ziel, Vorsorge in den Alltag zu integrieren: Spiegel sollen über eine Gesichtsanalyse Hinweise auf den Gesundheitszustand liefern, tragbare Geräte Werte aus dem Urin auswerten.\n\nIn Kliniken kommen chirurgische Roboter zum Einsatz, die Ärzten mehr Präzision geben sollen. Euronews verweist außerdem auf Ansätze, Menschen mit Lähmungen wieder Kommunikation zu ermöglichen und Prothesen leichter bedienbar zu machen.",
+      "src": "Euronews",
+      "url": "https://www.euronews.com/2026/12/28/from-longevity-mirrors-to-robotic-surgeons-the-new-tech-changing-healthcare-in-2026",
+      "t": "07:30"
+    }
+  ]
+}

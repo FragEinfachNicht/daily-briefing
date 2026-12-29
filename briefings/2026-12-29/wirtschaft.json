@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "sub": "Märkte und Konjunktur",
+      "h": "DAX schließt zum sechsten Mal in Folge im Plus bei 26.454 Punkten",
+      "s": "Der DAX hat am Montag zum sechsten Handelstag in Folge gewonnen und bei 26.454,58 Punkten geschlossen, ein Plus von 0,57 Prozent. Es war der höchste Stand seit dem 16. November. Der EuroStoxx 50 legte rund 0,5 Prozent zu.",
+      "l": "Anlieger ließen sich von den politischen Nachrichten wenig aus der Ruhe bringen: Trotz des US-Angriffs auf Kuba und der Debatte über schärfere Regeln für Chip-Exporte blieb die Stimmung an den Börsen gefasst.\n\nSeit Jahresbeginn hat der DAX damit um 7,8 Prozent zugelegt. Das Jahreshoch des Jahres 2026 lag bei 27.001,67 Punkten, der Index notiert also weiterhin unterhalb seiner Bestmarke.\n\nDer Bericht aus Frankfurt verweist darauf, dass die Gewinne breit verteilt waren und nicht nur einzelne Sektoren trugen. Am Dienstag rückt mit der US-Notenbank erneut die Zinspolitik in den Blick.",
+      "src": "Ariva",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weitere-gewinne-trotz-12253022",
+      "t": "18:04"
+    },
+    {
+      "sub": "Aktien allgemein",
+      "h": "Rheinmetall und Commerzbank führen DAX-Gewinner an, Autowerte schwach",
+      "s": "Zu den stärksten DAX-Werten des Montags zählten Rheinmetall mit plus 3,19 Prozent, die Commerzbank mit plus 2,15 Prozent und adidas mit plus 1,44 Prozent. Auf der Verliererseite standen Autowerte: BMW verloren 1,21 Prozent, Volkswagen 1,12 Prozent und Mercedes-Benz 0,88 Prozent.",
+      "l": "Weitere Gewinner waren Fresenius Medical Care mit plus 1,39 Prozent. Unter den Schwächeren lagen auch Scout24 mit minus 0,66 Prozent.\n\nSeit Jahresbeginn liegt der DAX mit einem Plus von 7,8 Prozent deutlich im Gewinn. Das Jahreshoch bei 27.001,67 Punkten ist aber noch nicht wieder erreicht.\n\nAuffällig bleibt die Bewertungsspreizung im Index: Die Mercedes-Benz-Aktie weist laut FactSet-Schätzungen mit einem Kurs-Gewinn-Verhältnis von rund 7,9 eines der niedrigsten im DAX auf. Anlass zu der schwachen Entwicklung der Autowerte waren zuletzt unter anderem Sorgen um Absatz und Margen in einem umkämpften Markt.",
+      "src": "finanzen.ch",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/starker-wochentag-in-frankfurt-dax-legt-schlussendlich-zu-1036854654",
+      "t": "17:58"
+    },
+    {
+      "sub": "Die 5 weltweit größten Aktien",
+      "h": "Die 5 weltweit größten Aktien: Apple verteidigt Platz eins",
+      "s": "Stand ist der US-Handelsschluss am Montag, 28. Dezember. Die Reihenfolge änderte sich gegenüber dem letzten Handelstag nicht.\n\nPlatz 1: Apple, rund 5,00 Billionen US-Dollar Börsenwert (minus 0,55 Prozent).\n\nPlatz 2: Alphabet, rund 3,53 Billionen US-Dollar (minus 0,94 Prozent).\n\nPlatz 3: Microsoft, rund 3,44 Billionen US-Dollar (minus 0,62 Prozent).\n\nPlatz 4: Nvidia, rund 3,40 Billionen US-Dollar (plus 0,01 Prozent).\n\nPlatz 5: Amazon, rund 2,96 Billionen US-Dollar (minus 0,06 Prozent).",
+      "l": "Der Abstand zwischen Apple und dem Rest des Feldes bleibt groß: Apple ist mit rund 5 Billionen Dollar etwa so viel wert wie Alphabet und Microsoft zusammen. Nvidia liegt mit 3,40 Billionen nur knapp hinter Microsoft und könnte den dritten Platz in den nächsten Handelstagen angreifen.\n\nAlles in allem bewegten sich die fünf größten Werte am Montag nur wenig, die Tagesveränderungen blieben im einstelligen Zehntelprozentbereich. Das Bild eines ruhigen Jahresendes an den Börsen zeigt sich damit auch bei den Schwergewichten.",
+      "src": "DividendData",
+      "url": "https://www.dividenddata.com/stocks",
+      "t": "06:45"
+    },
+    {
+      "sub": "Anthropic",
+      "h": "Anthropic zieht umstrittenes Desktop-Modul zurück und löscht Daten",
+      "s": "Anthropic hat ein verstecktes Modul namens Umber Finch aus der Claude-Desktop-App entfernt und die gesammelten Daten gelöscht. Das Modul hatte vom 15. bis 27. Dezember auf einem Teil der privaten Geräte Hardware-Infos und Nutzungsverhalten abgefragt. Nach Kritik räumte das Unternehmen ein, der Test sei zu weit gefasst gewesen.",
+      "l": "Laut Analyse des Moduls fielen 153 Systemabfragen mit 136 Feldern an: Hardware-Identifikatoren, TPM-Status, Antivirus- und BitLocker-Informationen, offene TCP-Ports sowie Maus- und Tastaturaktivität in Fünf-Sekunden-Abständen. Von dem Test waren weniger als zehn Prozent der privaten Konten betroffen.\n\nAuffällig war, dass auch die mobilen Apps für iOS und Android Teile des Codes enthielten, ohne dass dies für den Test nötig gewesen wäre. Anthropic sprach von einem Vorgehen, das über das für den Test Erforderliche hinausging.\n\nDer Vorfall wirft Fragen auf, wie transparent KI-Firmen beim Einsatz von Systemsoftware auf Geräten ihrer Nutzer sind. Anthropic hat die Deaktivierung und Datenlöschung bestätigt.",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "t": "16:23"
+    },
+    {
+      "sub": "Goldkurs",
+      "h": "Goldpreis bei 3.607 US-Dollar je Feinunze, leichte Erholung",
+      "s": "Der Goldpreis notierte am Dienstagmorgen kurz nach 06:00 Uhr bei 3.607,10 US-Dollar je Feinunze. Das waren 14,20 Dollar oder 0,40 Prozent mehr als beim Schluss des Vortages. Nach einem schwachen Wochenstart erholte sich der Kurs damit leicht.",
+      "l": "Zum Vergleich: Am Freitag hatte Gold noch mit 3.637,04 Dollar geschlossen. Seit Jahresbeginn liegt der Preis damit um rund 16,7 Prozent im Minus. Die Spanne der vergangenen zwölf Monate reicht von 3.538 bis 5.405 Dollar.\n\nZu den Kursbewegungen der vergangenen Wochen trugen vor allem die Zinserwartungen bei: Die US-Notenbank hatte im Dezember ihre Leitzinsen um 0,25 Punkte auf 4,00 bis 4,25 Prozent angehoben. Über den weiteren Zinskurs wird am Markt kontrovers diskutiert; höhere Zinsen machen zinslose Anlagen wie Gold unattraktiver.\n\nAngaben beziehen sich auf die Notierung von Kitco am Dienstag um 06:36 Uhr deutscher Zeit.",
+      "src": "Kitco",
+      "url": "https://www.kitco.com/charts/gold",
+      "t": "06:36"
+    },
+    {
+      "sub": "Bitcoin",
+      "h": "Bitcoin erholt sich leicht auf rund 49.100 US-Dollar",
+      "s": "Der Bitcoin notierte am Dienstagmorgen kurz nach 06:00 Uhr bei rund 49.143 US-Dollar, ein Plus von 1,5 Prozent binnen 24 Stunden. Im Tagesverlauf bewegt sich die Kryptowährung zwischen 48.703 und 49.281 Dollar. Eine Weihnachtsrally über die 50.000-Dollar-Marke hielt nicht.",
+      "l": "Das Jahr 2026 wird für den Bitcoin das zweite Verlustjahr in Folge: Zum Jahreswechsel liegt der Kurs weit unter dem Stand vom Jahresanfang. Zuletzt sorgten Zinssorgen für Druck; die US-Notenbank hatte im Dezember die Leitzinsen angehoben, was Anlagen ohne Zinsversprechen wie Kryptowährungen tendenziell unattraktiver macht.\n\nHinzu kamen Sicherheitsvorfälle in der Branche, die das Vertrauen belasteten und zu größeren Liquidationswellen führten. Erholungssignale wie am Dienstagmorgen ändern daran bisher wenig.\n\nAngaben beziehen sich auf die Notierung von Investing.com am Dienstag um 06:47 Uhr deutscher Zeit.",
+      "src": "Investing.com",
+      "url": "https://www.investing.com/crypto/bitcoin",
+      "t": "06:47"
+    }
+  ]
+}

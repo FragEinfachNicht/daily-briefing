@@ -149,3 +149,7 @@
 2026-12-28 | Ein Jahr auf dem Neptun dauert rund 165 Erdjahre
 2026-12-28 | Nikosia gilt als die letzte geteilte Hauptstadt der Welt
 2026-12-28 | Blaupausen verdanken ihre Farbe einem Eisensalz
+2026-12-29 | Hummeln können in der dünnen Luft von rund 9.000 Metern Höhe noch schweben
+2026-12-29 | Venusfliegenfallen zählen Berührungen, bevor sie zuschnappen
+2026-12-29 | Schneeflocken haben fast immer sechs Ecken
+2026-12-29 | In Finnland gibt es rund 188.000 Seen
