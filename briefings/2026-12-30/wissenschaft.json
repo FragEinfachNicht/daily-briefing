@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "sub": "Raumfahrt und Natur",
+      "h": "ISS-Kühlkreislauf nach drei Außeneinsätzen wieder repariert",
+      "s": "Die Astronauten Anil Menon und Joshua Kutryk haben bei einem dritten Außeneinsatz eine defekte Kühlpumpe der ISS getauscht. Die Missionskontrolle in Houston meldete, die Pumpe sei wieder in Betrieb. Kurz vor Weihnachten war einer der beiden Kühlkreisläufe ausgefallen.",
+      "l": "Menon und Kutryk waren an Heiligabend und am Sonntag bereits zweimal hinausgegangen, um die defekte Pumpe abzubauen. Beim Einsatz am Dienstag montierten sie das neue Bauteil. Die NASA betonte, die sieben Besatzungsmitglieder seien zu keinem Zeitpunkt in Gefahr gewesen, da der zweite Kühlkreislauf weiter arbeitete.\n\nBeide Systeme müssen aber aus Sicherheitsgründen voll einsatzbereit sein, weil sie unter anderem die Temperatur in der Raumstation und für die Technik im Außeneinsatz regulieren. Mit der Reparatur ist der Routinebetrieb der Station wieder vollständig hergestellt.",
+      "src": "Tagesschau",
+      "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+      "t": "21:35"
+    },
+    {
+      "sub": "Medizin und Gesundheit",
+      "h": "Genschere per Infusion: Entscheidung der FDA bis März 2027 erwartet",
+      "s": "Eine einmalige Infusion mit der Genschere CRISPR hat in einer Phase-3-Studie die Attacken des erblichen Angioödems drastisch reduziert: Sie sanken im Vergleich zur Vorbehandlung um bis zu 87 Prozent, 63 Prozent der Behandelten blieben 24 Wochen lang anfallfrei.",
+      "l": "Beim erblichen Angioödem schwellen Schleimhäute plötzlich an, im Hals kann das lebensbedrohlich sein. Betroffene brauchen bislang lebenslang Dauermedikation. Bei der Therapie Lonvo-z des US-Biotech-Unternehmens Intellia wird die Genschere direkt in die Leber geschickt und dort das verantwortliche Gen stillgelegt, eine einmalige Behandlung soll genügen.\n\nIn der Studie HAELO erhielten von 80 Teilnehmern 52 die Infusion. Die Ergebnisse wurden im New England Journal of Medicine veröffentlicht. Die US-Arzneimittelbehörde FDA will bis zum 10. März 2027 über die Zulassung entscheiden. Käme sie, wäre es die erste Genom-Editierung, die direkt im Körper eingesetzt wird.",
+      "src": "scinexx",
+      "url": "https://www.scinexx.de/news/medizin/crispr-genschere-koennte-bald-fuer-den-einsatz-direkt-im-koerper-zugelassen-werden/",
+      "t": "11:31"
+    },
+    {
+      "sub": "Forschung und Entdeckungen",
+      "h": "Tübinger Methode macht bislang verborgene Erbgut-Abschnitte lesbar",
+      "s": "Forschende des Uniklinikums Tübingen haben eine Genanalyse entwickelt, mit der sich schwer zugängliche Bereiche des menschlichen Erbguts deutlich besser auslesen lassen. Rund sieben Prozent des Genoms galten bislang als kaum entschlüsselbar. Die Studie erschien in Nature Communications.",
+      "l": "In diesen Abschnitten stecken viele Wiederholungssequenzen, die sich mit gängigen Verfahren nur schwer auseinanderhalten lassen. Das Tübinger Team kombinierte die Techniken so, dass statt dreier Sequenzieransätze nur noch einer nötig ist, und erreichte damit deutlich genauere Ergebnisse in den bisher schwer lesbaren Bereichen.\n\nFür die Medizin ist vor allem die Aussicht wichtig, seltene Erkrankungen künftig genetisch besser zu diagnostizieren, wenn die Ursache genau in solchen Abschnitten liegt. Der Tübinger Forscher Olaf Rieß verwies darauf, dass das Verfahren in der Routine-Diagnostik etabliert werden soll.",
+      "src": "SWR Aktuell",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/tuebingen/tuebinger-forschende-machen-bisher-verborgene-bereiche-des-erbguts-sichtbar-100.html",
+      "t": "18:10"
+    },
+    {
+      "sub": "Natur",
+      "h": "Wildtierkameras in 20 Ländern Europa: 100.000 Tierbeobachtungen ausgewertet",
+      "s": "Hunderte Freiwillige haben fünf Jahre lang im Herbst in über 20 europäischen Ländern Wildtierkameras aufgestellt. Die Daten der ersten zwei Jahre des Projekts Snapshot Europe liegen nun vor: rund 100.000 Beobachtungen von Säugetieren und Vögeln an mehr als 1.000 Orten.",
+      "l": "Die Kameras standen unter anderem in Bergen, Wäldern, auf Bauernhöfen und an Stränden und lösten automatisch aus, wenn ein Tier vorbeikam. Auf diese Weise entsteht ein europaweites Bild davon, welche Arten wo leben, vom Wildschwein bis zum seltenen Luchs.\n\nSolche Bürgerwissenschaft-Projekte gelten als wertvoll, weil sie Ergebnisse liefern, die einzelne Forschungsteams allein nicht schaffen würden. Die Vergleichbarkeit der Messpunkte über Ländergrenzen hinweg soll künftig zeigen, wie sich Bestände und Verbreitung ändern, etwa als Folge von Klima und Landnutzung.",
+      "src": "science.ORF.at",
+      "url": "https://science.orf.at/stories/3238715/",
+      "t": "08:00"
+    },
+    {
+      "sub": "Forschung und Entdeckungen",
+      "h": "Studie: Neujahrsvorsätze halten häufiger als gedacht",
+      "s": "Mehr Sport, gesünder essen, weniger scrollen: Von 554 Studienteilnehmern hielten 81 Prozent ihren Vorsatz nach einem Monat, 67 Prozent noch im April und knapp 60 Prozent nach zwölf Monaten. Gute Vorsätze lohnen sich also öfter als angenommen.",
+      "l": "Forschende der Universität Stockholm ließen die Teilnehmer ein Jahr lang über ihre Vorsätze berichten und veröffentlichten die Ergebnisse in der Fachzeitschrift PLOS One. Häufig gewählte Ziele waren Bewegung, Ernährung und weniger Bildschirmkonsum.\n\nÜberraschend war ein anderer Befund: Wer zusätzlich Motivationsnachrichten und Erinnerungen bekam, hatte kein besseres Ergebnis als eine Kontrollgruppe ohne solche Unterstützung. Die Forschenden schließen daraus, dass der Entschluss allein schon viel wert ist und zusätzliche Anreize wenig an der Erfolgswahrscheinlichkeit ändern.",
+      "src": "Phys.org",
+      "url": "https://phys.org/news/2026-12-dont-year-resolutions-successful.html",
+      "t": "16:20"
+    },
+    {
+      "sub": "Tiere",
+      "h": "Erster Vogelgrippe-Verdacht der Saison in bayerischem Legehennenbetrieb",
+      "s": "Im Landkreis Augsburg ist in einem Legehennenbetrieb mit rund 6.000 Tieren der erste Verdachtsfall von Geflügelpest in einem Nutzgeflügelbestand dieser Saison aufgetreten. Eine Keulung wurde eingeleitet, die offizielle Bestätigung steht noch aus.",
+      "l": "Nach mehreren Fällen bei Wildvögeln in Bayern ist damit erstmals in der laufenden Saison ein Nutztierbestand betroffen. Das Bayerische Landesamt für Gesundheit und Lebensmittelsicherheit untersucht den Fall, im Umkreis wurden Schutzmaßnahmen angeordnet.\n\nDie hochansteckende Vogelgrippe führt regelmäßig zu Massenkeulungen und Handelsbeschränkungen. Landwirte sollen ihre Bestände sichern und tote Vögel melden. Wildvögel gelten als Hauptüberträger des Erregers, der auch in der vergangenen Saison schon mehrere Höfe traf.",
+      "src": "n-tv",
+      "url": "https://www.n-tv.de/regionales/bayern/Erster-Vogelgrippe-Verdacht-der-Saison-in-Legehennenbetrieb-id31687585.html",
+      "t": "17:39"
+    }
+  ]
+}

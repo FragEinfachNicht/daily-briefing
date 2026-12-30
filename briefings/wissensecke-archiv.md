@@ -153,3 +153,7 @@
 2026-12-29 | Venusfliegenfallen zählen Berührungen, bevor sie zuschnappen
 2026-12-29 | Schneeflocken haben fast immer sechs Ecken
 2026-12-29 | In Finnland gibt es rund 188.000 Seen
+2026-12-30 | In der Antarktis färbt der Blutwasserfall den Schnee rot
+2026-12-30 | Der schiefe Turm von Pisa kippte schon während des Baus
+2026-12-30 | Das tiefste Schwimmbad der Welt ist 60 Meter tief
+2026-12-30 | In Bhutan misst die Regierung das Bruttonationalglück

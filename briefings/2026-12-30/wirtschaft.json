@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "sub": "Märkte und Konjunktur",
+      "h": "DAX feiert siebten Gewinntag in Folge, Rendite steigt über fünf Prozent",
+      "s": "Der DAX legte am Dienstag um 0,15 Prozent auf 26.493,64 Punkte zu und erreichte damit den höchsten Stand seit Mitte November. Es war der siebte Gewinntag in Folge, getragen wurde der Aufwärtstrend aber von wenigen Werten: 13 Aktien stiegen, 27 fielen.",
+      "l": "An den US-Märkten stieg die Rendite zehnjähriger Staatsanleihen erstmals seit Anfang Dezember wieder über die Fünf-Prozent-Marke, am Abend lag sie bei 5,08 Prozent. Hohe Zinsen gelten als Belastung für Aktien, weil Kredite teurer werden und alternative Anlagen attraktiver sind.\n\nIm Fokus der Anleger steht das Protokoll der letzten Zinssitzung der US-Notenbank Fed, das am Mittwoch nach Börsenschluss erscheint. Entspannung gab es, weil nach dem US-Angriff auf Kuba zunächst keine Gegenreaktion folgte. Der Mittwoch ist zugleich der letzte Handelstag des Jahres, an Silvester endet der Handel schon um 14 Uhr, an Neujahr bleiben die Börsen geschlossen.",
+      "src": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
+      "t": "18:43"
+    },
+    {
+      "sub": "Aktien allgemein",
+      "h": "EY-Analyse: Neun der zehn wertvollsten Unternehmen kommen aus den USA",
+      "s": "Die 100 wertvollsten Börsenkonzerne der Welt erreichten laut einer EY-Analyse zusammen einen Rekordwert von rund 63,2 Billionen US-Dollar, 16 Prozent mehr als Ende 2025. Neun der zehn Top-Unternehmen sind US-Konzerne, nur Saudi Aramco auf Platz zehn kommt aus dem Ausland.",
+      "l": "Angeführt wird das Ranking von Apple mit rund fünf Billionen Dollar, dahinter folgen Alphabet mit etwa 3,6 Billionen und Microsoft mit rund 3,5 Billionen. Nvidia, Ende 2025 noch wertvollstes Unternehmen, fiel auf Platz vier zurück, sein Börsenwert sank binnen eines Jahres um 25 Prozent. Die Börsenneulinge Anthropic und SpaceX schafften es direkt auf die Plätze sechs und sieben.\n\nAuf die US-Konzerne entfallen inzwischen 78 Prozent des Gesamtwerts der Top 100, ihr Börsenwert wuchs 2026 um 20 Prozent auf rund 49,5 Billionen Dollar. Aus dem asiatisch-pazifischen Raum legten vor allem Südkorea mit plus 79 Prozent und Taiwan mit plus 30 Prozent zu. Stichtag der Analyse ist der Börsenschluss am 24. Dezember.",
+      "src": "Tagesschau",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
+      "t": "13:22"
+    },
+    {
+      "sub": "Die 5 weltweit größten Aktien",
+      "h": "Die fünf wertvollsten Unternehmen der Welt, Stand Dienstag",
+      "s": "Apple bleibt mit rund 4,99 Billionen US-Dollar klar auf Platz eins. Auf den Plätzen zwei bis fünf folgen Alphabet, Microsoft, Nvidia und Amazon. Die Reihenfolge blieb gegenüber dem Vortag unverändert. Die Angaben beziehen sich auf den Schlusskurs vom Dienstag, 29. Dezember.",
+      "l": "Platz 1: Apple, Börsenwert rund 4,99 Billionen US-Dollar, Tagesveränderung minus 0,10 Prozent.\n\nPlatz 2: Alphabet, Börsenwert rund 3,47 Billionen US-Dollar, Tagesveränderung minus 1,59 Prozent.\n\nPlatz 3: Microsoft, Börsenwert rund 3,43 Billionen US-Dollar, Tagesveränderung minus 0,41 Prozent.\n\nPlatz 4: Nvidia, Börsenwert rund 3,36 Billionen US-Dollar, Tagesveränderung minus 1,23 Prozent.\n\nPlatz 5: Amazon, Börsenwert rund 2,96 Billionen US-Dollar, Tagesveränderung minus 0,02 Prozent.\n\nGegenüber dem Vortag gab es keine Verschiebungen im Ranking. Der Alphabet-Kurs büßte am stärksten ein, blieb aber klar vor Microsoft.",
+      "src": "Dividend Data",
+      "url": "https://www.dividenddata.com/stocks",
+      "t": "22:00"
+    },
+    {
+      "sub": "Anthropic",
+      "h": "Anthropic beendet umstrittenen Claude-Desktop-Test und löscht Daten",
+      "s": "Anthropic hat den umstrittenen Test in der Claude-Desktop-App beendet und die gesammelten Daten gelöscht. Das versteckte Modul lief dem Unternehmen zufolge vom 15. bis 27. Dezember auf weniger als zehn Prozent der privaten Konten und sollte Nutzer aufdecken, die Zugang zu Claude unerlaubt weiterverkaufen.",
+      "l": "Nachdem Nutzer und Sicherheitsexperten dem Modul mit dem Codenamen Umber Finch vorgeworfen hatten, es verhalte sich wie Spyware und erfasse unter anderem Tastatureingaben und Hardware-Details, zog Anthropic es zurück. Das Unternehmen betonte, es handele sich um einen Betrugsschutz-Test gegen Account-Farmen und Wiederverkäufer.\n\nAnthropic kündigte an, künftig transparenter mit Nutzern über ähnliche Tests zu kommunizieren. Der Vorfall belastet das Image des KI-Forschers, der sich bislang vor allem mit Sicherheitsversprechen profiliert hatte. Beobachter warnen, das Beispiel könne das Vertrauen in Datenschutz-Zusagen der gesamten Branche beschädigen.",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/anthropic-axes-claude-desktop-fraud-prevention-test-amid-privacy-criticism-175927406.html",
+      "t": "18:59"
+    },
+    {
+      "sub": "Goldkurs",
+      "h": "Goldpreis erholt sich leicht auf 3.548,60 US-Dollar",
+      "s": "Eine Feinunze Gold kostete in der Nacht zum Mittwoch 3.548,60 US-Dollar, ein Plus von 6,40 Dollar oder 0,18 Prozent gegenüber dem Vortagesschluss (Stand 03:17 Uhr deutscher Zeit). Der Preis bleibt damit auf dem tiefen Niveau der vergangenen Wochen.",
+      "l": "Dem Gold fehlt noch immer die Kraft für eine Erholung. Belastend wirkten der feste Dollar und die gestiegenen US-Renditen, die zehnjährige wieder über fünf Prozent lag. Nach Einschätzung von Marktteilnehmern rechnen rund 82 Prozent der Anleger laut dem FedWatch-Tool der CME sogar mit einer Zinserhöhung der Fed im Januar, was Gold als zinsloser Anlage zusätzlich drückt.\n\nDas Jahr 2026 war in Dollar gerechnet das schwächste Goldjahr seit 2013 mit einem Minus von rund 16 Prozent, in Euro lag das Minus bei etwa 7,6 Prozent.",
+      "src": "Kitco",
+      "url": "https://www.kitco.com/charts/gold",
+      "t": "03:17"
+    },
+    {
+      "sub": "Bitcoin",
+      "h": "Bitcoin notiert weiter unter 48.500 US-Dollar",
+      "s": "Der Bitcoin stand in der Nacht zum Mittwoch bei 48.187,00 US-Dollar (Stand 02:50 Uhr deutscher Zeit) und damit praktisch auf dem Niveau des Vortags. Im Fokus der Anleger stehen die wiederkehrenden ETF-Zuflüsse und das Fed-Protokoll am Mittwoch.",
+      "l": "Die Kryptowährung bewegte sich zuletzt in einer engen Spanne um 48.000 US-Dollar und fand nicht zurück über die Marke von 50.000. Im Jahresverlauf 2026 verliert der Bitcoin rund 44 Prozent und steht damit vor dem zweiten Verlustjahr in Folge.\n\nEine gewisse Unterstützung kam aus den US-Spot-Bitcoin-ETFs, die zuletzt wieder Geld einsammelten, nachdem im Dezember überwiegend Abflüsse zu verzeichnen waren. Am Abend veröffentlicht die Fed das Protokoll ihrer letzten Zinssitzung, was an den Krypto- wie an den Aktienmärkten mit Spannung erwartet wird.",
+      "src": "Börse Express",
+      "url": "https://www.boerse-express.com/news/articles/bitcoin-us-etfs-sammeln-wieder-geld-ein-975039",
+      "t": "02:50"
+    }
+  ]
+}

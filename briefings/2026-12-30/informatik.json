@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "CleverReach-Hack: Kontakte von Union, AfD und vielen Firmen ausgeleitet",
+      "s": "Beim Angriff auf den Newsletter-Dienst CleverReach in der Nacht zum 22. Dezember wurden laut heise-Recherche Benutzernamen, E-Mail- und Postadressen, Telefonnummern und Passwort-Hashes abgeflossen. Betroffen sind rund 400.000 Kunden, darunter die Bundestagsfraktionen von Union und AfD und die GLS Bank.",
+      "l": "Die Angreifer nutzten demnach eine bis dahin unbekannte Lücke und bewegten sich zwischen 06:02 und 06:52 Uhr in den Systemen. Abgeflossen sind auch DKIM-Schlüssel und OAuth-Tokens, mit denen sich E-Mails als vom Kunden kommend fälschen lassen. Klartext-Passwörter und Bankdaten waren dem Bericht zufolge nicht betroffen.\n\nDas Landeskriminalamt Niedersachsen ermittelt. CleverReach empfiehlt allen Kunden, Passwörter zu ändern, Zwei-Faktor-Authentifizierung zu aktivieren und DKIM-Schlüssel sowie API-Zugänge zu erneuern. Der Dienst versendet nach eigenen Angaben monatlich mehr als 300 Millionen E-Mails für seine Kunden.",
+      "src": "heise online",
+      "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html",
+      "t": "04:59"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Daten von Millionen Immobilienbesitzern in Frankreich abgeflossen",
+      "s": "Bei einem Cyberangriff auf einen Online-Dienst der französischen Steuerbehörde sind nach Angaben einer Hacker-Überwachungsseite 81 Millionen Kataster-Einträge samt 35 Millionen Zugangsdaten abgeflossen, auch von rund 3,5 Millionen Firmen. Das Ministerium hatte den Diebstahl am Montag bestätigt, ohne Zahlen zu nennen.",
+      "l": "Der Einbruch in den Katasterdienst ereignete sich in der Nacht zum 24. Dezember. Das Wirtschaftsministerium schaltete die betroffene Website am Folgetag ab und warnte Betroffene vor Betrugsversuchen mit den persönlichen Daten. Ob die 81 Millionen Einträge echt sind, ist offen: Auf eine Anfrage der Nachrichtenagentur AFP antwortete das Ministerium bis Dienstagabend nicht.\n\nFrankreich hat in den vergangenen Jahren wiederholt mit großen Datenlecks in der Verwaltung zu kämpfen gehabt, mehrfach waren Steuer- und Gesundheitsdaten betroffen. Sicherheitsexperten raten Betroffenen, Anmeldedaten nicht mehr zu verwenden und verdächtige Nachrichten nicht zu öffnen.",
+      "src": "Arab News",
+      "url": "https://www.arabnews.com/world/data-of-millions-of-france-property-owners-stolen-in-cyberattack-specialized-site-3018220",
+      "t": "18:48",
+      "unc": true
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Citrix bestätigt Cyberangriff auf Cloud-Dienst für Geräteverwaltung",
+      "s": "Citrix hat einen Angriff auf den Clouddienst Endpoint Management vom 24. Dezember bestätigt. Den Angreifern fielen demnach Anmeldedaten, API-Schlüssel, Tokens, Zertifikate und Geräteinformationen von Kunden in die Hände. Einstieg war eine bereits aktiv ausgenutzte Schwachstelle.",
+      "l": "Der Angreifer übernahm laut Citrix einen Server über die Schwachstelle CVE-2026-90436 in der veralteten Apache-Komponente Axis 1.4, die die US-Behörde CISA seit November auf ihrer Liste ausgenutzter Lücken führt. Von dort aus erreichte er Kundendatenbanken und Backups des Dienstes, mit dem Firmen die Handys und Laptops ihrer Belegschaft verwalten.\n\nCitrix rät allen Kunden, API-Schlüssel und Zugangs-Token zu erneuern, Zertifikate und Schlüssel auszutauschen und die über den Dienst verwalteten Geräte auf verdächtige Aktivitäten zu prüfen. Hinweise, dass weitere Produkte des Unternehmens betroffen sind, gibt es demnach nicht.",
+      "src": "CyberScoop",
+      "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+      "t": "16:34"
+    },
+    {
+      "sub": "Hardware und Chips",
+      "h": "Zehn Jahre alter MediaTek-Fehler ermöglicht Übernahme von WLAN-Routern",
+      "s": "Der Sicherheitsforscher Daniil Gordeev hat auf dem Chaos Communication Congress in Hamburg gezeigt, wie sich WLAN-Router aus der Funkreichweite übernehmen lassen. Der Fehler steckt seit mehr als zehn Jahren im Treibercode des Chipkonzerns MediaTek, den viele Router-Hersteller nutzen. Das WLAN-Passwort braucht der Angreifer nicht.",
+      "l": "Die Attacke funktionierte laut Vorführung bei Routern verschiedener Chipgenerationen, darunter Modelle von TP-Link und Asus. MediaTek hat die Lücke zwischenzeitlich geschlossen und stellt Herstellern korrigierten Code bereit, viele ausgelieferte Geräte haben das Update aber noch nicht erhalten.\n\nDas Problem liegt darin, dass MediaTek seinen Treibercode über Jahre als Vorlage an unzählige Router-Bauer weitergegeben hat und sich so ein einziges Versehen in sehr vielen Produkten wiederfindet. Nutzer sollten für ihre Router Updates prüfen und installieren, wo Hersteller sie anbieten.",
+      "src": "Mobiflip",
+      "url": "https://www.mobiflip.de/wlan-router-ueber-zehn-jahre-alter-treiberfehler-ermoeglicht-uebernahme/",
+      "t": "22:01"
+    }
+  ]
+}

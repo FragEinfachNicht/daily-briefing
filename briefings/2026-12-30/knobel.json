@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Wer trägt die gelbe Mütze?",
+      "s": "Ali, Bea, Cem und Dora tragen Mützen in den Farben Rot, Blau, Grün und Gelb, jede Farbe genau einmal. Ali trägt weder Rot noch Gelb. Bea trägt Blau. Dora trägt weder Grün noch Gelb. Welche Mützenfarbe hat Cem?",
+      "sol": "Bea trägt Blau. Für Ali bleiben damit nur Grün oder Rot, und da er weder Rot noch Gelb trägt, bekommt er die grüne Mütze. Dora scheidet für Blau aus, weil es vergeben ist, und für Grün und Gelb laut Aufgabe, also erhält sie Rot. Übrig bleibt für Cem die gelbe Mütze."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Raketen für Silvester",
+      "s": "Ein Stand verkauft Feuerwerksbatterien in Packungen zu drei und zu fünf Raketen. Nina kauft insgesamt sechs Packungen mit zusammen 24 Raketen. Wie viele Packungen von jeder Sorte hat sie gekauft?",
+      "sol": "Sei x die Anzahl der Dreierpackungen und y die der Fünferpackungen. Dann gilt x + y = 6 und 3x + 5y = 24. Setzt man x = 6 − y ein, folgt 18 + 2y = 24, also y = 3 und x = 3. Probe: 3 · 3 = 9 und 5 · 3 = 15, zusammen 24 Raketen. Nina kaufte drei Dreier- und drei Fünferpackungen."
+    }
+  ]
+}
