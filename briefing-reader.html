@@ -68,7 +68,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 
 /* Datumsfeld */
 .seg{display:flex;align-items:center;border-radius:999px}
-.seg button{font:600 13px var(--ui);height:36px;min-width:36px;padding:0 10px;border-radius:999px;color:var(--ink);position:relative;z-index:1;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.seg button{font:600 13px var(--ui);height:44px;min-width:44px;padding:0 10px;border-radius:999px;color:var(--ink);position:relative;z-index:1;text-shadow:0 1px 6px rgba(0,0,0,.4)}
 .seg button::before{content:"";position:absolute;inset:-1px;border-radius:999px;z-index:-1;pointer-events:none;opacity:0;scale:.5;
   background:radial-gradient(130% 160% at 18% -10%,rgba(255,255,255,0.380) 0.0%,rgba(255,255,255,0.367) 7.8%,rgba(255,255,255,0.332) 15.6%,rgba(255,255,255,0.281) 23.3%,rgba(255,255,255,0.222) 31.1%,rgba(255,255,255,0.158) 38.9%,rgba(255,255,255,0.099) 46.7%,rgba(255,255,255,0.048) 54.4%,rgba(255,255,255,0.013) 62.2%,rgba(255,255,255,0.000) 70.0%),rgba(255,255,255,.04);
   box-shadow:inset 2px 3px 4px -2px rgba(255,255,255,.9),inset -2px -3px 4px -2px rgba(255,255,255,.5),inset 0 0 12px rgba(255,255,255,.12),0 6px 16px rgba(0,0,0,.38);
@@ -88,12 +88,12 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
   -webkit-backdrop-filter:blur(16px) saturate(1.7) brightness(1.06);backdrop-filter:blur(16px) saturate(1.7) brightness(1.06)}
 .cal>*{position:relative;z-index:1}
 .cal h4{margin:0 0 8px;font:600 15px var(--head);display:flex;justify-content:space-between;align-items:center}
-.cal h4 button{font:600 20px var(--ui);width:34px;height:34px;border-radius:50%;color:var(--mute);transition:scale .7s var(--spring),background .2s}
+.cal h4 button{font:600 20px var(--ui);width:44px;height:44px;border-radius:50%;color:var(--mute);transition:scale .7s var(--spring),background .2s}
 .cal h4 button:hover{color:var(--ink);background:rgba(255,255,255,.08)}
 .cal h4 button:active{scale:1.2;background:rgba(255,255,255,.14)}
 .cal .g{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center;font:13px var(--ui)}
 .cal .g span{color:var(--mute);padding:3px 0}
-.cal .d{aspect-ratio:1;border-radius:50%;color:var(--mute);opacity:.38;transition:scale .7s var(--spring)}
+.cal .d{aspect-ratio:1;min-height:40px;border-radius:50%;color:var(--mute);opacity:.38;transition:scale .7s var(--spring)}
 .cal .d.has{opacity:1;color:var(--ink);font-weight:600;background:rgba(255,255,255,.06);box-shadow:inset 1px 2px 3px -1px rgba(255,255,255,.55),inset -1px -2px 3px -1px rgba(255,255,255,.2)}
 .cal .d.has:active{scale:1.22}
 .cal .d.today{box-shadow:inset 0 0 0 1.5px var(--clay)}
@@ -104,9 +104,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 /* Reiter: schwebende Glaskapsel mit ziehbarer Linse */
 .navwrap{padding:7px var(--side-r) 12px var(--side);pointer-events:none}
 .tabs{pointer-events:auto;display:block;margin:0 auto;width:max-content;max-width:100%;border-radius:999px;overflow:hidden}
-.tabs-in{position:relative;display:flex;gap:2px;padding:5px;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain}
+.tabs-in{position:relative;display:flex;gap:2px;padding:5px;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;scroll-padding-inline:12px;-webkit-overflow-scrolling:touch}
 .tabs-in::-webkit-scrollbar{display:none}
-.tabs button{position:relative;z-index:1;font:600 14px var(--ui);padding:8px 15px;border-radius:999px;white-space:nowrap;color:var(--mute);transition:color .25s;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+.tabs button{position:relative;z-index:1;flex:0 0 auto;min-height:44px;font:600 14px var(--ui);padding:10px 15px;border-radius:999px;white-space:nowrap;color:var(--mute);transition:color .25s;text-shadow:0 1px 6px rgba(0,0,0,.45)}
 .tabs button:hover{color:var(--ink)}
 .tabs button[aria-current=true]{color:var(--ink)}
 .lens{position:absolute;z-index:2;top:5px;bottom:5px;left:0;width:0;border-radius:999px;opacity:0;pointer-events:none;cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none;will-change:translate,scale,transform;
@@ -115,6 +115,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
   box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),inset 2px 3px 4px -2px rgba(255,255,255,.9),inset -2px -3px 4px -2px rgba(255,255,255,.55),inset 0 0 14px rgba(255,255,255,.12),0 5px 16px rgba(0,0,0,.36);
   transition:opacity .2s,box-shadow .35s,background .35s}
 .lens.on{opacity:1;pointer-events:auto}
+.lens::before{content:"";position:absolute;inset:1px;border-radius:inherit;pointer-events:none;opacity:.8;background:radial-gradient(ellipse at var(--shine-x,32%) var(--shine-y,18%),rgba(255,255,255,.26),rgba(255,255,255,.08) 22%,transparent 58%);mix-blend-mode:screen}
+/* Laat mobiele browsers horizontaal over de actieve lens pannen; de desktop-lens blijft sleepbaar. */
+@media(pointer:coarse){.lens{touch-action:pan-x pan-y;pointer-events:none}}
 .lens.press{cursor:grabbing;
   background:radial-gradient(130% 170% at 14% -25%,rgba(255,255,255,0.220) 0.0%,rgba(255,255,255,0.212) 7.3%,rgba(255,255,255,0.192) 14.7%,rgba(255,255,255,0.163) 22.0%,rgba(255,255,255,0.128) 29.3%,rgba(255,255,255,0.092) 36.7%,rgba(255,255,255,0.057) 44.0%,rgba(255,255,255,0.028) 51.3%,rgba(255,255,255,0.008) 58.7%,rgba(255,255,255,0.000) 66.0%),rgba(255,255,255,.012);
   box-shadow:inset 0 0 0 1px rgba(255,255,255,.16),inset 2px 3px 5px -2px rgba(255,255,255,1),inset -2px -3px 5px -2px rgba(255,255,255,.65),inset 0 0 20px rgba(255,255,255,.14),0 14px 30px rgba(0,0,0,.45),0 2px 8px rgba(0,0,0,.3)}
@@ -176,8 +179,9 @@ main{max-width:var(--col);margin:0 auto;padding:10px var(--side-r) calc(56px + v
 .daynav .gbtn{flex:1;max-width:48%}
 
 @media(min-width:860px){body{font-size:18px}.hd h3{font-size:23px}.topic{font-size:36px}}
-@media(max-width:600px){body{font-size:16.5px}.topic{font-size:27px}.hd h3{font-size:19.5px}.tabs button{padding:8px 13px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;transition-delay:0s!important;animation:none!important}}
+@media(max-width:600px){body{font-size:16.5px}.topic{font-size:27px}.hd h3{font-size:19.5px}.tabs button{padding:10px 13px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;transition-delay:0s!important;animation:none!important;scroll-behavior:auto!important}}
+@media(forced-colors:active){.glass,.lens{border:1px solid CanvasText;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:none!important}.tabs button[aria-current=true]{outline:2px solid Highlight;outline-offset:-3px}.cal .d.sel{background:Highlight;color:HighlightText}}
 @media print{
   :root{--bg:#fff;--paper:#fff;--ink:#000;--mute:#444;--rule:#bbb;--olive:#333;--clay:#900;--sand:#ccc}
   body::before,.top,.daynav,.chev,.sol,.more{display:none!important}
@@ -193,10 +197,10 @@ main{max-width:var(--col);margin:0 auto;padding:10px var(--side-r) calc(56px + v
       <div class="tools">
         <div class="seg glass" id="seg">
           <button id="dprev" aria-label="Vortag">‹</button><span class="sep"></span>
-          <button id="dbtn" aria-haspopup="true" aria-expanded="false">Datum</button><span class="sep"></span>
+          <button id="dbtn" aria-haspopup="dialog" aria-controls="cal" aria-expanded="false">Datum</button><span class="sep"></span>
           <button id="dnext" aria-label="Folgetag">›</button>
         </div>
-        <div class="cal glass" id="cal" hidden></div>
+        <div class="cal glass" id="cal" role="dialog" aria-label="Kalender" aria-modal="false" hidden></div>
       </div>
     </div>
   </header>
@@ -217,7 +221,7 @@ const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;',
 const paras=s=>String(s==null?'':s).replace(/\\n/g,'\n').split(/\n{2,}/).filter(p=>p.trim()).map(p=>`<p>${esc(p.trim())}</p>`).join('');
 const getJSON=async p=>{const r=await fetch(BASE+p,{cache:'no-cache'});if(!r.ok)throw new Error(String(r.status));return r.json()};
 const pad=n=>String(n).padStart(2,'0');
-const isDate=s=>/^\d{4}-\d{2}-\d{2}$/.test(s);
+const isDate=s=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(s))return false;const d=new Date(s+'T00:00:00Z');return !Number.isNaN(d.valueOf())&&d.toISOString().slice(0,10)===s};
 const shortDate=iso=>iso.slice(8,10)+'.'+iso.slice(5,7)+'.';
 const SKIP_BRIEF=['knobel','wissen','vermischtes'];
 let DAY=null,DATES=[],selDate='',vy=new Date().getFullYear(),vm=new Date().getMonth(),uid=0;
@@ -275,7 +279,7 @@ const KEEP={R:'1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0',G:'0 0 0 0 0  0 1 0 0
 const dprNow=()=>Math.min(3,Math.max(1,window.devicePixelRatio||1));
 // Verschiebungskarte in GERÄTE-Auflösung: bei zu grober Karte entstehen an den Rändern Pixelfehler
 function mapURL(w,h,r,bez,dpr){
-  let k=dpr;while(k>1&&w*h*k*k>1.4e6)k--;
+  let k=dpr;while(k>1&&w*h*k*k>3.6e5)k--;
   const W=Math.round(w*k),H=Math.round(h*k),c=document.createElement('canvas');c.width=W;c.height=H;
   const ctx=c.getContext('2d'),im=ctx.createImageData(W,H),d=im.data,hw=w/2,hh=h/2,ir=Math.min(r,hw,hh);
   for(let j=0;j<H;j++)for(let i=0;i<W;i++){
@@ -295,6 +299,8 @@ function mapURL(w,h,r,bez,dpr){
 function refract(el,w,h,{bezel=14,scale=26,pre='',post='',chroma=false}={}){
   if(MODE==='lite'||w<8||h<8)return;
   const target=MODE==='mirror'?(el._m&&el._m.wrap):el;if(!target)return;
+  // A failed/unsupported SVG displacement filter must not hide the dependable CSS glass fallback.
+  if(el._rfail)return;
   const dpr=dprNow(),key=w+'x'+h+'@'+dpr;if(el._rk===key)return;el._rk=key;
   let f=el._f;
   if(!f){f=mk('filter',{});f.id='lg'+(++fid);el._f=f;defs.appendChild(f)}
@@ -310,6 +316,8 @@ function refract(el,w,h,{bezel=14,scale=26,pre='',post='',chroma=false}={}){
   }
   const v=`${pre} url(#${f.id}) ${post}`;
   if(MODE==='mirror')target.style.filter=v;else{el.style.backdropFilter=v;el.style.webkitBackdropFilter=v}
+  // Safari/Firefox can ignore CSS filter URLs; test and permanently retain plain blur when so.
+  if(!el._rtest){el._rtest=true;requestAnimationFrame(()=>{const value=MODE==='mirror'?getComputedStyle(target).filter:(getComputedStyle(el).backdropFilter||getComputedStyle(el).webkitBackdropFilter);if(!value||value==='none'||!value.includes(f.id)){el._rfail=true;if(MODE==='mirror')target.style.filter='';else{el.style.backdropFilter='';el.style.webkitBackdropFilter=''}}})}
 }
 const LENS_FX={bezel:9,scale:14,post:'saturate(1.5) brightness(1.12)',chroma:true};
 function refractStatic(){
@@ -363,7 +371,7 @@ if(MODE==='mirror'){makeMirror(tabsEl,'pill');top_.addEventListener('transitionr
 
 /* ---------- Reiter + Glas-Linse: eigene Feder-Physik (wabbelt, dehnt sich beim Ziehen, passt die Breite stufenlos an) ---------- */
 let curTab=null;
-const L={x:0,w:0,sc:1,vx:0,vw:0,vsc:0,tx:0,tw:0,tsc:1,raf:0,last:0,lens:null,dragging:false,rw:0};
+const L={x:0,w:0,sc:1,vx:0,vw:0,vsc:0,tx:0,tw:0,tsc:1,raf:0,last:0,lens:null,dragging:false,rw:0,rt:0};
 function lensApply(){
   const l=L.lens;if(!l)return;
   const v=L.vx,stretch=Math.min(.42,Math.abs(v)/1700),squash=Math.min(.16,Math.abs(v)/5200),skew=Math.max(-14,Math.min(14,-v/90));
@@ -372,7 +380,7 @@ function lensApply(){
   l.style.scale=`${(L.sc*(1+stretch)).toFixed(4)} ${(L.sc*(1-squash)).toFixed(4)}`;
   l.style.transform=`skewX(${skew.toFixed(2)}deg)`;
   if(l._m)updateMirror(l._m);
-  if(Math.abs(L.w-L.rw)>=1.5){L.rw=L.w;refract(l,Math.round(L.w),l.offsetHeight||36,LENS_FX)}
+  if(Math.abs(L.w-L.rw)>=4){L.rw=L.w;clearTimeout(L.rt);L.rt=setTimeout(()=>{if(L.lens===l)refract(l,Math.round(L.w),l.offsetHeight||36,LENS_FX)},100)}
 }
 function lensStep(t){
   const dt=Math.min(.033,(t-L.last)/1000||.016);L.last=t;
@@ -384,7 +392,7 @@ function lensStep(t){
   }
   lensApply();
   const rest=Math.abs(L.vx)<.05&&Math.abs(L.x-L.tx)<.05&&Math.abs(L.vw)<.05&&Math.abs(L.w-L.tw)<.05&&Math.abs(L.vsc)<.001&&Math.abs(L.sc-L.tsc)<.001;
-  if(rest&&!L.dragging){L.x=L.tx;L.w=L.tw;L.sc=L.tsc;L.vx=L.vw=L.vsc=0;lensApply();L.raf=0;return}
+  if(rest&&!L.dragging){L.x=L.tx;L.w=L.tw;L.sc=L.tsc;L.vx=L.vw=L.vsc=0;lensApply();if(L.rt){clearTimeout(L.rt);L.rt=0;refract(L.lens,Math.round(L.w),L.lens.offsetHeight||36,LENS_FX)}L.raf=0;return}
   L.raf=requestAnimationFrame(lensStep);
 }
 function lensGo(){if(!L.raf){L.last=performance.now();L.raf=requestAnimationFrame(lensStep)}}
@@ -412,7 +420,12 @@ function nearestTab(center){
   return best;
 }
 let drag=null;
+// Native horizontale swipes (vooral op mobiel) moeten ook onder de actieve lens blijven werken.
+tabsIn.addEventListener('scroll',()=>{if(MODE==='mirror')kickMirror(180)},{passive:true});
+addEventListener('resize',()=>{if(L.lens&&curTab!==null)placeLens(true)});
 tabsIn.addEventListener('pointerdown',e=>{
+  // Auf Touch-Geräten ist die Linse eine Scrollfläche, kein Drag-Griff: so bleibt der Track scrollbar.
+  if(e.pointerType==='touch')return;
   const lens=e.target.closest('.lens');if(!lens||(e.button&&e.button>0))return;
   lens.setPointerCapture(e.pointerId);
   L.dragging=true;L.tx=L.x;L.tw=L.w;L.tsc=1.16;lens.classList.add('press');
@@ -420,6 +433,7 @@ tabsIn.addEventListener('pointerdown',e=>{
   lensGo();
 });
 tabsIn.addEventListener('pointermove',e=>{
+  const hit=e.target.closest&&e.target.closest('.lens');if(hit){const rr=hit.getBoundingClientRect();hit.style.setProperty('--shine-x',`${Math.max(0,Math.min(100,(e.clientX-rr.left)/rr.width*100))}%`);hit.style.setProperty('--shine-y',`${Math.max(0,Math.min(100,(e.clientY-rr.top)/rr.height*100))}%`)}
   if(!drag||e.pointerId!==drag.id)return;
   const dx=e.clientX-drag.x0;
   if(!drag.moved&&Math.abs(dx)>3)drag.moved=true;
@@ -546,8 +560,9 @@ async function load(date){
   let day=null,failMsg='',retry=false;
   try{
     const meta=await getJSON(date+'/meta.json');
-    const topics=await Promise.all(meta.topics.map(async t=>{
-      try{const d=await getJSON(date+'/'+t.id+'.json');return{id:t.id,name:t.name,items:Array.isArray(d.items)?d.items:[]}}
+    const topicList=Array.isArray(meta.topics)?meta.topics.filter(t=>t&&/^[a-z0-9_-]+$/i.test(String(t.id))):[];
+    const topics=await Promise.all(topicList.map(async t=>{
+      try{const d=await getJSON(date+'/'+t.id+'.json');return{id:t.id,name:String(t.name||t.id),items:Array.isArray(d.items)?d.items.filter(i=>i&&typeof i==='object'):[]}}
       catch(e){return{id:t.id,name:t.name,items:[],err:1}}}));
     day={date,created:meta.created,window:meta.window,topics};
   }catch(e){
@@ -581,12 +596,13 @@ function openCal(){
   stopCalAnim();calClosing=false;setCompact(false);
   calEl.hidden=false;drawCal();refractCal();
   $('#dbtn').setAttribute('aria-expanded','true');
-  if(RM)return;
+  if(RM){const selected=calEl.querySelector('[aria-current=date]')||calEl.querySelector('.d.has');if(selected)selected.focus();return}
   const from=calFrom();
   calAnim=[
     calEl.animate([{transform:from},{transform:'scale(1,1)'}],{duration:SPRING_MS,easing:SPRING}),
     calEl.animate([{opacity:0},{opacity:1}],{duration:150,easing:'ease-out'})
   ];
+  const selected=calEl.querySelector('[aria-current=date]')||calEl.querySelector('.d.has');if(selected)setTimeout(()=>{if(!calEl.hidden)selected.focus()},0);
   [...calEl.children].forEach((c,i)=>calAnim.push(c.animate([{opacity:0,translate:'0 -8px'},{opacity:1,translate:'0 0'}],{duration:320,delay:110+i*50,easing:'ease-out',fill:'backwards'})));
 }
 function closeCal(){
@@ -602,25 +618,25 @@ function drawCal(){
   const first=(new Date(vy,vm,1).getDay()+6)%7,days=new Date(vy,vm+1,0).getDate();
   const name=new Intl.DateTimeFormat('de-DE',{month:'long',year:'numeric'}).format(new Date(vy,vm,1));
   const now=new Date(),todayIso=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
-  let h=`<h4><button data-m="-1" aria-label="Vorheriger Monat">‹</button><span>${name}</span><button data-m="1" aria-label="Nächster Monat">›</button></h4><div class="g">`+['Mo','Di','Mi','Do','Fr','Sa','So'].map(d=>`<span>${d}</span>`).join('')+'<i></i>'.repeat(first);
+  let h=`<h4><button type="button" data-m="-1" aria-label="Vorheriger Monat">‹</button><span id="cal-title">${esc(name)}</span><button type="button" data-m="1" aria-label="Nächster Monat">›</button></h4><div class="g" role="group" aria-label="${esc(name)} – Kalenderdaten">`+['Mo','Di','Mi','Do','Fr','Sa','So'].map(d=>`<span>${d}</span>`).join('')+'<i></i>'.repeat(first);
   for(let d=1;d<=days;d++){const iso=`${vy}-${pad(vm+1)}-${pad(d)}`,has=DATES.includes(iso);
-    h+=`<button class="d${has?' has':''}${iso===selDate?' sel':''}${iso===todayIso?' today':''}" data-date="${iso}" ${has?'':'disabled'}>${d}</button>`}
+    h+=`<button type="button" class="d${has?' has':''}${iso===selDate?' sel':''}${iso===todayIso?' today':''}" data-date="${iso}" aria-label="${d}. ${esc(name)}" ${iso===selDate?'aria-current="date"':''} ${has?'':'disabled'}>${d}</button>`}
   $('#cal').innerHTML=h+'</div><p>Markierte Tage haben ein Briefing.</p>';
 }
 $('#dbtn').onclick=()=>{calEl.hidden||calClosing?openCal():closeCal()};
 $('#cal').addEventListener('click',e=>{
   e.stopPropagation(); // sonst sieht der globale Klick-Handler ein bereits neu gezeichnetes (abgelöstes) Element und schließt den Kalender
   const m=e.target.closest('[data-m]');
-  if(m){vm+=+m.dataset.m;if(vm<0){vm=11;vy--}if(vm>11){vm=0;vy++}drawCal();return}
+  if(m){vm+=+m.dataset.m;if(vm<0){vm=11;vy--}if(vm>11){vm=0;vy++}drawCal();const next=calEl.querySelector(`[data-m="${m.dataset.m}"]`);if(next)next.focus();return}
   const b=e.target.closest('[data-date]');
-  if(b&&!b.disabled)pick(b.dataset.date);
+  if(b&&!b.disabled){$('#dbtn').focus();pick(b.dataset.date)}
 });
 
 /* ---------- Tastatur: ← / → wechseln den Tag ---------- */
 addEventListener('keydown',e=>{
-  if(e.key==='Escape'){closeCal();return}
+  if(e.key==='Escape'){if(!calEl.hidden){closeCal();$('#dbtn').focus()}return}
   if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
-  if(e.target.closest&&e.target.closest('input,textarea,select,.cal'))return;
+  if(e.target.closest&&e.target.closest('input,textarea,select,.cal,button,a,[contenteditable=true]'))return;
   if(e.key==='ArrowLeft')step(-1);
   if(e.key==='ArrowRight')step(1);
 });
@@ -631,7 +647,7 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{measure()
 /* ---------- Start ---------- */
 async function init(){
   let failed=false;
-  try{const ix=await getJSON('index.json');DATES=(ix.dates||[]).slice().sort()}catch(e){failed=true}
+  try{const ix=await getJSON('index.json');DATES=[...new Set((Array.isArray(ix.dates)?ix.dates:[]).filter(isDate))].sort()}catch(e){failed=true}
   const hash=location.hash.slice(1);
   const start=isDate(hash)?hash:DATES[DATES.length-1];
   if(start){try{history.replaceState(null,'','#'+start)}catch(e){}load(start)}
@@ -644,5 +660,6 @@ if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostnam
   addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})});
 }
 </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"8607d2a720d14b038279025b2b5a82e5","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
