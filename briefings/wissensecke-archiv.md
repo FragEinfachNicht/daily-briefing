@@ -157,3 +157,7 @@
 2026-12-30 | Der schiefe Turm von Pisa kippte schon während des Baus
 2026-12-30 | Das tiefste Schwimmbad der Welt ist 60 Meter tief
 2026-12-30 | In Bhutan misst die Regierung das Bruttonationalglück
+2026-12-31 | Menschliche Blutgefäße zusammen rund 100.000 Kilometer lang
+2026-12-31 | Die Sonne wandelt jede Sekunde rund vier Millionen Tonnen Masse in Energie
+2026-12-31 | Die Universität Bologna gilt als älteste Universität Europas
+2026-12-31 | Nilpferde sondern ein rötliches Sekret als Sonnenschutz ab
