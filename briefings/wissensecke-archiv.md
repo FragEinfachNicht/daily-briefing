@@ -161,3 +161,7 @@
 2026-12-31 | Die Sonne wandelt jede Sekunde rund vier Millionen Tonnen Masse in Energie
 2026-12-31 | Die Universität Bologna gilt als älteste Universität Europas
 2026-12-31 | Nilpferde sondern ein rötliches Sekret als Sonnenschutz ab
+2027-01-01 | Flamingos werden erst durch ihre Nahrung rosa
+2027-01-01 | Heißes Wasser kann schneller gefrieren als kaltes Wasser
+2027-01-01 | Das längste deutsche Wort hatte 63 Buchstaben
+2027-01-01 | Viele Uhren zeigen IIII statt IV

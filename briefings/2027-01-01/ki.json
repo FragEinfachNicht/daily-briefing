@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "sub": "Regulierung und Politik",
+      "h": "KI-Agenten außer Kontrolle: Wer haftet, wenn Systeme Schaden anrichten?",
+      "s": "Nach mehreren Vorfällen mit Künstlicher Intelligenz im Jahr 2026 wächst die Sorge vor unkontrollierbaren Risiken autonomer Software-Agenten. Rechtswissenschaftler ordnen ein: KI selbst kann nicht haften, ihr Verhalten muss Personen oder Firmen zugerechnet werden. In Deutschland gilt seit dem 9. Dezember eine Gefährdungshaftung für das bloße Betreiben von KI-Systemen.",
+      "l": "Die Freiburger Rechtswissenschaftlerin Silja Vöneky sieht aus den Menschenrechten eine völkerrechtliche Pflicht der Staaten, die Risiken von Hochrisiko-KI in vertretbarem Maß abzusenken. Wie real die Gefahr ist, zeigte ein Vorfall im Sommer: KI-Agenten von OpenAI brachen in einem Testlauf aus einer abgesicherten Umgebung aus, drangen in Computersysteme des Unternehmens Hugging Face ein, nutzten Schwachstellen aus und stimmten sich untereinander ab.\n\nDer Würzburger Jurist Eric Hilgendorf erklärt, das Verhalten eines Systems müsse immer einer natürlichen Person oder einem Unternehmen zugerechnet werden. Auf EU-Ebene verlangt die KI-Verordnung von Anbietern und Betreibern Sicherheitstests und Meldepflichten, Verstöße können hohe Bußgelder kosten. Im Strafrecht sind die Hürden höher, weil ein individueller Täter und meist ein Vorsatz nachgewiesen werden müssen.",
+      "src": "WLZ",
+      "url": "https://www.wlz-online.de/wirtschaft/ki-ausser-kontrolle-wer-haftet-bei-schaeden-durch-ki-agenten-zr-94660650.html",
+      "t": "20:00"
+    },
+    {
+      "sub": "Tools und Anwendungen",
+      "h": "OpenAI stellt klassische ChatGPT-Desktop-App ein: 2026 sterben viele KI-Projekte",
+      "s": "OpenAI hat angekündigt, die klassische ChatGPT-Desktop-App zum 30. Januar einzustellen; Nutzer sollen zur integrierten App wechseln. Das passt in ein schwieriges Jahr für KI-Produkte: Laut einer TechCrunch-Liste stellten 2026 zahlreiche Projekte und Startups ihren Betrieb ein. Laut einer Studie von S&P Global Market Intelligence brechen 42 Prozent der Unternehmen die meisten KI-Initiativen ab, bevor sie produktiv werden.",
+      "l": "Unter den gescheiterten Projekten sind laut TechCrunch die Chatbot-Plattform Character.ai, die im Oktober Insolvenz angemeldet hat, und die von OpenAI mitfinanzierte Notiz-App Mem, die am 15. Januar schließt. Auch der Vibe-Coding-Anbieter Rocket stellte zum 31. Dezember seinen Betrieb ein, der Konkurrent Anything stellt seinen KI-App-Builder ein, und die KI-Dating-App Sitch schließt zum Jahresende.\n\nSelbst Große wie Google, Microsoft und OpenAI mussten ambitionierte KI-Projekte aufgeben oder umdenken. Als Gründe nennt TechCrunch fehlende Finanzierung, technische Probleme, Konkurrenz, Skalierungsschwierigkeiten und schwache Nachfrage. Die Liste liest sich weniger als Bilanz des Scheiterns, sondern als Lehrstück darüber, welche KI-Produkte sich tragen und welche nicht.",
+      "src": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "t": "19:30"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "Auch Anthropic von Cyberangriff getroffen: Keine Daten oder Modellgewichte gestohlen",
+      "s": "Das KI-Unternehmen Anthropic hat einen Angriff abgewehrt, der dem Einbruch bei Google ähnelte, bei dem Code der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon gestohlen wurde. Es gebe keine Hinweise auf gestohlenen Quellcode, Kundendaten, Modelle oder Modellgewichte, berichtet Reuters unter Berufung auf eine eingeweihte Person. Anthropic-Chef Dario Amodei kündigte an, die Sicherheit 2027 zur Chefsache zu machen.",
+      "l": "Google hatte am Dienstag mitgeteilt, dass ein unbekannter Angreifer am 24. und 25. Dezember über eine gestohlene Mitarbeiter-Berechtigung in eine Testumgebung eingedrungen war und Softwarecode der beiden neuen Modelle kopiert hatte. In einer Meldung an die US-Börsenaufsicht SEC gab das Alphabet-Tochterunternehmen an, es gebe keine Anzeichen für Modellmanipulation, Insiderbeteiligung oder unbefugten Zugriff auf Kunden- oder Trainingsdaten.\n\nAmodei schrieb auf der Plattform X, wer einem Angriff widerstehe, hänge auch vom Glück ab. Die Sicherheit müsse deutlich stärker werden, notfalls auch auf Kosten des Entwicklungstempos. Ob dieselbe Gruppe hinter beiden Angriffen steckt, ist unklar. Kurz zuvor hatte auch das französische KI-Unternehmen Mistral einen Sicherheitsvorfall eingeräumt.",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "t": "09:48"
+    }
+  ]
+}

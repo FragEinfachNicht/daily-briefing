@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "sub": "Software und Entwicklung",
+      "h": "GitHub behebt Sicherheitslücke in Actions, Workflows vorübergehend gestört",
+      "s": "GitHub hat am Mittwoch sofortige Gegenmaßnahmen gegen eine potenzielle Sicherheitslücke ergriffen, die Angreifern erlaubt hätte, bestimmte Actions-Workflows zu kompromittieren. Während des Ausrollens der Korrektur stand Actions zeitweise nur eingeschränkt zur Verfügung. Die Plattform ist inzwischen wieder normal betriebsbereit.",
+      "l": "GitHub-CTO Vladimir Fedorov schrieb auf der Plattform X, man sei in der Nacht auf das Problem aufmerksam geworden. Die Schwachstelle lag demnach in der sogenannten Control Plane und erforderte keine Nutzeraktion. Auf der Statusseite listete GitHub zwei Zwischenfälle vom 30. Dezember auf: verzögerte Starts von Runnern und Verzögerungen bei Runner-Gruppen-Updates.\n\nActions ist die Plattform von GitHub für kontinuierliche Integration und Auslieferung: Jeder Pull-Request kann dort automatisch Builds, Tests und Deployments auslösen. Ein kompromittierter Workflow wäre ein attraktives Einfallstor, weil er Code in viele Projekte einschleusen könnte. Details zur Lücke nannte das Microsoft-Tochterunternehmen nicht; ein ausführlicher Bericht solle später folgen.",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "t": "09:51"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "CISA warnt vor acht aktiv ausgenutzten Schwachstellen in Trellix, vCenter und PaperCut",
+      "s": "Die US-Cyberschutzbehörde CISA hat acht aktiv ausgenutzte Schwachstellen in Trellix HX Console, VMware vCenter und PaperCut NG/MF in ihren Katalog aufgenommen. Behörden in den USA müssen die Lücken binnen Fristen bis zum 2. Januar beziehungsweise 13. Januar schließen. Drei Trellix-Lücken lassen sich zu einer Kette verbinden, die zur Ausführung beliebigen Codes führt.",
+      "l": "Bei Trellix HX Console sind es die Schwachstellen CVE-2026-107101 und CVE-2026-107105 mit jeweils Risikowert 9,2 sowie CVE-2026-13403 mit Risikowert 10,0, eine Server-Side-Request-Forgery, die beliebige Befehle ausführen kann. Trellix hatte berichtet, dass die Lücken als Null-Day-Exploits gegen eine kleine Zahl von Kunden eingesetzt wurden.\n\nBei VMware vCenter betrifft es eine authentifizierte Befehlsinjektion im Sendmail-Workflow mit Risikowert 7,2, die Broadcom am 17. Dezember geschlossen hat; die Entdeckung wird Forschern von Google Mandiant zugeschrieben. Bei der Druckserver-Software PaperCut NG/MF kommen vier Lücken mit Risikowerten zwischen 5,9 und 9,3 hinzu. Der Katalog Known Exploited Vulnerabilities dient als Pflichtliste für US-Behörden und als Kompass für Firmen weltweit.",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "t": "09:34"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "ZeroTier meldet Hackerangriff und bittet Nutzer, Netze neu aufzusetzen",
+      "s": "Der Netzwerksoftware-Anbieter ZeroTier hat einen Einbruch in eigene Systeme eingeräumt, der vom 18. bis 22. Dezember stattfand. Angreifer nutzten demnach vermutlich eine Null-Day-Schwachstelle in der Legacy-Plattform Central. Das Unternehmen bittet Kunden vorsorglich, ihre ZeroTier-Netzwerke neu zu erstellen und ihre Multifaktor-Authentifizierung zurückzusetzen.",
+      "l": "Betroffen waren das interne Netz, Datenbanken und begrenzte Abrechnungsdaten sowie möglicherweise Code-Repositories. Als Reaktion rotierte ZeroTier alle Zugangsdaten und Schlüssel, schloss die Lücke, stellte neue Server bereit und erhöhte die Überwachung.\n\nKritisch ist vor allem, dass Angreifer möglicherweise Zugriff auf Controller-Schlüssel erhalten hätten, mit denen sich Netzwerkkonfigurationen verändern oder unbefugte Geräte hinzufügen ließen. Ob das geschah, ist unklar, es gebe dafür keine Belege. ZeroTier betont, dass Root-Server, selbst gehostete Controller, die Software ZeroTier One, verschlüsselter Verkehr und das Produkt Quantum nicht betroffen sind. Wie viele Nutzer betroffen sind, nannte das Unternehmen nicht.",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "t": "12:54"
+    },
+    {
+      "sub": "Netzwerke und Internet",
+      "h": "FCC erteilt zweite Lizenz für Rechenzentren im All: 88.000 Satelliten von Starcloud",
+      "s": "Die US-Funkaufsicht FCC hat dem Start-up Starcloud die Lizenz erteilt, 88.000 Satelliten als Rechenzentren in niedrigen Orbits zu betreiben. Es ist die zweite Lizenz dieser Art innerhalb weniger Wochen; zuvor hatte SpaceX die Genehmigung für eine Million Orbital-Module erhalten. Hintergrund ist der wachsende Widerstand gegen strom- und wasserintensive Rechenzentren auf dem Boden.",
+      "l": "Starcloud hatte Ende 2025 bereits einen GPU-Prozessor an Bord eines Satelliten betrieben. Ein zweiter Satellit soll 2027 starten, die Konstellation soll ab dem Folgejahr aufgebaut werden. Die Lizenz erlaubt den Beginn von Aufbau und Betrieb bis Dezember 2033 und den Abschluss bis Ende 2040.\n\nDer Reiz des Konzepts: Ein Satellit in sonnensynchroner Umlaufbahn kann Sonnenenergie ununterbrochen sammeln, rund achtmal effizienter als eine Anlage am Boden. Technische Hürden bleiben, etwa Strahlung und extreme Temperaturen für die Prozessoren. Auch Google und Jeff Bezos' Raumfahrtunternehmen Blue Origin haben ähnliche Anträge bei der FCC eingereicht. Kritiker warnen vor Weltraummüll und einer zunehmenden optischen Verschmutzung des Nachthimmels.",
+      "src": "CTV News",
+      "url": "https://www.ctvnews.ca/world/article/us-fcc-grants-second-authorization-for-space-data-centres/",
+      "t": "19:29"
+    }
+  ]
+}

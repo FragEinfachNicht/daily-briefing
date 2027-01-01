@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Die zwei Türsteher und der Zug",
+      "s": "Du stehst vor zwei Türen. Hinter der einen wartet dein Zug, hinter der anderen ist der Bahnsteig geschlossen. Vor jeder Tür steht ein Türsteher: Der eine sagt immer die Wahrheit, der andere lügt immer. Du weißt nicht, wer wer ist. Du darfst einem der beiden genau eine Frage stellen. Welche Frage führt dich garantiert zum Zug?",
+      "sol": "Frage einen beliebigen Türsteher: „Was würde der andere Türsteher antworten, wenn ich ihn fragte, welche Tür zum Zug führt?“ Antwortet der Wahrheitsfahrer, gibt er die Lüge des anderen wieder, also die falsche Tür. Antwortet der Lügner, verfälscht er die wahre Antwort des anderen, also kommt ebenfalls die falsche Tür heraus. Beide geben also dieselbe, falsche Tür an. Du wählst sicherheitshalber die entgegengesetzte Tür und findest den Zug."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Die Ziffer 7 von 1 bis 1000",
+      "s": "Wie viele Zahlen von 1 bis 1000, beide Werte eingeschlossen, enthalten mindestens eine Ziffer 7? Rechne systematisch, nicht einzeln durch.",
+      "sol": "Man betrachtet die Zahlen 000 bis 999 als dreistellige Kombinationen, die 1000 selbst enthält keine 7. Ohne die Ziffer 7 gibt es pro Stelle neun mögliche Ziffern, also 9 mal 9 mal 9 gleich 729 Kombinationen ganz ohne 7. Damit enthalten 1000 minus 729 gleich 271 Zahlen mindestens eine 7. Probe: Genau 300 der 1000 Kombinationen haben eine 7 an einer bestimmten Stelle (an einer der drei Stellen je 100), mit Doppel- und Dreifachzählungen via Einschließungs-Prinzip bleiben genau 271 übrig, was zur Rechnung passt."
+    }
+  ]
+}
