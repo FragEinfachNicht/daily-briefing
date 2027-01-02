@@ -1,4 +1,4 @@
-2026-11-22 | Ein Tag auf der Venus dauert länger als ein Venusjahr
+successfully downloaded text file (SHA: a0309340a8c587db5e730d31bd9bc67e2dfc5cac)texttext/plain; charset=utf-82026-11-22 | Ein Tag auf der Venus dauert länger als ein Venusjahr
 2026-11-22 | Ameisen tragen ein Vielfaches ihres eigenen Körpergewichts
 2026-11-22 | Erwachsene haben weniger Knochen als Babys
 2026-11-22 | Die erste Webseite ging 1991 online
@@ -165,3 +165,9 @@
 2027-01-01 | Heißes Wasser kann schneller gefrieren als kaltes Wasser
 2027-01-01 | Das längste deutsche Wort hatte 63 Buchstaben
 2027-01-01 | Viele Uhren zeigen IIII statt IV
+repo://FragEinfachNicht/daily-briefing/sha/d95997ad3d58ed78ba66d91230399974bc24bb84/contents/briefings/wissensecke-archiv.mdresource
+2027-01-02 | Vor rund 11.000 Jahren war die Sahara eine grüne Savanne
+2027-01-02 | Die erste E-Mail wurde 1971 mit dem @-Zeichen verschickt
+2027-01-02 | Eine Grannenkiefer in Kalifornien ist über 4.800 Jahre alt
+2027-01-02 | Menschen verlieren täglich etwa 50 bis 100 Haare
+2027-01-02 | Frankreichs letzte öffentliche Hinrichtung liegt 88 Jahre zurück

@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "sub": "Regulierung und Politik",
+      "h": "China legt ersten umfassenden KI-Gesetzentwurf vor",
+      "s": "China hat einen Gesetzentwurf veröffentlicht, der künstliche Intelligenz erstmals umfassend regeln soll. KI müsse demnach jederzeit unter menschlicher Kontrolle bleiben; bei Verstößen drohen Geldbußen, in schweren Fällen können Behörden die Abschaltung oder Vernichtung von KI-Systemen anordnen. Der Entwurf war an Silvester im Wortlaut veröffentlicht worden, die Anhörung läuft bis Ende Januar.",
+      "l": "Ausdrücklich nennt der Entwurf die Gefahr, dass sich KI-Systeme eigenständig der Kontrolle entziehen oder Menschen manipulieren könnten. Ein weiteres Risiko sieht Peking darin, dass KI-Systeme weitgehend autonome Cyberangriffe ausführen oder unterstützen.\n\nBei Systemen, die die Behörden als kritisch einstufen, sollen Anbieter unter anderem prüfen, ob Menschen wirksam eingreifen können und ob eine Notabschaltung funktioniert. Bei Verstößen gegen die Sicherheitsvorschriften drohen Geldbußen, in besonders schweren Fällen die Anordnung von Abschaltung oder Vernichtung.\n\nZugleich will das Land die Technologie voranbringen: Der Entwurf sieht vor, den Ausbau von Rechenkapazitäten zu fördern und KI dort einzusetzen, wo Arbeitskräfte fehlen oder die Arbeit besonders gefährlich ist. Nach einzelnen Regeln der vergangenen Jahre soll das Gesetz erstmals einen umfassenden Rechtsrahmen schaffen. Die erste Lesung im Ständigen Ausschuss des Volkskongresses hatte bereits am Montag vor Weihnachten begonnen; die Frist für öffentliche Stellungnahmen läuft Ende Januar ab.",
+      "src": "Ariva",
+      "url": "https://www.ariva.de/news/china-will-kontrollverlust-bei-ki-per-gesetz-verhindern-12255486",
+      "t": "10:59"
+    },
+    {
+      "sub": "Regulierung und Politik",
+      "h": "New Yorks KI-Sicherheitsgesetz RAISE Act ist in Kraft",
+      "s": "In New York ist zum 1. Januar das KI-Sicherheitsgesetz RAISE Act in Kraft getreten. Große KI-Entwickler müssen Sicherheitsvorfälle demnach binnen 72 Stunden melden. Nach Angaben der Berliner Zeitung haben sich unter anderem Anthropic, Google, Meta, Microsoft, OpenAI und SpaceX bereits registriert; bei wiederholten Verstößen drohen Geldbußen in Millionenhöhe.",
+      "l": "Mit dem Gesetz geht ein Bundesstaat in den USA eigene Wege bei der Kontrolle der großen KI-Labore. Gouverneurin Kathy Hochul hatte das Gesetz unterzeichnet; sie hatte Ende Dezember zudem eine Strategie zum Umgang mit den Folgen von KI für den Arbeitsmarkt vorgestellt.\n\nKern der Regelung ist die Meldepflicht: Betreiber leistungsfähiger KI-Modelle müssen Vorfälle, die auf sicherheitsrelevante Schwächen hindeuten, binnen 72 Stunden dokumentieren und melden. Kommt ein Unternehmen dem nicht nach, drohen bei Wiederholungen Bußgelder in Millionenhöhe.\n\nDass sich sechs große Entwickler bereits registriert haben, zeigt, dass die Pflichten praktisch greifen. Beobachter rechnen damit, dass andere Bundesstaaten ähnliche Gesetze prüfen, solange der Kongress bundesweit nichts beschließt. In der EU greifen die Pflichten für Hochrisiko-Systeme nach dem AI Act dagegen erst später im Jahr.",
+      "src": "Berliner Zeitung",
+      "url": "https://www.berliner-zeitung.de/article/new-york-verschaerft-ki-regulierung-was-jetzt-auf-die-grossen-tech-konzerne-zukommt-10750641",
+      "t": "14:08"
+    },
+    {
+      "sub": "Branchennews",
+      "h": "Amazon lässt erstmals einen externen KI-Einkaufsagenten in den Store",
+      "s": "Amazon öffnet sein Geschäft erstmals für einen externen KI-Einkaufsagenten: Die App Instinct darf Produktempfehlungen geben und Nutzer per Nachricht auf Angebote aufmerksam machen. Der Kauf selbst findet auf Amazons eigener Website oder App statt. Ein Einkaufsagent von Meta wurde dem Bericht zufolge abgelehnt, während der Konkurrent Walmart ihn zuließ.",
+      "l": "Instinct ist derzeit nur auf Einladung nutzbar und lässt dem Bericht zufolge den letzten Schritt bewusst beim Kunden: Der Agent schickt einen Link, gekauft wird auf Amazons eigener Plattform. Damit behält Amazon die Kontrolle über Bezahlung und Kundendaten.\n\nDer Schritt zeigt, wie umkämpft der neue Markt des agentic commerce ist: KI-Agenten, die selbstständig einkaufen, gelten als nächstes großes Feld des Onlinehandels. Walmart hat den Agenten Muse von Meta dagegen in seinen Store integriert.\n\nAmazon setzte beim externen Zugang eine klare Grenze: Konkurrierende Einkaufsassistenten, die direkt auf Metas Plattform laufen, bleiben ausgeschlossen. Eigene Einkaufswerkzeuge von Amazon sind bereits weit verbreitet. Beobachter erwarten, dass weitere Händler entscheiden müssen, ob sie fremde Agenten als Kundenbrücke oder als Kontrollverlust sehen.",
+      "src": "Fortune",
+      "url": "https://fortune.com/2027/01/01/amazon-instinct-ai-agent-shopping-texts/",
+      "t": "13:01",
+      "unc": true
+    },
+    {
+      "sub": "Trends 2027",
+      "h": "KI-Jahr 2027: Selbstverbesserung, Roboter und EU-Regeln stehen an",
+      "s": "Euronews blickt auf das KI-Jahr 2027: Forscher erwarten Fortschritte bei selbstverbessernden Systemen und Robotik, während in der EU zum Dezember die Pflichten für Hochrisiko-Systeme greifen. Der Osloer Informatiker Kai Olav Ellefsen hält die theoretische Physik für das nächste große Ziel der KI-Modelle. Der Wettbewerb zwischen den Staaten lasse keine Verlangsamung erwarten.",
+      "l": "Das Jahr 2026 hatte gezeigt, wie schnell KI in der Wissenschaft Fortschritte machen kann: Große KI-Unternehmen meldeten, jahrhundertealte mathematische Probleme gelöst zu haben. Kai Olav Ellefsen, außerordentlicher Professor am Institut für Informatik der Universität Oslo, erklärte gegenüber Euronews Next, die Mathematik sei deshalb zuerst getroffen worden, weil sie vollständig im Computer stattfinde. Man könne erzeugte Beweise und Theoreme günstig im Rechner testen.\n\nFür 2027 erwartet er, dass sich dieser Ansatz auf andere Bereiche ausweitet; als wahrscheinlichstes nächstes Ziel nennt er die theoretische Physik, weil große Teile des Fachs auf Mathematik beruhen.\n\nJenseits der Forschung stehen praktische Themen an: Roboter sollen in Alltag und Industrie weiter Einzug halten, und in der EU treten zum Dezember die Pflichten für Hochrisiko-KI nach dem AI Act in Kraft. Ellefsen erwartet trotz aller Bedenken kein Jahr der Entspannung, weil der Wettbewerb zwischen den Staaten zu groß sei.",
+      "src": "Euronews",
+      "url": "https://de.euronews.com/2027/01/01/kunstliche-intelligenz-2027-selbstverbesserung-roboter-und-eu-regeln-pragen-das-jahr",
+      "t": "07:00"
+    }
+  ]
+}

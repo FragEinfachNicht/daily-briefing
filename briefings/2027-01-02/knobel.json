@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "sub": "Logikrätsel",
+      "h": "Rätsel: Die Strickleiter am Schiff",
+      "s": "An der Bordwand eines Schiffes hängt eine Strickleiter. Drei Sprossen ragen über die Wasseroberfläche, der Abstand zwischen den Sprossen beträgt 30 Zentimeter. Die Flut lässt den Wasserspiegel um 30 Zentimeter pro Stunde steigen. Wie viele Sprossen sind nach zwei Stunden unter Wasser getaucht?",
+      "sol": "Keine einzige. Das Schiff schwimmt und steigt mit dem Wasserspiegel, und die Strickleiter hängt am Schiff. Sie hebt sich also genau so weit wie das Wasser, die drei Sprossen bleiben über Wasser. Die Angaben zu Sprossenabstand und Steiggeschwindigkeit sind nur Ablenkung."
+    },
+    {
+      "sub": "Mathe und Zahlen",
+      "h": "Rätsel: Acht Laibe Brot und acht Münzen",
+      "s": "Drei Wanderer machen Rast. A hat fünf Laibe Brot dabei, B hat drei Laibe, und C hat keine Brote, aber acht Münzen. Die drei teilen alle acht Laibe gerecht unter sich auf und essen alles auf. Wie muss C seine acht Münzen verteilen, damit es fair ist?",
+      "sol": "Jeder isst ein Drittel von acht Laiben, also 8/3 Laibe. A verzichtet auf 5 - 8/3 = 15/3 - 8/3 = 7/3 Laibe, B auf 3 - 8/3 = 9/3 - 8/3 = 1/3 Laib. C isst 8/3 Laibe und zahlt dafür acht Münzen, also eine Münze je 1/3 Laib. Fair ist daher: 7 Münzen für A und 1 Münze für B, denn A steuerte 7/3 Laibe bei und B nur 1/3."
+    }
+  ]
+}

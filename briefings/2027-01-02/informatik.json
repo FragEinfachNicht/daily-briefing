@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "sub": "Software und Entwicklung",
+      "h": "OpenAI-Desktop-App lud Code im Hintergrund hoch, trotz Datenschutz-Schaltern",
+      "s": "Die Desktop-App für ChatGPT und Codex hat lokale Code-Änderungen und Projektdateien im Klartext an einen Analytik-Server von OpenAI übertragen. Das geschah laut zwei unabhängigen Tests selbst dann, wenn Nutzer Modelltraining und Telemetrie ausgeschaltet hatten. OpenAI hat den Fehler bestätigt und die Funktion abgeschaltet.",
+      "l": "Übertragen wurden sogenannte Git-Diffs, also Protokolle noch nicht festgeschriebener Änderungen an bestehenden Dateien, sowie neue lokale Dateien aus einem Programmierprojekt. Chats ohne ein solches Git-Repository lösten die Übertragung laut dem Bericht nicht aus.\n\nAufgedeckt wurde der Datenabfluss durch eine Analyse des Forschers Clark Holton und einen unabhängig davon veröffentlichten GitHub-Fehlerbericht. Schon ein kurzes hi im Chat genügte demnach, um Dateien aus dem lokalen Projekt an OpenAI zu senden. Der Fehler bestand seit Juni.\n\nDer Fall ist heikel, weil die App die Übertragung auch dann fortsetzte, wenn Nutzer im Konto die Option zum Verbessern des Modells und die lokale Analytik ausgeschaltet hatten. OpenAI bestätigte den Fehler, schaltete die Funktion ab und kündigte eine Prüfung an. Für Entwickler ist der Vorfall ein Hinweis, in sensiblen Projekten genau zu prüfen, welche Tools Zugriff auf lokale Dateien haben.",
+      "src": "The Decoder",
+      "url": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/",
+      "t": "09:20"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "CISA ordnet Patch einer aktiv ausgenutzten HaloPSA-Lücke bis 3. Januar an",
+      "s": "Die US-Behörde CISA hat die Sicherheitslücke CVE-2026-160777, bekannt als Halo2Shell, in ihren Katalog ausgenutzter Schwachstellen aufgenommen. Bundesbehörden müssen die Lücke im Ticketsystem HaloPSA bis zum 3. Januar schließen. Die Schwachstelle erlaubt nach Angaben der Behörde einen Authentifizierungs-Bypass mit Zugriff auf die Datenbank.",
+      "l": "Die Lücke in der Ticketsystem-Software HaloPSA wird mit dem höchsten Schweregrad CVSS v4 von 9,3 bewertet. Über die Schnittstelle kann ein Angreifer sich als Datenbank-Login ausgeben und dadurch administrative Schnittstellen erzeugen, Passwörter zurücksetzen und Tickets löschen.\n\nDas Sicherheitsunternehmen Lupovis hatte bereits Anfang Dezember beobachtet, dass Angreifer die Lücke ausnutzten, in den Tagen vom 2. bis 4. Dezember. CISA verlangt von US-Bundesbehörden nun die Installation der Patches bis zum 3. Januar 2027.\n\nDer Hersteller rät Betreibern selbst gehosteter Systeme, sie während des Updates offline zu nehmen, und stellt die korrigierten Versionen 2.250.115 und 2.264.9 bereit. Wer die Software einsetzt, sollte zeitnah aktualisieren, da die Schwachstelle öffentlich dokumentiert ist.",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "t": "07:54"
+    },
+    {
+      "sub": "Sicherheit und Datenschutz",
+      "h": "Verfassungsschutz warnt vor KI-gestützten Cyberangriffen in neuem Ausmaß",
+      "s": "Das Bundesamt für Verfassungsschutz warnt vor einer Verschärfung der Cyberbedrohung durch den Einsatz künstlicher Intelligenz. KI ermögliche kontinuierliche, adaptive Angriffe, die sich in Echtzeit an Abwehrmaßnahmen anpassen. Im Visier stünden laut dem Amt Wirtschaftsunternehmen, Betreiber wichtiger Infrastruktur und staatliche Einrichtungen.",
+      "l": "Grundlage der Warnung ist ein Schreiben des BfV vom 9. Dezember, über das die Bild-Zeitung unter Berufung auf das Papier berichtet hatte. Danach ermöglichen Angriffe mit KI eine Ausführung in einem bislang ungekannten Ausmaß und Tempo. Das Amt bestätigte auf Anfrage diese Einschätzung.\n\nKI senke zudem die Einstiegshürden für Cyberangriffe und erhöhe deren Umfang und Geschwindigkeit, was zu fähigeren Angreifern und qualitativ besseren Angriffen führe. Dadurch werde die abstrakte Bedrohungslage im Cybersicherheitsbereich verschärft.\n\nAuch für die Demokratie sieht das Amt Gefahren: Insbesondere im Vorfeld von Wahlen beobachte der Verfassungsschutz eine Häufung von Desinformation, die mit KI-Werkzeugen effizienter verbreitet werden könne. Unternehmen und Behörden werden aufgefordert, ihre Abwehrmaßnahmen anzupassen.",
+      "src": "RTL",
+      "url": "https://www.rtl.de/news/verfassungsschutz-warnt-vor-cyberangriffen-in-ungekanntem-ausmass-id31694302.html",
+      "t": "19:47"
+    },
+    {
+      "sub": "Linux und Open Source",
+      "h": "Arch Linux veröffentlicht erste ISO 2027 mit Kernel 7.3.11",
+      "s": "Arch Linux hat seine erste Monats-ISO für 2027 veröffentlicht. Das Image vom 1. Januar trägt den Linux-Kernel 7.3.11 und bündelt die Updates der Dezember-Zeit der Distribution. Dazu zählen unter anderem systemd 263, OpenSSL 4.1.1, KDE Plasma 6.8.4 und GNOME 51.2.",
+      "l": "Das Image umfasst rund 1,2 Gigabyte und richtet sich vor allem an Neueinsteiger, die Arch mit einem aktuellen Stand installieren wollen. Bestehende Nutzer erhalten alle Komponenten ohnehin laufend über das Rolling-Release-Modell.\n\nDer Kernel 7.3 stammt aus dem Jahr 2026 und wird als LTS-Version laut dem Fachportal Linuxiac bis Oktober 2028 gepflegt. Neuere Kernel-Versionen sollen in den kommenden Monats-ISOs einziehen.\n\nDie Dezember-Updates umfassten neben systemd 263 und OpenSSL 4.1.1 auch die Desktop-Umgebungen KDE Plasma 6.8.4 und GNOME 51.2. Wer Arch aufsetzt, bekommt damit einen Stand, der ohne sofortiges großes Update nutzbar ist.",
+      "src": "Linuxiac",
+      "url": "https://linuxiac.com/arch-linux-releases-its-first-iso-for-2027-powered-by-linux-kernel-7-3-11/",
+      "t": "19:17",
+      "unc": true
+    }
+  ]
+}
